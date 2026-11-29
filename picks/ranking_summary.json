@@ -1,16 +1,15 @@
 {
- "date": "2026-11-26",
+ "date": "2026-11-29",
  "note": "تشغيل مهمة اختيارات المحاضر",
  "data": {
-  "us_close": "2026-11-25",
-  "sa_close": "2026-11-25",
-  "computed": "2026-11-26 03:48 UTC"
+  "us_close": "2026-11-27",
+  "sa_close": "2026-11-26",
+  "computed": "2026-11-28 03:33 UTC"
  },
  "sa": {
-  "passing": [
-   "6015"
-  ],
+  "passing": [],
   "partial": [
+   "6015",
    "2381"
   ]
  },
@@ -19,7 +18,9 @@
    "KNSA",
    "TGTX",
    "XNCR",
+   "MRNA",
    "NTSK",
+   "FIGS",
    "FROG"
   ],
   "partial": [
@@ -29,23 +30,25 @@
    "BTSG",
    "CDNA",
    "CRVL",
+   "CVLT",
    "DIS",
    "DOCU",
    "EVER",
-   "FIGS",
    "GEO",
    "GILD",
    "KYMR",
    "MHK",
-   "MRNA",
    "NX",
    "SAIC",
    "SG",
    "TENB",
+   "TLN",
+   "TSLA",
    "XMTR"
   ]
  },
  "beta_hard_gate_first": {
-  "us": "NTSK"
+  "us": "NTSK",
+  "sa": null
  }
 }
