@@ -1,29 +1,35 @@
 {
- "date": "2026-12-01",
- "note": "تشغيل مهمة اختيارات المحاضر",
+ "date": "2026-12-02",
+ "note": "تشغيل مهمة اختيارات المحاضر (تحديث بطلب المستخدم)",
  "data": {
-  "us_close": "2026-11-30",
-  "sa_close": "2026-12-01 (أثناء الجلسة 13:14 الرياض)",
-  "computed": "2026-12-01 10:14 UTC"
+  "us_close": "2026-12-01",
+  "sa_close": "2026-12-02 (أثناء الجلسة 11:20 الرياض)",
+  "computed": "2026-12-02 08:20 UTC"
  },
  "sa": {
   "passing": [
-   "6015"
+   "6015",
+   "8200"
   ],
-  "partial": []
+  "partial": [
+   "2381"
+  ]
  },
  "us": {
   "passing": [
+   "ANET",
+   "U",
    "XNCR",
-   "NTSK",
    "KNSA",
    "TGTX",
+   "NTSK",
+   "FIGS",
    "FROG",
-   "EVER",
    "XMTR",
+   "PANW",
+   "NET",
    "MRNA",
-   "CDNA",
-   "FIGS"
+   "PLTR"
   ],
   "partial": [
    "ACHC",
@@ -33,19 +39,21 @@
    "CRVL",
    "CVLT",
    "DIS",
+   "DUK",
+   "EVER",
    "GEO",
    "GILD",
    "KYMR",
    "MHK",
    "OKTA",
-   "SAIC",
    "SG",
+   "SIRI",
    "TLN",
    "TSLA"
   ]
  },
  "beta_hard_gate_first": {
-  "us": "NTSK",
-  "sa": null
+  "us": "ANET",
+  "sa": "8200"
  }
 }
