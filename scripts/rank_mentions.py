@@ -130,7 +130,7 @@ for mk in ("sa", "us"):
             if s and w is not None and c and hh: secs.setdefault(s, []).append((w, (c / hh - 1) * 100))
         stats = {k: {"n": len(v), "perfW_med": r2(statistics.median(a for a, _ in v)), "from52h_med": r2(statistics.median(b for _, b in v))}
                  for k, v in secs.items() if len(v) >= 5}
-        top = [k for k, _ in sorted(stats.items(), key=lambda kv: -kv[1]["perfW_med"])[:3]]
+        top = [k for k, _ in sorted(stats.items(), key=lambda kv: -kv[1]["perfW_med"])[:1]]  # "أفضل قطاع في الأسبوع" (S24-01)؛ كان أعلى 3 (رقم المساعد)، عُدّل 2026-12-02؛ اسم الحقل top3_week باقٍ للتوافق
         out["sectors"][mk] = {"stats": stats, "top3_week": top}
     except Exception as e:
         print("sector err", e)
