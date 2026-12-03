@@ -123,40 +123,8 @@ def bars(lows_highs):
     return [{"low": lo, "high": hi} for lo, hi in lows_highs]
 
 
-class Structure(unittest.TestCase):
-    def test_swing_points(self):
-        # قاع عند 1 ثم قمة عند 7 ثم قاع أعلى عند 13 (كل نوع مقابل بعد أكثر من 5 شموع)
-        lows = [10, 5, 9, 9, 9, 9, 12, 12, 12, 12, 12, 12, 12, 7, 12, 12]
-        highs = [11, 11, 11, 11, 11, 11, 20, 13, 13, 13, 13, 13, 13, 13, 13, 13]
-        highs[6] = 11; highs[7] = 25
-        sw = sc.swings(bars(zip(lows, highs)))
-        self.assertEqual([(k, v) for k, _, v in sw], [("L", 5), ("H", 25), ("L", 7)])
-
-    def test_opposite_swing_within_5_bars_ignored(self):
-        lows = [10, 5, 9, 9, 9, 9, 9, 9, 9, 9]
-        highs = [11, 11, 11, 15, 11, 11, 11, 11, 11, 11]
-        sw = sc.swings(bars(zip(lows, highs)))
-        self.assertEqual([k for k, _, _ in sw], ["L"])
-
-    def test_opposite_swing_exactly_5_bars_ignored(self):
-        lows = [10, 5, 9, 9, 9, 9, 9, 9, 9, 9]
-        highs = [11, 11, 11, 11, 11, 11, 15, 11, 11, 11]  # قمة بعد 5 شموع بالضبط: لا تُحسب
-        sw = sc.swings(bars(zip(lows, highs)))
-        self.assertEqual([k for k, _, _ in sw], ["L"])
-
-    def test_consecutive_same_type_keeps_more_extreme(self):
-        lows = [10, 6, 9, 9, 9, 9, 9, 5, 9, 9]
-        highs = [11] * 10
-        sw = sc.swings(bars(zip(lows, highs)))
-        self.assertEqual([(k, v) for k, _, v in sw], [("L", 5)])
-
-    def test_structure_labels(self):
-        self.assertEqual(sc.structure_label(last_low=8, prev_low=5, last_high=20, close=21),
-                         "قيعان صاعدة وتجاوز آخر قمة (تحسّن)")
-        self.assertEqual(sc.structure_label(last_low=8, prev_low=5, last_high=20, close=19),
-                         "قيعان صاعدة بلا تأكيد")
-        self.assertEqual(sc.structure_label(last_low=4, prev_low=5, last_high=20, close=21),
-                         "قيعان هابطة (لا تحسّن)")
+# قرار المستخدم 2026-12-03: حُذف حساب الهيكل الآلي من screen_course.py (قاعدة "أكثر من 5 شموع" رقم من المساعد)،
+# والهيكل يُقرأ بالعين في المهمة اليومية ("لا نحكم الا عندما نشاهد")؛ فحُذفت اختبارات swings وstructure_label.
 
 
 class TasiRow(unittest.TestCase):
@@ -166,8 +134,9 @@ class TasiRow(unittest.TestCase):
         highs = [11000] * 16; highs[7] = 25000
         t = sc.tasi_row(TASI, rows, bars(zip(lows, highs)))
         self.assertEqual((t["sym"], t["group"]), ("TASI", "السوق"))
-        self.assertEqual((t["lastLow"], t["prevLow"], t["lastHigh"]), (7000, 5000, 25000))
-        self.assertEqual(t["structure"], "قيعان صاعدة بلا تأكيد")
+        # الهيكل بالعين لا بالحساب (قرار المستخدم 2026-12-03)
+        self.assertEqual((t["lastLow"], t["prevLow"], t["lastHigh"]), (None, None, None))
+        self.assertEqual(t["structure"], "بالنظر")
         self.assertEqual((t["above50"], t["above200"]), (1, 1))  # اتساع: عدد الأسهم، لا حالة المؤشر
         self.assertEqual(t["cond_market"], "لا")  # تاسي 9960 تحت متوسط 50
         self.assertFalse(t["above_10630"])
