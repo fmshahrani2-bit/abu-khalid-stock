@@ -69,7 +69,7 @@ for m, c in MK.items():
                               "ev_ebitda_fwd": r1(x["enterprise_value_ebitda_fwd"]), "ps_fwd": r1(x["price_sales_fwd"]), "debt_fy": x["total_debt_estimate_fy"]},
                       "why": "، ".join(why)})
     # القطاعات (S16 41:38–43:50 "الأفضل أداءً خلال الأسبوع"، S36 53:53 "القطاع الأفضل… السهم الأقل تصحيحاً فيه"):
-    # متوسط أداء الأسبوع لكل قطاع من كل أسهم السوق التي اجتازت عائد السنة، وأعلى 3 قطاعات = "قطاع قوي هذا الأسبوع".
+    # وسيط أداء الأسبوع لكل قطاع من أسهم السوق التي اجتازت عائد السنة، والأول = "أفضل قطاع هذا الأسبوع" (حساب احتياطي).
     import statistics
     secs = {}
     for x in rows:
@@ -78,7 +78,7 @@ for m, c in MK.items():
     top_secs = [k for k, _ in sorted(sec_perf.items(), key=lambda kv: -kv[1])[:1]]  # "أفضل قطاع في الأسبوع" (S24-01)؛ كان أعلى 3 (رقم المساعد)، عُدّل 2026-12-02
     for p in picks:
         p["sector_strong"] = p["sector"] in top_secs
-        if p["sector_strong"]: p["why"] += "، قطاع قوي هذا الأسبوع"
+        if p["sector_strong"]: p["why"] += "، أفضل قطاع هذا الأسبوع"
     picks.sort(key=lambda p: (not p["sector_strong"], not p["kiss"], -(p["rs3m"] or 0)))
     result["markets"][m] = {"index": {"close": idx["close"], "above50": idx["close"] > idx["SMA50"]},
                             "sectors_week": {k: round(v, 2) for k, v in sorted(sec_perf.items(), key=lambda kv: -kv[1])[:6]},

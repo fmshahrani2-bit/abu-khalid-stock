@@ -88,7 +88,7 @@ class Classify(unittest.TestCase):
 
 class Sectors(unittest.TestCase):
     def rows(self):
-        # 6 قطاعات؛ الوسيط الأسبوعي: A=5, B=4, C=3, D=2, E=1, F=0 (ثلث = قطاعان)
+        # 6 قطاعات؛ الوسيط الأسبوعي: A=5, B=4, C=3, D=2, E=1, F=0
         out = []
         for i, (sec, ws) in enumerate({"A": [4, 5, 9], "B": [4], "C": [1, 3, 8], "D": [2, 2], "E": [1], "F": [0, -3, 7]}.items()):
             for j, w in enumerate(ws):
@@ -100,15 +100,15 @@ class Sectors(unittest.TestCase):
         self.assertEqual([s for s, _ in sorted(ranks.items(), key=lambda x: x[1]["rank"])], list("ABCDEF"))
         self.assertEqual(ranks["A"]["medW"], 5)
 
-    def test_thirds_labels(self):
-        lab = {s: v["label"] for s, v in sc.sector_ranks(self.rows()).items()}
-        self.assertEqual(lab, {"A": "قطاع قوي هذا الأسبوع", "B": "قطاع قوي هذا الأسبوع", "C": "وسط", "D": "وسط",
-                               "E": "قطاع ضعيف", "F": "قطاع ضعيف"})
+    def test_no_thirds_labels(self):
+        # قرار المستخدم 2026-12-03: الترتيب فقط والأول هو الأفضل، بلا وصف "قوي/وسط/ضعيف"
+        for v in sc.sector_ranks(self.rows()).values():
+            self.assertEqual(set(v), {"rank", "medW"})
 
     def test_rows_carry_sector_rank(self):
         out = {r["sym"]: r for r in sc.classify(self.rows(), TASI, held=set())}
         r = out["1000"]
-        self.assertEqual((r["sector"], r["sectorRank"], r["sectorLabel"]), ("A", 1, "قطاع قوي هذا الأسبوع"))
+        self.assertEqual((r["sector"], r["sectorRank"], r["sectorCount"]), ("A", 1, 6))
 
 
 class Breadth(unittest.TestCase):

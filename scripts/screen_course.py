@@ -38,20 +38,15 @@ def main_market(rows):
 
 
 def sector_ranks(rows):
-    """قوة القطاع كما في المهمة: وسيط أداء الأسبوع لكل قطاع على كل أسهم السوق الرئيسية، ثم ترتيب.
-    الثلث الأعلى قوي والثلث الأدنى ضعيف ("الثلث" اختيار آلي، حجمه round(عدد القطاعات/3))."""
+    """ترتيب القطاعات بأداء الأسبوع (وسيط أداء أسهم كل قطاع في السوق الرئيسية)، والأول هو الأفضل:
+    "نذهب إلى أفضل قطاع خلال الأسبوع" (S24 03:38). حساب احتياطي؛ طريقته الأصلية مؤشرات قطاعات تداول (External_Drivers_Method §4).
+    حُذف وصف الأثلاث ("قوي/وسط/ضعيف") بقرار المستخدم 2026-12-02 ثم 2026-12-03 ("نعم"): الترتيب فقط."""
     by = {}
     for r in main_market(rows):
         if r.get("sector") and r.get("Perf.W") is not None:
             by.setdefault(r["sector"], []).append(r["Perf.W"])
     ranked = sorted(((s, statistics.median(v)) for s, v in by.items()), key=lambda x: -x[1])
-    n = len(ranked)
-    k = max(1, round(n / 3)) if n else 0
-    out = {}
-    for i, (s, m) in enumerate(ranked, 1):
-        label = "قطاع قوي هذا الأسبوع" if i <= k else ("قطاع ضعيف" if i > n - k else "وسط")
-        out[s] = {"rank": i, "medW": round(m, 2), "label": label}
-    return out
+    return {s: {"rank": i, "medW": round(m, 2)} for i, (s, m) in enumerate(ranked, 1)}
 
 
 def classify(rows, tasi, held=HELD):
@@ -79,7 +74,7 @@ def classify(rows, tasi, held=HELD):
                "salesG": r1(s), "epsG": r1(r["earnings_per_share_diluted_yoy_growth_fq"]),
                "gm": r1(r["gross_margin_ttm"]), "sector": r.get("sector"),
                "sectorRank": secs.get(r.get("sector"), {}).get("rank"),
-               "sectorLabel": secs.get(r.get("sector"), {}).get("label"),
+               "sectorCount": len(secs),  # "قطاعه الـ sectorRank من sectorCount هذا الأسبوع"
                "cond_sales": "غير متوفر" if s is None else ("نعم" if s >= 25 else "لا"),
                "cond_market": market_ok, "held": sym in held, "base_pass": base,
                "earnings_next": r.get("earnings_release_next_date"), "status": None, "next": None}
