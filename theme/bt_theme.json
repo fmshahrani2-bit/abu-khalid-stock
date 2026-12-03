@@ -1,0 +1,125 @@
+{
+ "us": {
+  "discovered": 230,
+  "period_from": "2025-09-24",
+  "period_to": "2026-12-02",
+  "horizons": {
+   "20": {
+    "n": 217,
+    "reached_Base%": 6.5,
+    "reached_Recovery%": 50.7,
+    "reached_Ready%": 29.5,
+    "still_down30%": 49.8,
+    "avg_exc": 0.52,
+    "median_exc": 0.66,
+    "beat%": 53.9,
+    "baseline_large_avg_exc": 0.23,
+    "baseline_large_beat%": 49.9
+   },
+   "60": {
+    "n": 194,
+    "reached_Base%": 66.0,
+    "reached_Recovery%": 92.3,
+    "reached_Ready%": 44.8,
+    "still_down30%": 49.5,
+    "avg_exc": -0.96,
+    "median_exc": -2.96,
+    "beat%": 41.8,
+    "baseline_large_avg_exc": -0.3,
+    "baseline_large_beat%": 44.6
+   },
+   "120": {
+    "n": 158,
+    "reached_Base%": 91.1,
+    "reached_Recovery%": 98.1,
+    "reached_Ready%": 57.6,
+    "still_down30%": 50.6,
+    "avg_exc": -1.71,
+    "median_exc": -7.6,
+    "beat%": 40.5,
+    "baseline_large_avg_exc": -0.6,
+    "baseline_large_beat%": 42.5
+   }
+  },
+  "theme_1120_recall": {
+   "in_data": 49,
+   "detected": 29,
+   "detected_syms": [
+    "APP",
+    "MRNA",
+    "ILMN",
+    "AMD",
+    "TSLA",
+    "GOOGL",
+    "ALAB",
+    "CRM",
+    "NVDA",
+    "PLTR",
+    "AVGO",
+    "VRT",
+    "ETN",
+    "GEV",
+    "COHR",
+    "MU",
+    "CLS",
+    "BE",
+    "AMAT",
+    "NBIS",
+    "MRVL",
+    "FIX",
+    "DELL",
+    "STX",
+    "WDC",
+    "ORCL",
+    "CEG",
+    "VST",
+    "CCJ"
+   ],
+   "large_only": 36,
+   "dd30_only": 40
+  }
+ },
+ "sa": {
+  "discovered": 63,
+  "period_from": "2025-09-24",
+  "period_to": "2026-12-03",
+  "horizons": {
+   "20": {
+    "n": 62,
+    "reached_Base%": 4.8,
+    "reached_Recovery%": 54.8,
+    "reached_Ready%": 9.7,
+    "still_down30%": 45.2,
+    "avg_exc": -0.57,
+    "median_exc": -0.5,
+    "beat%": 45.2,
+    "baseline_large_avg_exc": -0.51,
+    "baseline_large_beat%": 42.7
+   },
+   "60": {
+    "n": 53,
+    "reached_Base%": 58.5,
+    "reached_Recovery%": 90.6,
+    "reached_Ready%": 28.3,
+    "still_down30%": 58.5,
+    "avg_exc": -2.21,
+    "median_exc": -3.21,
+    "beat%": 35.8,
+    "baseline_large_avg_exc": -1.83,
+    "baseline_large_beat%": 40.6
+   },
+   "120": {
+    "n": 46,
+    "reached_Base%": 95.7,
+    "reached_Recovery%": 100.0,
+    "reached_Ready%": 47.8,
+    "still_down30%": 45.7,
+    "avg_exc": -4.16,
+    "median_exc": -5.72,
+    "beat%": 34.8,
+    "baseline_large_avg_exc": -2.23,
+    "baseline_large_beat%": 40.4
+   }
+  }
+ }
+}
