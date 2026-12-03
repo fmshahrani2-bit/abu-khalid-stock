@@ -1,0 +1,1713 @@
+{
+ "computed": "2026-12-03 16:49 UTC",
+ "stocks": 5691,
+ "industries": {
+  "Advertising/Marketing Services": {
+   "tv_sector": "Commercial Services",
+   "n": 31,
+   "examples": [
+    "OMC (Omnicom Group Inc)",
+    "PTRN (Pattern Group, Inc. Class A)",
+    "DJT (Trump Media & Technology Group Corp.)",
+    "QNST (QuinStreet, Inc.)",
+    "SBET (Sharplink, Inc.)",
+    "CRTO (Criteo SA)",
+    "BOC (Boston Omaha Corp. Class A)",
+    "ADV (Advantage Solutions Inc Class A)"
+   ]
+  },
+  "Aerospace & Defense": {
+   "tv_sector": "Electronic Technology",
+   "n": 81,
+   "examples": [
+    "GE (GE Aerospace)",
+    "RTX (RTX Corporation)",
+    "LMT (Lockheed Martin Corporation)",
+    "BA/PA (Boeing Company 6% Pfd Registered shs Ser)",
+    "BA (Boeing Company)",
+    "GD (General Dynamics Corporation)",
+    "HWM (Howmet Aerospace Inc.)",
+    "NOC (Northrop Grumman Corp.)"
+   ]
+  },
+  "Agricultural Commodities/Milling": {
+   "tv_sector": "Process Industries",
+   "n": 31,
+   "examples": [
+    "ADM (Archer-Daniels-Midland Company)",
+    "BG (Bunge Global SA)",
+    "PPC (Pilgrim's Pride Corporation)",
+    "CTVA (Corteva Inc)",
+    "SEB (Seaboard Corporation)",
+    "CALM (Cal-Maine Foods, Inc.)",
+    "TRLV (Trulieve Cannabis Corp.)",
+    "AGRO (Adecoagro S.A.)"
+   ]
+  },
+  "Air Freight/Couriers": {
+   "tv_sector": "Transportation",
+   "n": 28,
+   "examples": [
+    "UPS (United Parcel Service, Inc. Class B)",
+    "DASH (DoorDash, Inc. Class A)",
+    "FDX (FedEx Corporation)",
+    "EXPD (Expeditors International of Washington, )",
+    "CHRW (C.H. Robinson Worldwide, Inc.)",
+    "CART (Maplebear Inc.)",
+    "R (Ryder System, Inc.)",
+    "GRAB (Grab Holdings Limited Class A)"
+   ]
+  },
+  "Airlines": {
+   "tv_sector": "Transportation",
+   "n": 19,
+   "examples": [
+    "DAL (Delta Air Lines, Inc.)",
+    "UAL (United Airlines Holdings, Inc.)",
+    "LUV (Southwest Airlines Co.)",
+    "AAL (American Airlines Group Inc.)",
+    "CPA (Copa Holdings, S.A. Class A)",
+    "ALK (Alaska Air Group, Inc.)",
+    "SKYW (SkyWest, Inc)",
+    "ALGT (Allegiant Travel Company)"
+   ]
+  },
+  "Alternative Power Generation": {
+   "tv_sector": "Utilities",
+   "n": 12,
+   "examples": [
+    "BIP (Brookfield Infrastructure Partners Inc. )",
+    "TLN (Talen Energy Corp)",
+    "ENLT (Enlight Renewable Energy Ltd)",
+    "CWEN (Clearway Energy, Inc. Class C)",
+    "FRVO (Fervo Energy Company Class A)",
+    "RNW (ReNew Energy Global plc Class A)",
+    "XIFR (XPLR Infrastructure, LP)",
+    "POWB (PowerBank Corporation)"
+   ]
+  },
+  "Aluminum": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 5,
+   "examples": [
+    "AA (Alcoa Corporation)",
+    "CENX (Century Aluminum Company)",
+    "CSTM (Constellium SE Class A)",
+    "KALU (Kaiser Aluminum Corporation)",
+    "TG (Tredegar Corporation)"
+   ]
+  },
+  "Apparel/Footwear": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 34,
+   "examples": [
+    "NKE (NIKE, Inc. Class B)",
+    "RL (Ralph Lauren Corporation Class A)",
+    "LULU (lululemon athletica inc.)",
+    "DECK (Deckers Outdoor Corporation)",
+    "ONON (On Holding AG Class A)",
+    "LEVI (Levi Strauss & Co. Class A)",
+    "VFC (V.F. Corporation)",
+    "CROX (Crocs, Inc.)"
+   ]
+  },
+  "Apparel/Footwear Retail": {
+   "tv_sector": "Retail Trade",
+   "n": 29,
+   "examples": [
+    "TJX (TJX Companies Inc)",
+    "ROST (Ross Stores, Inc.)",
+    "TPR (Tapestry, Inc.)",
+    "BURL (Burlington Stores, Inc.)",
+    "GAP (Gap, Inc.)",
+    "ANF (Abercrombie & Fitch Co. Class A)",
+    "URBN (Urban Outfitters, Inc.)",
+    "VSXY (Victoria's Secret & Company)"
+   ]
+  },
+  "Auto Parts: OEM": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 33,
+   "examples": [
+    "ITW (Illinois Tool Works Inc.)",
+    "CMI (Cummins Inc.)",
+    "ITT (ITT, Inc.)",
+    "MGA (Magna International Inc.)",
+    "ALSN (Allison Transmission Holdings, Inc.)",
+    "DCI (Donaldson Company, Inc.)",
+    "ALV (Autoliv Inc.)",
+    "LEA (Lear Corporation)"
+   ]
+  },
+  "Automotive Aftermarket": {
+   "tv_sector": "Consumer Durables",
+   "n": 5,
+   "examples": [
+    "LKQ (LKQ Corporation)",
+    "DORM (Dorman Products, Inc.)",
+    "XPEL (XPEL, Inc.)",
+    "SMP (Standard Motor Products, Inc.)",
+    "GT (Goodyear Tire & Rubber Company)"
+   ]
+  },
+  "Beverages: Alcoholic": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 10,
+   "examples": [
+    "STZ (Constellation Brands, Inc. Class A)",
+    "BF.A (Brown-Forman Corporation Class A)",
+    "BF.B (Brown-Forman Corporation Class B)",
+    "TAP.A (Molson Coors Beverage Company Class A)",
+    "TAP (Molson Coors Beverage Company Class B)",
+    "SAM (Boston Beer Company, Inc. Class A)",
+    "WVVIP (Willamette Valley Vineyards Inc Red Pfd )",
+    "WVVI (Willamette Valley Vineyards, Inc.)"
+   ]
+  },
+  "Beverages: Non-Alcoholic": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 15,
+   "examples": [
+    "KO (Coca-Cola Company)",
+    "MNST (Monster Beverage Corporation)",
+    "CCEP (Coca-Cola Europacific Partners plc)",
+    "KDP (Keurig Dr Pepper Inc.)",
+    "COKE (Coca-Cola Consolidated, Inc.)",
+    "PRMB (Primo Brands Corporation Class A)",
+    "CELH (Celsius Holdings, Inc.)",
+    "FIZZ (National Beverage Corp.)"
+   ]
+  },
+  "Biotechnology": {
+   "tv_sector": "Health Technology",
+   "n": 285,
+   "examples": [
+    "AMGN (Amgen Inc.)",
+    "GILD (Gilead Sciences, Inc.)",
+    "MRNA (Moderna, Inc.)",
+    "NTRA (Natera, Inc.)",
+    "IQV (IQVIA Holdings Inc)",
+    "UTHR (United Therapeutics Corporation)",
+    "SMMT (Summit Therapeutics Inc)",
+    "NBIX (Neurocrine Biosciences, Inc.)"
+   ]
+  },
+  "Broadcasting": {
+   "tv_sector": "Consumer Services",
+   "n": 15,
+   "examples": [
+    "FOXA (Fox Corporation Class A)",
+    "FOX (Fox Corporation Class B)",
+    "SIRI (SiriusXM Holdings Inc.)",
+    "NXST (Nexstar Media Group, Inc.)",
+    "SBGI (Sinclair, Inc. Class A)",
+    "NMAX (Newsmax Inc. Class B)",
+    "EVC (Entravision Communications Corporation C)",
+    "GTN.A (Gray Media, Inc. Class A)"
+   ]
+  },
+  "Building Products": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 24,
+   "examples": [
+    "MAS (Masco Corporation)",
+    "CSL (Carlisle Companies Incorporated)",
+    "WSO (Watsco, Inc.)",
+    "WSO.B (Watsco, Inc. Class B)",
+    "AOS (A. O. Smith Corporation)",
+    "MHK (Mohawk Industries, Inc.)",
+    "SSD (Simpson Manufacturing Co., Inc.)",
+    "SPXC (SPX Technologies, Inc.)"
+   ]
+  },
+  "Cable/Satellite TV": {
+   "tv_sector": "Consumer Services",
+   "n": 8,
+   "examples": [
+    "CMCSA (Comcast Corporation Class A)",
+    "SKYD (Skydance Corporation Class B)",
+    "ECHO (EchoStar Corporation Class A)",
+    "CHTRP (Charter Communications, Inc. Cum Red Pfd)",
+    "CHTR (Charter Communications, Inc. Class A)",
+    "VSNT (Versant Media Group, Inc. Class A)",
+    "AMCX (AMC Global Media Inc. Class A)",
+    "CABO (Cable One, Inc.)"
+   ]
+  },
+  "Casinos/Gaming": {
+   "tv_sector": "Consumer Services",
+   "n": 16,
+   "examples": [
+    "FWONK (Liberty Media Corporation Series C)",
+    "FWONA (Liberty Media Corporation Series A)",
+    "LVS (Las Vegas Sands Corp.)",
+    "FLUT (Flutter Entertainment Plc)",
+    "MGM (MGM Resorts International)",
+    "WYNN (Wynn Resorts, Limited)",
+    "CZR (Caesars Entertainment, Inc.)",
+    "SGHC (Super Group (SGHC) Limited)"
+   ]
+  },
+  "Chemicals: Agricultural": {
+   "tv_sector": "Process Industries",
+   "n": 16,
+   "examples": [
+    "NTR (Nutrien Ltd.)",
+    "CF (CF Industries Holdings, Inc.)",
+    "MOS (Mosaic Company)",
+    "ICL (ICL Group Ltd.)",
+    "SMG (Scotts Miracle-Gro Company Class A)",
+    "UAN (CVR Partners, LP)",
+    "ODC (Oil-Dri Corporation of America)",
+    "LXU (LSB Industries, Inc.)"
+   ]
+  },
+  "Chemicals: Major Diversified": {
+   "tv_sector": "Process Industries",
+   "n": 12,
+   "examples": [
+    "DD (DuPont de Nemours, Inc.)",
+    "SOLS (Solstice Advanced Materials, Inc.)",
+    "ESI (Element Solutions Inc)",
+    "PRM (Perimeter Group Inc.)",
+    "AVNT (Avient Corporation)",
+    "NGVT (Ingevity Corporation)",
+    "IOSP (Innospec Inc.)",
+    "HUN (Huntsman Corporation)"
+   ]
+  },
+  "Chemicals: Specialty": {
+   "tv_sector": "Process Industries",
+   "n": 55,
+   "examples": [
+    "LIN (Linde plc)",
+    "ECL (Ecolab Inc.)",
+    "APD (Air Products and Chemicals, Inc.)",
+    "DOW (Dow, Inc.)",
+    "LYB (LyondellBasell Industries NV)",
+    "ALB (Albemarle Corporation)",
+    "ALB/PA (Albemarle Corporation Depository Shs Rep)",
+    "WLK (Westlake Corporation)"
+   ]
+  },
+  "Coal": {
+   "tv_sector": "Energy Minerals",
+   "n": 10,
+   "examples": [
+    "HCC (Warrior Met Coal, Inc.)",
+    "CNR (Core Natural Resources, Inc.)",
+    "ARLP (Alliance Resource Partners, L.P.)",
+    "BTU (Peabody Energy Corporation)",
+    "AMR (Alpha Metallurgical Resources, Inc.)",
+    "NRP (Natural Resource Partners L.P.)",
+    "METCB (Ramaco Resources, Inc. Class B)",
+    "METC (Ramaco Resources, Inc. Class A)"
+   ]
+  },
+  "Commercial Printing/Forms": {
+   "tv_sector": "Commercial Services",
+   "n": 11,
+   "examples": [
+    "WMG (Warner Music Group Corp. Class A)",
+    "CMPR (Cimpress Plc)",
+    "DLX (Deluxe Corporation)",
+    "EBF (Ennis, Inc.)",
+    "QUAD (Quad/Graphics, Inc. Class A)",
+    "TZOO (Travelzoo)",
+    "LVO (LiveOne, Inc.)",
+    "ANPA (Rich Sparkle Holdings Limited)"
+   ]
+  },
+  "Computer Communications": {
+   "tv_sector": "Electronic Technology",
+   "n": 11,
+   "examples": [
+    "RDWR (Radware Ltd.)",
+    "ALLT (Allot Ltd.)",
+    "SMRT (SmartRent Inc Class A)",
+    "SILC (Silicom Ltd.)",
+    "GNSS (Genasys, Inc.)",
+    "SPCB (SuperCom Ltd.)",
+    "FIEE (FiEE, Inc)",
+    "DCM (DeFi Capital Markets, Inc.)"
+   ]
+  },
+  "Computer Peripherals": {
+   "tv_sector": "Electronic Technology",
+   "n": 20,
+   "examples": [
+    "ANET (Arista Networks Inc)",
+    "STX (Seagate Technology Holdings PLC)",
+    "WDC (Western Digital Corporation)",
+    "SNDK (Sandisk Corporation)",
+    "P (Everpure, Inc. Class A)",
+    "NTAP (NetApp, Inc.)",
+    "LOGI (Logitech International S.A.)",
+    "EXTR (Extreme Networks, Inc.)"
+   ]
+  },
+  "Computer Processing Hardware": {
+   "tv_sector": "Electronic Technology",
+   "n": 18,
+   "examples": [
+    "DELL (Dell Technologies, Inc. Class C)",
+    "HPE (Hewlett Packard Enterprise Co.)",
+    "HPE/PC (Hewlett Packard Enterprise Co. 7.625 % C)",
+    "HPQ (HP Inc.)",
+    "SMCI (Super Micro Computer, Inc.)",
+    "SMCIP (Super Micro Computer, Inc. Depository Sh)",
+    "ZBRA (Zebra Technologies Corporation Class A)",
+    "IONQ (IonQ, Inc.)"
+   ]
+  },
+  "Construction Materials": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 15,
+   "examples": [
+    "CRH (CRH public limited company)",
+    "MLM (Martin Marietta Materials, Inc.)",
+    "VMC (Vulcan Materials Company)",
+    "AMRZ (Amrize Ltd)",
+    "JHX (James Hardie Industries PLC)",
+    "EXP (Eagle Materials Inc.)",
+    "USLM (United States Lime & Minerals, Inc.)",
+    "KNF (Knife River Corporation)"
+   ]
+  },
+  "Consumer Sundries": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 4,
+   "examples": [
+    "CENTA (Central Garden & Pet Company Class A)",
+    "CENT (Central Garden & Pet Company)",
+    "DOGZ (Dogness (International) Corp. Class A)",
+    "FMFC (Kandal M Venture Limited Class A)"
+   ]
+  },
+  "Containers/Packaging": {
+   "tv_sector": "Process Industries",
+   "n": 19,
+   "examples": [
+    "PKG (Packaging Corporation of America)",
+    "SW (Smurfit Westrock PLC)",
+    "AMCR (Amcor PLC)",
+    "BALL (Ball Corporation)",
+    "CCK (Crown Holdings, Inc.)",
+    "OC (Owens Corning)",
+    "ATR (AptarGroup, Inc.)",
+    "SON (Sonoco Products Company)"
+   ]
+  },
+  "Contract Drilling": {
+   "tv_sector": "Industrial Services",
+   "n": 10,
+   "examples": [
+    "SLB (SLB Limited)",
+    "BKR (Baker Hughes Company Class A)",
+    "RIG (Transocean Ltd.)",
+    "NE (Noble Corporation PLC Class A)",
+    "HP (Helmerich & Payne, Inc.)",
+    "SDRL (Seadrill Limited)",
+    "BORR (Borr Drilling Limited)",
+    "NBR (Nabors Industries Ltd.)"
+   ]
+  },
+  "Data Processing Services": {
+   "tv_sector": "Technology Services",
+   "n": 63,
+   "examples": [
+    "PAYX (Paychex, Inc.)",
+    "VRSK (Verisk Analytics, Inc.)",
+    "J (Jacobs Solutions Inc.)",
+    "TYL (Tyler Technologies, Inc.)",
+    "AKAM (Akamai Technologies, Inc.)",
+    "NTNX (Nutanix, Inc. Class A)",
+    "GDDY (GoDaddy, Inc. Class A)",
+    "HUT (Hut 8 Corp.)"
+   ]
+  },
+  "Department Stores": {
+   "tv_sector": "Retail Trade",
+   "n": 5,
+   "examples": [
+    "DDS (Dillard's, Inc. Class A)",
+    "OLLI (Ollie's Bargain Outlet Holdings Inc)",
+    "M (Macy's, Inc.)",
+    "KSS (Kohl's Corporation)",
+    "EVRL (Everli Global Holdings Inc. Class A)"
+   ]
+  },
+  "Discount Stores": {
+   "tv_sector": "Retail Trade",
+   "n": 3,
+   "examples": [
+    "DG (Dollar General Corporation)",
+    "DLTR (Dollar Tree, Inc.)",
+    "FIVE (Five Below, Inc.)"
+   ]
+  },
+  "Drugstore Chains": {
+   "tv_sector": "Retail Trade",
+   "n": 2,
+   "examples": [
+    "CVS (CVS Health Corporation)",
+    "GRDN (Guardian Pharmacy Services, Inc. Class A)"
+   ]
+  },
+  "Electric Utilities": {
+   "tv_sector": "Utilities",
+   "n": 71,
+   "examples": [
+    "NEE (NextEra Energy, Inc.)",
+    "SOJE (Southern Co 4.2 % Notes 2020-15.10.60 Gl)",
+    "SOJD (Southern Company 4.95 % Notes 2020-30.01)",
+    "SO (Southern Company)",
+    "DUK/PA (Duke Energy Corp Depositary Shs Repr 1/1)",
+    "DUK (Duke Energy Corporation)",
+    "CEG (Constellation Energy Corporation)",
+    "AEP (American Electric Power Company, Inc.)"
+   ]
+  },
+  "Electrical Products": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 71,
+   "examples": [
+    "GEV (GE Vernova Inc.)",
+    "ETN (Eaton Corp. Plc)",
+    "LITE (Lumentum Holdings, Inc.)",
+    "AME (AMETEK, Inc.)",
+    "ROK (Rockwell Automation, Inc.)",
+    "HUBB (Hubbell Incorporated)",
+    "GNRC (Generac Holdings Inc.)",
+    "INIO (INNIO N.V.)"
+   ]
+  },
+  "Electronic Components": {
+   "tv_sector": "Electronic Technology",
+   "n": 24,
+   "examples": [
+    "APH (Amphenol Corporation Class A)",
+    "GLW (Corning Inc)",
+    "CLS (Celestica Inc.)",
+    "NVT (nVent Electric plc)",
+    "TTMI (TTM Technologies, Inc.)",
+    "VICR (Vicor Corporation)",
+    "CAMT (Camtek Ltd)",
+    "BELFA (Bel Fuse Inc. Class A)"
+   ]
+  },
+  "Electronic Equipment/Instruments": {
+   "tv_sector": "Electronic Technology",
+   "n": 41,
+   "examples": [
+    "EMR (Emerson Electric Co.)",
+    "KEYS (Keysight Technologies Inc)",
+    "Q (Qnity Electronics, Inc.)",
+    "FTV (Fortive Corp.)",
+    "NXT (Nextpower Inc.)",
+    "NVMI (Nova Ltd.)",
+    "ONTO (Onto Innovation, Inc.)",
+    "CGNX (Cognex Corporation)"
+   ]
+  },
+  "Electronic Production Equipment": {
+   "tv_sector": "Electronic Technology",
+   "n": 28,
+   "examples": [
+    "VRT (Vertiv Holdings Co. Class A)",
+    "BE (Bloom Energy Corporation Class A)",
+    "TER (Teradyne, Inc.)",
+    "FLEX (Flex Ltd)",
+    "LFUS (Littelfuse, Inc.)",
+    "AEIS (Advanced Energy Industries, Inc.)",
+    "SANM (Sanmina Corporation)",
+    "PLXS (Plexus Corp.)"
+   ]
+  },
+  "Electronics Distributors": {
+   "tv_sector": "Distribution Services",
+   "n": 10,
+   "examples": [
+    "SNX (TD SYNNEX Corporation)",
+    "ARW (Arrow Electronics, Inc.)",
+    "AVT (Avnet, Inc.)",
+    "REZI (Resideo Technologies, Inc.)",
+    "SCSC (ScanSource, Inc.)",
+    "CLMB (Climb Global Solutions, Inc.)",
+    "AENT (Alliance Entertainment Holding Corporati)",
+    "FOXX (Foxx Development Holdings Inc.)"
+   ]
+  },
+  "Electronics/Appliance Stores": {
+   "tv_sector": "Retail Trade",
+   "n": 4,
+   "examples": [
+    "BBY (Best Buy Co., Inc.)",
+    "GME (GameStop Corp. Class A)",
+    "PLBL (Polibeli Group Ltd Class A)",
+    "QVCG (QVC Group, Inc.)"
+   ]
+  },
+  "Electronics/Appliances": {
+   "tv_sector": "Consumer Durables",
+   "n": 20,
+   "examples": [
+    "SN (SharkNinja, Inc.)",
+    "IMAX (IMAX Corporation)",
+    "SONO (Sonos, Inc.)",
+    "WHR/PA (Whirlpool Corporation Conv Pfd Registere)",
+    "SPB (Spectrum Brands Holdings, Inc.)",
+    "WHR (Whirlpool Corporation)",
+    "HBB (Hamilton Beach Brands Holding Co. Class )",
+    "TBCH (Turtle Beach Corporation)"
+   ]
+  },
+  "Engineering & Construction": {
+   "tv_sector": "Industrial Services",
+   "n": 64,
+   "examples": [
+    "PWR (Quanta Services, Inc.)",
+    "FER (Ferrovial N.V.)",
+    "FIX (Comfort Systems USA, Inc.)",
+    "EME (EMCOR Group, Inc.)",
+    "OTIS (Otis Worldwide Corporation)",
+    "APG (APi Group Corporation)",
+    "MTZ (MasTec, Inc.)",
+    "ACM (AECOM)"
+   ]
+  },
+  "Environmental Services": {
+   "tv_sector": "Industrial Services",
+   "n": 18,
+   "examples": [
+    "WM (Waste Management, Inc.)",
+    "RSG (Republic Services, Inc.)",
+    "WCN (Waste Connections, Inc.)",
+    "GFL (GFL Environmental Inc)",
+    "CLH (Clean Harbors, Inc.)",
+    "CWST (Casella Waste Systems, Inc. Class A)",
+    "ONT (Onterris, Inc.)",
+    "NVRI (Enviri Corporation)"
+   ]
+  },
+  "Finance/Rental/Leasing": {
+   "tv_sector": "Finance",
+   "n": 125,
+   "examples": [
+    "V (Visa Inc. Class A)",
+    "MA (Mastercard Incorporated Class A)",
+    "AXP (American Express Company)",
+    "URI (United Rentals, Inc.)",
+    "RKT (Rocket Companies, Inc. Class A)",
+    "SUNB (Sunbelt Rentals Holdings Inc)",
+    "AER (AerCap Holdings NV)",
+    "AFRM (Affirm Holdings, Inc. Class A)"
+   ]
+  },
+  "Financial Conglomerates": {
+   "tv_sector": "Finance",
+   "n": 382,
+   "examples": [
+    "STRK (Strategy Inc 8 % Pfd Registered shs Seri)",
+    "STRF (Strategy Inc 10 % Perp Strife Pfd Regist)",
+    "STRC (Strategy Inc 11.5% Perp Stretch PFD Regi)",
+    "STRD (Strategy Inc 10 % Perp Stride Pfd Regist)",
+    "MSTR (Strategy Inc Class A)",
+    "ARCC (Ares Capital Corporation)",
+    "BMNP (BitMine Immersion Technologies Inc Non-C)",
+    "BMNR (BitMine Immersion Technologies Inc)"
+   ]
+  },
+  "Financial Publishing/Services": {
+   "tv_sector": "Commercial Services",
+   "n": 8,
+   "examples": [
+    "SPGI (S&P Global, Inc.)",
+    "MCO (Moody's Corporation)",
+    "MSCI (MSCI Inc. Class A)",
+    "EFX (Equifax Inc.)",
+    "TRU (TransUnion)",
+    "FICO (Fair Isaac Corporation)",
+    "FDS (FactSet Research Systems Inc.)",
+    "MORN (Morningstar, Inc.)"
+   ]
+  },
+  "Food Distributors": {
+   "tv_sector": "Distribution Services",
+   "n": 11,
+   "examples": [
+    "SYY (Sysco Corporation)",
+    "USFD (US Foods Holding Corp.)",
+    "CHEF (Chefs' Warehouse, Inc.)",
+    "UNFI (United Natural Foods, Inc.)",
+    "DOLE (Dole Plc)",
+    "AGCC (Agencia Comercial Spirits Ltd. Class A)",
+    "DNUT (Krispy Kreme, Inc.)",
+    "HFFG (HF Foods Group, Inc.)"
+   ]
+  },
+  "Food Retail": {
+   "tv_sector": "Retail Trade",
+   "n": 15,
+   "examples": [
+    "KR (Kroger Co.)",
+    "TBBB (BBB Foods, Inc. Class A)",
+    "ACI (Albertsons Companies, Inc. Class A)",
+    "SFM (Sprouts Farmers Market, Inc.)",
+    "WMK (Weis Markets, Inc.)",
+    "YSWY (Yesway, Inc. Class A)",
+    "IMKTA (Ingles Markets, Incorporated Class A)",
+    "GO (Grocery Outlet Holding Corp.)"
+   ]
+  },
+  "Food: Major Diversified": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 8,
+   "examples": [
+    "KHC (Kraft Heinz Company)",
+    "GIS (General Mills, Inc.)",
+    "CAG (Conagra Brands, Inc.)",
+    "HLF (Herbalife Ltd.)",
+    "SMPL (Simply Good Foods Co)",
+    "BGS (B&G Foods, Inc.)",
+    "BYND (Beyond Meat, Inc.)",
+    "HAIN (Hain Celestial Group, Inc.)"
+   ]
+  },
+  "Food: Meat/Fish/Dairy": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 8,
+   "examples": [
+    "TSN (Tyson Foods, Inc. Class A)",
+    "JBS (JBS N.V. Class A)",
+    "MICC (Magnum Ice Cream Co. N.V.)",
+    "HRL (Hormel Foods Corporation)",
+    "SFD (Smithfield Foods, Inc.)",
+    "MAMA (Mama's Creations, Inc.)",
+    "LWAY (Lifeway Foods, Inc.)",
+    "SGRX (SANGRIX INC. Class A)"
+   ]
+  },
+  "Food: Specialty/Candy": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 38,
+   "examples": [
+    "PEP (PepsiCo, Inc.)",
+    "MDLZ (Mondelez International, Inc. Class A)",
+    "HSY (Hershey Company)",
+    "IFF (International Flavors & Fragrances Inc.)",
+    "SJM (J.M. Smucker Company)",
+    "MKC (McCormick & Company, Incorporated)",
+    "MKC.V (McCormick & Company, Incorporated)",
+    "DAR (Darling Ingredients Inc)"
+   ]
+  },
+  "Forest Products": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 5,
+   "examples": [
+    "LPX (Louisiana-Pacific Corporation)",
+    "TREX (Trex Company, Inc.)",
+    "WFG (West Fraser Timber Co. Ltd.)",
+    "UFPI (UFP Industries, Inc.)",
+    "JELD (JELD-WEN Holding, Inc.)"
+   ]
+  },
+  "Gas Distributors": {
+   "tv_sector": "Utilities",
+   "n": 23,
+   "examples": [
+    "TRGP (Targa Resources Corp.)",
+    "OKE (ONEOK, Inc.)",
+    "SRE (Sempra)",
+    "CQP (Cheniere Energy Partners, L.P.)",
+    "ATO (Atmos Energy Corporation)",
+    "NI (NiSource Inc)",
+    "HZN (Bright Horizon Energy Corporation)",
+    "SWX (Southwest Gas Holdings, Inc.)"
+   ]
+  },
+  "General Government": {
+   "tv_sector": "Government",
+   "n": 2,
+   "examples": [
+    "TVC (Tennessee Valley Authority Putable Autom)",
+    "TVE (Tennessee Valley Authority 6 1/2 % Putab)"
+   ]
+  },
+  "Home Furnishings": {
+   "tv_sector": "Consumer Durables",
+   "n": 17,
+   "examples": [
+    "SGI (Somnigroup International Inc.)",
+    "PATK (Patrick Industries, Inc.)",
+    "ARHS (Arhaus, Inc. Class A)",
+    "MBC (MasterBrand Inc)",
+    "LZB (La-Z-Boy Incorporated)",
+    "HELE (Helen of Troy Limited)",
+    "ETD (Ethan Allen Interiors Inc.)",
+    "FLXS (Flexsteel Industries, Inc.)"
+   ]
+  },
+  "Home Improvement Chains": {
+   "tv_sector": "Retail Trade",
+   "n": 5,
+   "examples": [
+    "HD (Home Depot, Inc.)",
+    "LOW (Lowe's Companies, Inc.)",
+    "BLDR (Builders FirstSource, Inc.)",
+    "FND (Floor & Decor Holdings, Inc. Class A)",
+    "MWYN (Marwynn Holdings, Inc.)"
+   ]
+  },
+  "Homebuilding": {
+   "tv_sector": "Consumer Durables",
+   "n": 24,
+   "examples": [
+    "DHI (D.R. Horton, Inc.)",
+    "PHM (PulteGroup, Inc.)",
+    "LEN.B (Lennar Corporation Class B)",
+    "LEN (Lennar Corporation Class A)",
+    "NVR (NVR, Inc.)",
+    "TOL (Toll Brothers, Inc.)",
+    "FTDR (Frontdoor, Inc.)",
+    "CVCO (Cavco Industries, Inc.)"
+   ]
+  },
+  "Hospital/Nursing Management": {
+   "tv_sector": "Health Services",
+   "n": 12,
+   "examples": [
+    "HCA (HCA Healthcare Inc)",
+    "THC (Tenet Healthcare Corporation)",
+    "UHS (Universal Health Services, Inc. Class B)",
+    "PACS (PACS Group, Inc.)",
+    "CHE (Chemed Corporation)",
+    "SGRY (Surgery Partners, Inc.)",
+    "NHC (National HealthCare Corporation)",
+    "BKD (Brookdale Senior Living Inc.)"
+   ]
+  },
+  "Hotels/Resorts/Cruise lines": {
+   "tv_sector": "Consumer Services",
+   "n": 20,
+   "examples": [
+    "MAR (Marriott International, Inc. Class A)",
+    "ABNB (Airbnb, Inc. Class A)",
+    "RCL (Royal Caribbean Group)",
+    "HLT (Hilton Worldwide Holdings Inc.)",
+    "VIK (Viking Holdings Ltd)",
+    "CCL (Carnival Corporation Ltd.)",
+    "H (Hyatt Hotels Corporation Class A)",
+    "NCLH (Norwegian Cruise Line Holdings Ltd.)"
+   ]
+  },
+  "Household/Personal Care": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 21,
+   "examples": [
+    "PG (Procter & Gamble Company)",
+    "CL (Colgate-Palmolive Company)",
+    "KMB (Kimberly-Clark Corporation)",
+    "EL (Estee Lauder Companies Inc. Class A)",
+    "CHD (Church & Dwight Co., Inc.)",
+    "CLX (Clorox Company)",
+    "ELF (e.l.f. Beauty, Inc.)",
+    "REYN (Reynolds Consumer Products Inc)"
+   ]
+  },
+  "Industrial Conglomerates": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 3,
+   "examples": [
+    "MMM (3M Company)",
+    "AIIR (AIR Global PLC Class A)",
+    "ISPR (Ispire Technology, Inc.)"
+   ]
+  },
+  "Industrial Machinery": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 102,
+   "examples": [
+    "AMAT (Applied Materials, Inc.)",
+    "LRCX (Lam Research Corporation)",
+    "PH (Parker-Hannifin Corporation)",
+    "TT (Trane Technologies plc)",
+    "JCI (Johnson Controls International plc)",
+    "HON (Honeywell International Inc.)",
+    "CARR (Carrier Global Corp.)",
+    "IR (Ingersoll Rand Inc.)"
+   ]
+  },
+  "Industrial Specialties": {
+   "tv_sector": "Process Industries",
+   "n": 18,
+   "examples": [
+    "SHW (Sherwin-Williams Company)",
+    "PPG (PPG Industries, Inc.)",
+    "RPM (RPM International Inc.)",
+    "AXTA (Axalta Coating Systems Ltd.)",
+    "CSW (CSW Industrials, Inc.)",
+    "AZZ (AZZ Inc.)",
+    "WDFC (WD-40 Company)",
+    "FUL (H.B. Fuller Company)"
+   ]
+  },
+  "Information Technology Services": {
+   "tv_sector": "Technology Services",
+   "n": 85,
+   "examples": [
+    "IBM (International Business Machines Corporat)",
+    "ACN (Accenture Plc Class A)",
+    "NET (Cloudflare Inc Class A)",
+    "FTNT (Fortinet, Inc.)",
+    "WDAY (Workday, Inc. Class A)",
+    "CTSH (Cognizant Technology Solutions Corporati)",
+    "RBRK (Rubrik, Inc. Class A)",
+    "CDW (CDW Corporation)"
+   ]
+  },
+  "Insurance Brokers/Services": {
+   "tv_sector": "Finance",
+   "n": 18,
+   "examples": [
+    "MRSH (Marsh & McLennan Companies, Inc.)",
+    "AJG (Arthur J. Gallagher & Co.)",
+    "AON (Aon Plc Class A)",
+    "WTW (Willis Towers Watson Public Limited Comp)",
+    "BRO (Brown & Brown, Inc.)",
+    "RYAN (Ryan Specialty Holdings, Inc. Class A)",
+    "CRVL (CorVel Corporation)",
+    "BWIN (Baldwin Insurance Group, Inc. Class A)"
+   ]
+  },
+  "Integrated Oil": {
+   "tv_sector": "Energy Minerals",
+   "n": 42,
+   "examples": [
+    "XOM (Exxonmobil Holdings Corporation)",
+    "CVX (Chevron Corporation)",
+    "TTE (TotalEnergies SE)",
+    "CNQ (Canadian Natural Resources Limited)",
+    "EOG (EOG Resources, Inc.)",
+    "SU (Suncor Energy Inc.)",
+    "IMO (Imperial Oil Limited)",
+    "OXY (Occidental Petroleum Corporation)"
+   ]
+  },
+  "Internet Retail": {
+   "tv_sector": "Retail Trade",
+   "n": 28,
+   "examples": [
+    "AMZN (Amazon.com, Inc.)",
+    "MELI (MercadoLibre, Inc.)",
+    "EBAY (eBay Inc.)",
+    "CPNG (Coupang, Inc. Class A)",
+    "CHWY (Chewy, Inc. Class A)",
+    "ETSY (Etsy, Inc.)",
+    "GLBE (Global-e Online Ltd.)",
+    "GIC (Global Industrial Company)"
+   ]
+  },
+  "Internet Software/Services": {
+   "tv_sector": "Technology Services",
+   "n": 77,
+   "examples": [
+    "GOOGM (Alphabet Inc. Depository Shs Repr 1/20th)",
+    "GOOGN (Alphabet Inc. Depository Shs Repr 1/20th)",
+    "GOOGL (Alphabet Inc. Class A)",
+    "GOOG (Alphabet Inc. Class C)",
+    "METAM (Meta Platforms Inc Depositary Shs Repr 1)",
+    "META (Meta Platforms Inc Class A)",
+    "NFLX (Netflix, Inc.)",
+    "SPOT (Spotify Technology SA)"
+   ]
+  },
+  "Investment Banks/Brokers": {
+   "tv_sector": "Finance",
+   "n": 56,
+   "examples": [
+    "GS/PD (Goldman Sachs Group, Inc. Depositary Rep)",
+    "GS/PA (Goldman Sachs Group, Inc. Deposit Repr 1)",
+    "GS/PC (Goldman Sachs Group, Inc. Depositary Rep)",
+    "GS (Goldman Sachs Group, Inc.)",
+    "SCHW/PD (Charles Schwab Corp Depositary Shs Repr )",
+    "SCHW/PJ (Charles Schwab Corp Depositary Shs Repr )",
+    "SCHW (Charles Schwab Corp)",
+    "IBKR (Interactive Brokers Group, Inc. Class A)"
+   ]
+  },
+  "Investment Managers": {
+   "tv_sector": "Finance",
+   "n": 83,
+   "examples": [
+    "MS/PE (Morgan Stanley Deposit Shs Repr 1/1000th)",
+    "MS/PK (Morgan Stanley Deposit Shs Repr 1/1000th)",
+    "MS/PL (Morgan Stanley Depositary Shs Repr 1/100)",
+    "MS/PF (Morgan Stanley Deposit Shs Repr 1/1000th)",
+    "MS/PO (Morgan Stanley Depositary Shs Repr 1/100)",
+    "MS/PQ (Morgan Stanley Pfd Registered shs Series)",
+    "MS/PI (Morgan Stanley Deposit Shs Repr 1/1000th)",
+    "MS/PA (Morgan Stanley Deposit Shs Repr 1/1000th)"
+   ]
+  },
+  "Investment Trusts/Mutual Funds": {
+   "tv_sector": "Miscellaneous",
+   "n": 101,
+   "examples": [
+    "TPL (Texas Pacific Land Corporation)",
+    "VNOM (Viper Energy, Inc.)",
+    "BXSL (Blackstone Secured Lending Fund)",
+    "PSUS (Pershing Square USA, Ltd.)",
+    "FSK (FS KKR Capital Corp.)",
+    "BSM (Black Stone Minerals LP)",
+    "KRP (Kimbell Royalty Partners LP)",
+    "TRIN (Trinity Capital, Inc.)"
+   ]
+  },
+  "Life/Health Insurance": {
+   "tv_sector": "Finance",
+   "n": 27,
+   "examples": [
+    "MFC (Manulife Financial Corporation)",
+    "PRS (Prudential Financial, Inc. 5.625 % Bonds)",
+    "PFH (Prudential Financial, Inc. 4.125 % Notes)",
+    "PRU (Prudential Financial, Inc.)",
+    "RGA (Reinsurance Group of America, Incorporat)",
+    "CRBG (Corebridge Financial, Inc.)",
+    "EQH/PC (Equitable Holdings, Inc. Depositary Shs )",
+    "EQH/PA (Equitable Holdings, Inc. Depositary Shs )"
+   ]
+  },
+  "Major Banks": {
+   "tv_sector": "Finance",
+   "n": 133,
+   "examples": [
+    "JPM/PJ (JPMorgan Chase & Co. Depositary Shs Repr)",
+    "JPM/PC (JPMorgan Chase & Co Depositary Shs Repr )",
+    "JPM/PD (JPMorgan Chase & Co Depositary Shs Repr )",
+    "JPM/PL (JPMorgan Chase & Co. Depositary Shs Repr)",
+    "JPM/PK (JPMorgan Chase & Co. Depositary Shs Repr)",
+    "JPM/PM (JPMorgan Chase & Co Depositary Shs Repr )",
+    "JPM (JPMorgan Chase & Co.)",
+    "BAC/PE (Bank of America Corp Deposit Shs Repr 1/)"
+   ]
+  },
+  "Major Telecommunications": {
+   "tv_sector": "Communications",
+   "n": 15,
+   "examples": [
+    "BCE (BCE Inc.)",
+    "LUMN (Lumen Technologies, Inc.)",
+    "LBTYB (Liberty Global Ltd. Class B)",
+    "LBTYA (Liberty Global Ltd. Class A)",
+    "LBTYK (Liberty Global Ltd. Class C)",
+    "IDT (IDT Corporation Class B)",
+    "LILAP (Liberty Latin America Ltd. 9% Cum Perp R)",
+    "LILAK (Liberty Latin America Ltd. Class C)"
+   ]
+  },
+  "Managed Health Care": {
+   "tv_sector": "Health Services",
+   "n": 8,
+   "examples": [
+    "UNH (UnitedHealth Group Incorporated)",
+    "ELV (Elevance Health, Inc.)",
+    "CI (Cigna Group)",
+    "HUM (Humana Inc.)",
+    "CNC (Centene Corporation)",
+    "MOH (Molina Healthcare, Inc.)",
+    "OSCR (Oscar Health, Inc. Class A)",
+    "ALHC (Alignment Healthcare, Inc.)"
+   ]
+  },
+  "Marine Shipping": {
+   "tv_sector": "Transportation",
+   "n": 69,
+   "examples": [
+    "FRO (Frontline Plc)",
+    "KEX (Kirby Corporation)",
+    "MATX (Matson, Inc.)",
+    "CMBT (CMB.TECH NV)",
+    "INSW (International Seaways, Inc.)",
+    "HAFN (Hafnia Limited)",
+    "STNG (Scorpio Tankers Inc.)",
+    "TDW (Tidewater Inc)"
+   ]
+  },
+  "Media Conglomerates": {
+   "tv_sector": "Consumer Services",
+   "n": 2,
+   "examples": [
+    "SPHR (Sphere Entertainment Co. Class A)",
+    "THH (TryHard Holdings Limited)"
+   ]
+  },
+  "Medical Distributors": {
+   "tv_sector": "Distribution Services",
+   "n": 9,
+   "examples": [
+    "MCK (McKesson Corporation)",
+    "COR (Cencora, Inc.)",
+    "CAH (Cardinal Health, Inc.)",
+    "HSIC (Henry Schein, Inc.)",
+    "POM (PomDoctor Ltd. Class A)",
+    "MYO (Myomo, Inc.)",
+    "MEDS (DataMeds AI, Inc.)",
+    "RDGT (Ridgetech, Inc.)"
+   ]
+  },
+  "Medical Specialties": {
+   "tv_sector": "Health Technology",
+   "n": 202,
+   "examples": [
+    "TMO (Thermo Fisher Scientific Inc.)",
+    "ABT (Abbott Laboratories)",
+    "DHR (Danaher Corporation)",
+    "ISRG (Intuitive Surgical, Inc.)",
+    "MDT (Medtronic Plc)",
+    "SYK (Stryker Corporation)",
+    "BSX (Boston Scientific Corporation)",
+    "EW (Edwards Lifesciences Corporation)"
+   ]
+  },
+  "Medical/Nursing Services": {
+   "tv_sector": "Health Services",
+   "n": 55,
+   "examples": [
+    "LH (Labcorp Holdings Inc.)",
+    "SOLV (Solventum Corporation)",
+    "BTSG (BrightSpring Health Services, Inc.)",
+    "EHC (Encompass Health Corporation)",
+    "ENSG (Ensign Group, Inc.)",
+    "DVA (DaVita Inc.)",
+    "CON (Concentra Group Holdings Parent, Inc.)",
+    "RDNT (RadNet, Inc.)"
+   ]
+  },
+  "Metal Fabrication": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 18,
+   "examples": [
+    "RBC (RBC Bearings Incorporated)",
+    "MLI (Mueller Industries, Inc.)",
+    "VMI (Valmont Industries, Inc.)",
+    "USAR (USA Rare Earth, Inc. Class A)",
+    "ROCK (Gibraltar Industries, Inc.)",
+    "PKOH (Park-Ohio Holdings Corp.)",
+    "ELMT (Elmet Group Co.)",
+    "CIX (CompX International Inc. Class A)"
+   ]
+  },
+  "Miscellaneous": {
+   "tv_sector": "Miscellaneous",
+   "n": 4,
+   "examples": [
+    "AGXI (Ace Green Holdings, Inc.)",
+    "GAME (GameSquare Holdings Inc)",
+    "DSY (Big Tree Cloud Holdings Limited)",
+    "DAIC (Cid Holdco Inc)"
+   ]
+  },
+  "Miscellaneous Commercial Services": {
+   "tv_sector": "Commercial Services",
+   "n": 152,
+   "examples": [
+    "SHOP (Shopify, Inc. Class A)",
+    "CTAS (Cintas Corporation)",
+    "PYPL (PayPal Holdings, Inc.)",
+    "VYLR (Vylor Inc)",
+    "XYZ (Block, Inc. Class A)",
+    "CPAY (Corpay, Inc.)",
+    "FISV (Fiserv, Inc.)",
+    "ROL (Rollins, Inc.)"
+   ]
+  },
+  "Miscellaneous Manufacturing": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 12,
+   "examples": [
+    "WMS (Advanced Drainage Systems, Inc.)",
+    "AWI (Armstrong World Industries, Inc.)",
+    "BRC (Brady Corporation Class A)",
+    "YETI (YETI Holdings, Inc.)",
+    "LCII (LCI Industries)",
+    "MYE (Myers Industries, Inc.)",
+    "SWIM (Latham Group Inc)",
+    "DAKT (Daktronics, Inc.)"
+   ]
+  },
+  "Motor Vehicles": {
+   "tv_sector": "Consumer Durables",
+   "n": 29,
+   "examples": [
+    "TSLA (Tesla, Inc.)",
+    "RACE (Ferrari NV)",
+    "GM (General Motors Company)",
+    "F (Ford Motor Company)",
+    "RIVN (Rivian Automotive, Inc. Class A)",
+    "STLA (Stellantis N.V.)",
+    "OSK (Oshkosh Corp)",
+    "FSS (Federal Signal Corporation)"
+   ]
+  },
+  "Movies/Entertainment": {
+   "tv_sector": "Consumer Services",
+   "n": 43,
+   "examples": [
+    "DIS (Walt Disney Company)",
+    "LYV (Live Nation Entertainment, Inc.)",
+    "TKO (TKO Group Holdings, Inc. Class A)",
+    "LLYVK (Liberty Live Holdings, Inc. Series -C-)",
+    "LLYVA (Liberty Live Holdings, Inc. Registered S)",
+    "DKNG (DraftKings, Inc. Class A)",
+    "MSGK (MSG Knickerbockers Corp. Class A)",
+    "CHDN (Churchill Downs Incorporated)"
+   ]
+  },
+  "Multi-Line Insurance": {
+   "tv_sector": "Finance",
+   "n": 50,
+   "examples": [
+    "PGR (Progressive Corporation)",
+    "ALL/PB (Allstate Corporation Debentures 2013-15.)",
+    "ALL/PJ (Allstate Corporation Non-Cum Perp Pfd De)",
+    "ALL/PI (Allstate Corporation Depositary Shs Repr)",
+    "ALL/PH (Allstate Corporation Depositary Shs Repr)",
+    "ALL (Allstate Corporation)",
+    "MET/PE (MetLife, Inc. Depositary Shs Repr 1/1000)",
+    "MET/PF (MetLife, Inc. Depositary Shs Repr 1/1000)"
+   ]
+  },
+  "Office Equipment/Supplies": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 4,
+   "examples": [
+    "HNI (HNI Corporation)",
+    "MLKN (MillerKnoll, Inc.)",
+    "ACCO (ACCO Brands Corporation)",
+    "VIRC (Virco Mfg. Corporation)"
+   ]
+  },
+  "Oil & Gas Pipelines": {
+   "tv_sector": "Industrial Services",
+   "n": 30,
+   "examples": [
+    "ENB (Enbridge Inc.)",
+    "WMB (Williams Companies, Inc.)",
+    "EPD (Enterprise Products Partners L.P.)",
+    "KMI (Kinder Morgan Inc Class P)",
+    "TRP (TC Energy Corporation)",
+    "ET/PI (Energy Transfer LP Fixed Rate Perp Pfd U)",
+    "ET (Energy Transfer LP)",
+    "LNG (Cheniere Energy, Inc.)"
+   ]
+  },
+  "Oil & Gas Production": {
+   "tv_sector": "Energy Minerals",
+   "n": 40,
+   "examples": [
+    "COP (ConocoPhillips)",
+    "FANG (Diamondback Energy, Inc.)",
+    "RRC (Range Resources Corporation)",
+    "AR (Antero Resources Corporation)",
+    "MGY (Magnolia Oil & Gas Corp. Class A)",
+    "WFRD (Weatherford International Corp)",
+    "CNX (CNX Resources Corporation)",
+    "MUR (Murphy Oil Corporation)"
+   ]
+  },
+  "Oil Refining/Marketing": {
+   "tv_sector": "Energy Minerals",
+   "n": 11,
+   "examples": [
+    "MPC (Marathon Petroleum Corporation)",
+    "VLO (Valero Energy Corporation)",
+    "PSX (Phillips 66)",
+    "DINO (HF Sinclair Corporation)",
+    "PBF (PBF Energy, Inc. Class A)",
+    "CVI (CVR Energy, Inc.)",
+    "DK (Delek US Holdings Inc)",
+    "PARR (Par Pacific Holdings Inc)"
+   ]
+  },
+  "Oilfield Services/Equipment": {
+   "tv_sector": "Industrial Services",
+   "n": 32,
+   "examples": [
+    "HAL (Halliburton Company)",
+    "FTI (TechnipFMC plc)",
+    "NOV (NOV Inc.)",
+    "SEI (Solaris Energy Infrastructure, Inc. Clas)",
+    "WHD (Cactus, Inc. Class A)",
+    "AROC (Archrock Inc.)",
+    "KGS (Kodiak Gas Services, Inc.)",
+    "USAC (USA Compression Partners LP)"
+   ]
+  },
+  "Other Consumer Services": {
+   "tv_sector": "Consumer Services",
+   "n": 34,
+   "examples": [
+    "BKNG (Booking Holdings Inc.)",
+    "EXPE (Expedia Group, Inc.)",
+    "LTH (Life Time Group Holdings, Inc.)",
+    "SCI (Service Corporation International)",
+    "HRB (H&R Block, Inc.)",
+    "GHC (Graham Holdings Co. Class B)",
+    "VVV (Valvoline, Inc.)",
+    "PLNT (Planet Fitness, Inc. Class A)"
+   ]
+  },
+  "Other Consumer Specialties": {
+   "tv_sector": "Consumer Durables",
+   "n": 2,
+   "examples": [
+    "FOSL (Fossil Group, Inc.)",
+    "MOV (Movado Group, Inc.)"
+   ]
+  },
+  "Other Metals/Minerals": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 68,
+   "examples": [
+    "SCCO (Southern Copper Corporation)",
+    "FCX (Freeport-McMoRan, Inc.)",
+    "CCJ (Cameco Corporation)",
+    "TECK (Teck Resources Limited Class B)",
+    "ATI (ATI Inc)",
+    "CRS (Carpenter Technology Corporation)",
+    "HBM (Hudbay Minerals Inc)",
+    "MP (MP Materials Corp Class A)"
+   ]
+  },
+  "Other Transportation": {
+   "tv_sector": "Transportation",
+   "n": 13,
+   "examples": [
+    "UBER (Uber Technologies, Inc.)",
+    "PFGC (Performance Food Group Co)",
+    "SARO (StandardAero, Inc.)",
+    "LYFT (Lyft, Inc. Class A)",
+    "VNT (Vontier Corp)",
+    "CAAP (Corporacion America Airports S.A.)",
+    "VRRM (Verra Mobility Corp. Class A)",
+    "SWVL (SWVL Holdings Corp Class A)"
+   ]
+  },
+  "Packaged Software": {
+   "tv_sector": "Technology Services",
+   "n": 342,
+   "examples": [
+    "MSFT (Microsoft Corporation)",
+    "ANT (Anthropic, PBC Class A)",
+    "PLTR (Palantir Technologies Inc. Class A)",
+    "PANW (Palo Alto Networks, Inc.)",
+    "ORCL (Oracle Corporation)",
+    "ORCL/PD (Oracle Corporation Depositary Shs Repr 1)",
+    "CRWD (CrowdStrike Holdings, Inc. Class A)",
+    "CRM (Salesforce, Inc.)"
+   ]
+  },
+  "Personnel Services": {
+   "tv_sector": "Commercial Services",
+   "n": 24,
+   "examples": [
+    "KFY (Korn Ferry)",
+    "RHI (Robert Half Inc.)",
+    "MAN (ManpowerGroup Inc.)",
+    "AMN (AMN Healthcare Services, Inc.)",
+    "UPWK (Upwork, Inc.)",
+    "KFRC (Kforce Inc.)",
+    "BBSI (Barrett Business Services, Inc.)",
+    "KELYB (Kelly Services, Inc. Class B)"
+   ]
+  },
+  "Pharmaceuticals: Generic": {
+   "tv_sector": "Health Technology",
+   "n": 1,
+   "examples": [
+    "TEVA (Teva Pharmaceutical Industries Limited)"
+   ]
+  },
+  "Pharmaceuticals: Major": {
+   "tv_sector": "Health Technology",
+   "n": 310,
+   "examples": [
+    "LLY (Eli Lilly and Company)",
+    "JNJ (Johnson & Johnson)",
+    "ABBV (AbbVie, Inc.)",
+    "MRK (Merck & Co., Inc.)",
+    "AZN (AstraZeneca PLC)",
+    "PFE (Pfizer Inc.)",
+    "VRTX (Vertex Pharmaceuticals Incorporated)",
+    "BMY (Bristol-Myers Squibb Company)"
+   ]
+  },
+  "Pharmaceuticals: Other": {
+   "tv_sector": "Health Technology",
+   "n": 25,
+   "examples": [
+    "RVMD (Revolution Medicines, Inc.)",
+    "BHC (Bausch Health Companies Inc.)",
+    "CRON (Cronos Group Inc)",
+    "AVBP (ArriVent BioPharma, Inc.)",
+    "USNA (USANA Health Sciences, Inc.)",
+    "ARTV (Artiva Biotherapeutics, Inc.)",
+    "NATR (Nature's Sunshine Products, Inc.)",
+    "NAGE (Niagen Bioscience, Inc.)"
+   ]
+  },
+  "Precious Metals": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 72,
+   "examples": [
+    "NEM (Newmont Corporation)",
+    "AEM (Agnico Eagle Mines Limited)",
+    "WPM (Wheaton Precious Metals Corp)",
+    "B (Barrick Mining Corporation)",
+    "FNV (Franco-Nevada Corporation)",
+    "AU (Anglogold Ashanti PLC)",
+    "KGC (Kinross Gold Corporation)",
+    "RGLD (Royal Gold, Inc.)"
+   ]
+  },
+  "Property/Casualty Insurance": {
+   "tv_sector": "Finance",
+   "n": 48,
+   "examples": [
+    "BRK.B (Berkshire Hathaway Inc. Class B)",
+    "BRK.A (Berkshire Hathaway Inc. Class A)",
+    "CB (Chubb Limited)",
+    "TRV (Travelers Companies, Inc.)",
+    "HIG/PG (Hartford Insurance Group, Inc. Depositar)",
+    "HIG (Hartford Insurance Group, Inc.)",
+    "MKL (Markel Group Inc.)",
+    "L (Loews Corporation)"
+   ]
+  },
+  "Publishing: Books/Magazines": {
+   "tv_sector": "Consumer Services",
+   "n": 5,
+   "examples": [
+    "WLYB (John Wiley & Sons, Inc. Class B)",
+    "WLY (John Wiley & Sons, Inc. Class A)",
+    "SCHL (Scholastic Corporation)",
+    "VALU (Value Line, Inc.)",
+    "EDUC (Educational Development Corporation)"
+   ]
+  },
+  "Publishing: Newspapers": {
+   "tv_sector": "Consumer Services",
+   "n": 7,
+   "examples": [
+    "NWS (News Corporation Class B)",
+    "NWSA (News Corporation Class A)",
+    "NYT (New York Times Company Class A)",
+    "TDAY (USA TODAY Co., Inc.)",
+    "DJCO (Daily Journal Corporation)",
+    "LEE (Lee Enterprises, Incorporated)",
+    "GIXI (Gix Internet Ltd.)"
+   ]
+  },
+  "Pulp & Paper": {
+   "tv_sector": "Process Industries",
+   "n": 4,
+   "examples": [
+    "IP (International Paper Company)",
+    "AVY (Avery Dennison Corporation)",
+    "SLVM (Sylvamo Corporation)",
+    "CLW (Clearwater Paper Corporation)"
+   ]
+  },
+  "Railroads": {
+   "tv_sector": "Transportation",
+   "n": 6,
+   "examples": [
+    "UNP (Union Pacific Corporation)",
+    "CSX (CSX Corporation)",
+    "CP (Canadian Pacific Kansas City Limited)",
+    "CNI (Canadian National Railway Company)",
+    "NSC (Norfolk Southern Corporation)",
+    "GATX (GATX Corporation)"
+   ]
+  },
+  "Real Estate Development": {
+   "tv_sector": "Finance",
+   "n": 51,
+   "examples": [
+    "CBRE (CBRE Group, Inc. Class A)",
+    "JLL (Jones Lang LaSalle Incorporated)",
+    "COMP (Compass Inc Class A)",
+    "FSV (FirstService Corp)",
+    "HHH (Howard Hughes Holdings Inc.)",
+    "MRP (Millrose Properties Inc Class A)",
+    "JOE (St. Joe Company)",
+    "HGV (Hilton Grand Vacations, Inc.)"
+   ]
+  },
+  "Real Estate Investment Trusts": {
+   "tv_sector": "Finance",
+   "n": 332,
+   "examples": [
+    "WELL (Welltower Inc.)",
+    "PLD (Prologis, Inc.)",
+    "EQIX (Equinix, Inc.)",
+    "AMT (American Tower Corporation)",
+    "SPG/PJ (Simon Property Group, Inc. 8.375 % Cum R)",
+    "SPG (Simon Property Group, Inc.)",
+    "DLR/PJ (Digital Realty Trust Inc 5.25 % Cum Conv)",
+    "DLR/PL (Digital Realty Trust, Inc. Cum Conv Red )"
+   ]
+  },
+  "Recreational Products": {
+   "tv_sector": "Consumer Durables",
+   "n": 25,
+   "examples": [
+    "AS (Amer Sports, Inc.)",
+    "HAS (Hasbro, Inc.)",
+    "GOLF (Acushnet Holdings Corp.)",
+    "MAT (Mattel, Inc.)",
+    "THO (Thor Industries, Inc.)",
+    "PII (Polaris Inc.)",
+    "HAYW (Hayward Holdings, Inc.)",
+    "CALY (Callaway Golf Company)"
+   ]
+  },
+  "Regional Banks": {
+   "tv_sector": "Finance",
+   "n": 260,
+   "examples": [
+    "CM (Canadian Imperial Bank of Commerce)",
+    "NU (Nu Holdings Ltd. Class A)",
+    "TFC/PI (Truist Financial Corporation Depositary )",
+    "TFC/PO (Truist Financial Corporation Depositary )",
+    "TFC/PR (Truist Financial Corporation Depositary )",
+    "TFC (Truist Financial Corporation)",
+    "FITB/PK (Fifth Third Bancorp Depositary Shs Repr )",
+    "FITB/PA (Fifth Third Bancorp Depositary Shs B Ser)"
+   ]
+  },
+  "Restaurants": {
+   "tv_sector": "Consumer Services",
+   "n": 48,
+   "examples": [
+    "MCD (McDonald's Corporation)",
+    "SBUX (Starbucks Corporation)",
+    "CMG (Chipotle Mexican Grill, Inc.)",
+    "YUM (Yum! Brands, Inc.)",
+    "QSR (Restaurant Brands International, Inc.)",
+    "DRI (Darden Restaurants, Inc.)",
+    "YUMC (Yum China Holdings, Inc.)",
+    "ARMK (Aramark)"
+   ]
+  },
+  "Savings Banks": {
+   "tv_sector": "Finance",
+   "n": 39,
+   "examples": [
+    "TFSL (TFS Financial Corporation)",
+    "WSFS (WSFS Financial Corporation)",
+    "CLBK (Columbia Financial Inc)",
+    "PFS (Provident Financial Services, Inc.)",
+    "NWBI (Northwest Bancshares, Inc.)",
+    "OCFC (OceanFirst Financial Corp.)",
+    "TFIN/P (Triumph Financial, Inc. Depositary Shs R)",
+    "TFIN (Triumph Financial, Inc.)"
+   ]
+  },
+  "Semiconductors": {
+   "tv_sector": "Electronic Technology",
+   "n": 91,
+   "examples": [
+    "NVDA (NVIDIA Corporation)",
+    "AVGO (Broadcom Inc.)",
+    "MU (Micron Technology, Inc.)",
+    "AMD (Advanced Micro Devices, Inc.)",
+    "INTC (Intel Corporation)",
+    "TXN (Texas Instruments Incorporated)",
+    "KLAC (KLA Corporation)",
+    "QCOM (QUALCOMM Incorporated)"
+   ]
+  },
+  "Services to the Health Industry": {
+   "tv_sector": "Health Services",
+   "n": 3,
+   "examples": [
+    "DGX (Quest Diagnostics Incorporated)",
+    "ASTH (Astrana Health Inc.)",
+    "NRC (NRC Health)"
+   ]
+  },
+  "Specialty Insurance": {
+   "tv_sector": "Finance",
+   "n": 12,
+   "examples": [
+    "FNF (Fidelity National Financial, Inc. - FNF )",
+    "ORI (Old Republic International Corporation)",
+    "FAF (First American Financial Corporation)",
+    "ESNT (Essent Group Ltd.)",
+    "RDN (Radian Group Inc.)",
+    "AGO (Assured Guaranty Ltd.)",
+    "STC (Stewart Information Services Corporation)",
+    "TIPT (Tiptree Inc.)"
+   ]
+  },
+  "Specialty Stores": {
+   "tv_sector": "Retail Trade",
+   "n": 64,
+   "examples": [
+    "WMT (Walmart Inc.)",
+    "COST (Costco Wholesale Corporation)",
+    "TGT (Target Corporation)",
+    "CVNA (Carvana Co. Class A)",
+    "ORLY (O'Reilly Automotive, Inc.)",
+    "AZO (AutoZone, Inc.)",
+    "ULTA (Ulta Beauty Inc.)",
+    "CPRT (Copart, Inc.)"
+   ]
+  },
+  "Specialty Telecommunications": {
+   "tv_sector": "Communications",
+   "n": 7,
+   "examples": [
+    "SPCX (Space Exploration Technologies Corp)",
+    "ASTS (AST SpaceMobile, Inc. Class A)",
+    "IRDM (Iridium Communications Inc.)",
+    "ITRN (Ituran Location and Control Ltd.)",
+    "TSAT (Telesat Corp.)",
+    "IQST (iQSTEL, Inc.)",
+    "PMAX (Powell Max Limited Class A)"
+   ]
+  },
+  "Steel": {
+   "tv_sector": "Non-Energy Minerals",
+   "n": 15,
+   "examples": [
+    "NUE (Nucor Corporation)",
+    "STLD (Steel Dynamics, Inc.)",
+    "RS (Reliance, Inc.)",
+    "CLF (Cleveland-Cliffs Inc)",
+    "CMC (Commercial Metals Company)",
+    "WS (Worthington Steel, Inc.)",
+    "RYZ (Ryerson Holding Corporation)",
+    "SXC (SunCoke Energy, Inc.)"
+   ]
+  },
+  "Telecommunications Equipment": {
+   "tv_sector": "Electronic Technology",
+   "n": 32,
+   "examples": [
+    "AAPL (Apple Inc.)",
+    "CSCO (Cisco Systems, Inc.)",
+    "MSI (Motorola Solutions, Inc.)",
+    "GRMN (Garmin Ltd.)",
+    "UI (Ubiquiti Inc.)",
+    "CIEN (Ciena Corporation)",
+    "VSAT (ViaSat, Inc.)",
+    "ONDS (Ondas Inc.)"
+   ]
+  },
+  "Textiles": {
+   "tv_sector": "Process Industries",
+   "n": 5,
+   "examples": [
+    "AIN (Albany International Corp. Class A)",
+    "MAGN (Magnera Corporation)",
+    "UFI (Unifi, Inc.)",
+    "CULP (Culp, Inc.)",
+    "WFF (WF Holding Limited)"
+   ]
+  },
+  "Tobacco": {
+   "tv_sector": "Consumer Non-Durables",
+   "n": 3,
+   "examples": [
+    "PM (Philip Morris International Inc.)",
+    "MO (Altria Group, Inc.)",
+    "TPB (Turning Point Brands Inc)"
+   ]
+  },
+  "Tools & Hardware": {
+   "tv_sector": "Consumer Durables",
+   "n": 5,
+   "examples": [
+    "SNA (Snap-on Incorporated)",
+    "SWK (Stanley Black & Decker, Inc.)",
+    "ALLE (Allegion Public Limited Company)",
+    "EML (Eastern Company)",
+    "ILAG (Intelligent Living Application Group Inc)"
+   ]
+  },
+  "Trucking": {
+   "tv_sector": "Transportation",
+   "n": 21,
+   "examples": [
+    "ODFL (Old Dominion Freight Line, Inc.)",
+    "XPO (XPO, Inc.)",
+    "JBHT (J.B. Hunt Transport Services, Inc.)",
+    "FDXF (FedEx Freight Holding Company, Inc.)",
+    "KNX (Knight-Swift Transportation Holdings Inc)",
+    "SAIA (Saia, Inc.)",
+    "TFII (TFI International Inc.)",
+    "LSTR (Landstar System, Inc.)"
+   ]
+  },
+  "Trucks/Construction/Farm Machinery": {
+   "tv_sector": "Producer Manufacturing",
+   "n": 31,
+   "examples": [
+    "CAT (Caterpillar Inc.)",
+    "DE (Deere & Company)",
+    "PCAR (PACCAR Inc)",
+    "WAB (Westinghouse Air Brake Technologies Corp)",
+    "CNH (CNH Industrial NV)",
+    "BWA (BorgWarner Inc.)",
+    "TTC (Toro Company)",
+    "AGCO (AGCO Corporation)"
+   ]
+  },
+  "Water Utilities": {
+   "tv_sector": "Utilities",
+   "n": 11,
+   "examples": [
+    "AWK (American Water Works Company, Inc.)",
+    "WTRG (Essential Utilities, Inc.)",
+    "AWR (American States Water Company)",
+    "CWT (Watermark Utilities)",
+    "HTO (H2O America)",
+    "MSEX (Middlesex Water Company)",
+    "YORW (York Water Company)",
+    "CWCO (Consolidated Water Co. Ltd.)"
+   ]
+  },
+  "Wholesale Distributors": {
+   "tv_sector": "Distribution Services",
+   "n": 71,
+   "examples": [
+    "GWW (W.W. Grainger, Inc.)",
+    "FAST (Fastenal Company)",
+    "FERG (Ferguson Enterprises Inc.)",
+    "GPC (Genuine Parts Company)",
+    "WCC (WESCO International, Inc.)",
+    "SUN (Sunoco LP)",
+    "QXO (QXO, Inc.)",
+    "QXO/PB (QXO, Inc. Deposit Shs Repr 1/20th Conv C)"
+   ]
+  },
+  "Wireless Telecommunications": {
+   "tv_sector": "Communications",
+   "n": 16,
+   "examples": [
+    "VZ (Verizon Communications Inc.)",
+    "TMUS (T-Mobile US, Inc.)",
+    "T/PA (AT&T Inc Depositary Shs Repr 1/1000th 5 )",
+    "T/PC (AT&T Inc Depositary Shs Repr 1/1000th 4.)",
+    "T (AT&T Inc)",
+    "RCI (Rogers Communications Inc. Class B)",
+    "TU (TELUS Corporation)",
+    "TIGO (Millicom International Cellular SA)"
+   ]
+  }
+ }
+}
