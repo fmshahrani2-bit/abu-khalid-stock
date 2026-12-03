@@ -49,7 +49,9 @@ for mk, c in MK.items():
     for s in new:
         key = s.split(":")[1]
         if key not in S: S[key] = {"full": s, "date_added": TODAY, "stage": None, "history": []}
-    idf = hist(*c["idx"]); ir = idf.close.pct_change() if idf is not None else None
+    idf = hist(*c["idx"])
+    if idf is not None: idf.index = idf.index.normalize()
+    ir = idf.close.pct_change() if idf is not None else None
     table, al_all = [], []
     for key, e in S.items():
         ex = e["full"].split(":")[0]
@@ -58,6 +60,13 @@ for mk, c in MK.items():
         d.index = d.index.normalize()
         x = indicators(d[["open", "high", "low", "close", "volume"]])
         i = len(x) - 1
+        if not e.get("seeded"):
+            # تاريخ الاكتشاف = بداية فترة الهبوط الحالية (أول جلسة متصلة بالهبوط ≥ 30% حتى اليوم)، ليُحسب تقدم المراحل من أول يوم.
+            # القيمة السوقية التاريخية غير متاحة هنا، فيُعتمد شرط الهبوط فقط للتأريخ (تعريف آلي معلن).
+            ok = (x.dd <= DD_MIN).values; j = i
+            while j > 0 and ok[j - 1]: j -= 1
+            if ok[i]: e["date_added"] = str(x.index[j].date())
+            e["seeded"] = True
         added = pd.Timestamp(e["date_added"])
         i0 = min(i, max(0, x.index.searchsorted(added)))
         st = stage_at(x, i, i0)
