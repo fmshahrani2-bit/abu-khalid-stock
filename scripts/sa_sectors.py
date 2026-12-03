@@ -2,19 +2,21 @@
 بطلب المستخدم 2026-12-03 (البند 3). قراءة فقط: يبحث في TradingView عن مؤشرات بورصة TADAWUL، ثم يقرأ أداءها من الماسح.
 المخرج: data/sa_sectors.json مرتباً بأداء الأسبوع، والأول هو الأفضل."""
 import json, os, datetime as dt, requests
-import tvDatafeed as tvd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-tv = tvd.TvDatafeed()
+H = {"Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/", "User-Agent": "Mozilla/5.0"}
 found = {}
-for q in ["TADAWUL", "Tadawul index", "sector index", "TASI", "Saudi", "Banks", "Energy", "Materials", "Insurance", "Real Estate",
-          "Telecommunication", "Utilities", "Transportation", "Health Care", "Media", "Retailing", "Food", "Capital Goods",
-          "Consumer", "Software", "Pharma", "REITs", "Diversified Financials", "Commercial"]:
+for st in ("index", "indices", ""):
     try:
-        for x in tv.search_symbol(q, "TADAWUL") or []:
-            if str(x.get("type", "")).lower() == "index":
-                found[x["symbol"]] = x.get("description", "")
+        u = "https://symbol-search.tradingview.com/symbol_search/v3/"
+        r = requests.get(u, params={"text": "", "exchange": "TADAWUL", "search_type": st, "lang": "en", "domain": "production",
+                                    "hl": 0, "start": 0}, headers=H, timeout=30)
+        js = r.json(); items = js.get("symbols", js) if isinstance(js, dict) else js
+        print("search", st, r.status_code, len(items))
+        for x in items:
+            if str(x.get("type", "")).lower() == "index" and x.get("exchange", "").upper().startswith("TADAWUL"):
+                found[x["symbol"].replace("<em>", "").replace("</em>", "")] = x.get("description", "")
     except Exception as e:
-        print("search err", q, e)
+        print("search err", st, e)
 print(found)
 COLS = ["name", "description", "close", "change", "Perf.W", "Perf.1M"]
 tick = [f"TADAWUL:{s.replace('<em>','').replace('</em>','')}" for s in found]
