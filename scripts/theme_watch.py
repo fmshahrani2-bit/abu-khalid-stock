@@ -23,6 +23,7 @@ try:
         if "18752" in (m.get("source") or ""): THEME[m["sym"]] = "ثيم أبو خالد 11-20: ذكاء اصطناعي وبنية تحتية وطاقة"
 except Exception: pass
 
+key_in_theme = lambda k: k in THEME
 tv = tvd.TvDatafeed()
 def hist(sym, ex):
     for _ in range(3):
@@ -83,8 +84,9 @@ for mk, c in MK.items():
                "sector": inf.get("sector"), "theme": THEME.get(key, inf.get("sector")),
                "drawdown_pct": round(float(rw.dd), 1), "from_52w_high_pct": round(float(rw.dd), 1),
                "close": round(float(rw.close), 2),
-               **{f"sma{n}": round(float(rw[f"sma{n}"]), 2) for n in (50, 100, 200)},
-               **{f"vs_sma{n}_pct": round(float((rw.close / rw[f"sma{n}"] - 1) * 100), 1) for n in (50, 100, 200)},
+               **{f"sma{n}": round(float(rw[f"sma{n}"]), 2) for n in (50, 100, 150, 200)},
+               **{f"vs_sma{n}_pct": round(float((rw.close / rw[f"sma{n}"] - 1) * 100), 1) for n in (50, 100, 150, 200)},
+               "volume": int(rw.volume), "history": e["history"],
                "relvol20": round(float(rw.relvol20), 2), "beta": round(float(beta), 2) if beta == beta and beta is not None else None,
                "stage": st, "stage_ar": AR[st], "date_added": e["date_added"], "last_update": TODAY,
                "stage_since": (e["history"][-1]["date"] if e["history"] else TODAY), "alerts": a, "buy_signal": False}
@@ -96,5 +98,19 @@ for mk, c in MK.items():
     print(mk, len(table), report["markets"][mk]["by_stage"], "alerts", len(al_all))
 
 json.dump(state, open(SP, "w"), ensure_ascii=False, indent=1)
+# ملف مسطح لمنصة الأسهم (تبويب مراقبة الثيم): صف لكل سهم، السوقان معاً
+MN = {"us": "الأمريكي", "sa": "السعودي"}
+flat = []
+for mk, v in report["markets"].items():
+    for r in v["table"]:
+        flat.append({"market": MN[mk], "symbol": r["symbol"], "company": r["company"], "sector": r["sector"], "theme": r["theme"],
+                     "inLecturerList": key_in_theme(r["symbol"]) if mk == "us" else False,
+                     "marketCap": r["market_cap"], "drawdown": r["drawdown_pct"], "beta": r["beta"], "close": r["close"],
+                     "sma30w": r["sma150"], "vsSma30w": r["vs_sma150_pct"], "sma50": r["sma50"], "vsSma50": r["vs_sma50_pct"],
+                     "sma100": r["sma100"], "sma200": r["sma200"], "vsSma200": r["vs_sma200_pct"], "volume": r["volume"], "relVol20": r["relvol20"],
+                     "stage": r["stage"], "stageAr": r["stage_ar"], "dateAdded": r["date_added"], "stageSince": r["stage_since"],
+                     "lastUpdate": r["last_update"], "alerts": " · ".join(r["alerts"]),
+                     "history": " ← ".join(f'{h["date"]}: {AR.get(h["stage"], h["stage"])}' for h in r["history"])})
+json.dump(flat, open(os.path.join(OUT, "platform.json"), "w"), ensure_ascii=False, indent=1)
 for f in ("latest.json", f"{TODAY}.json"):
     json.dump(report, open(os.path.join(OUT, f), "w"), ensure_ascii=False, indent=1)
