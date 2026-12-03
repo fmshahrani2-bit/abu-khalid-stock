@@ -1,6 +1,8 @@
 name: sa-sectors
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "20 12 * * 0-4"   # 15:20 الرياض بعد إغلاق تداول: مؤشرات القطاعات الرسمية، أداء الأسبوع (بطلب المستخدم 2026-12-03)
 permissions:
   contents: write
 concurrency:
