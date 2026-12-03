@@ -1,0 +1,121 @@
+<script>
+(function(){
+  // ---------- Theme watchlist: display only, no buy/sell, independent of the screener ----------
+  const ORDER = {'Ready for Review':0,'Recovery Evidence':1,'Base Formation':2,'Monitoring':3,'Discovered':4};
+  const short = v => { v = SP.num(v); if (v==null) return '—'; const a=Math.abs(v); return a>=1e12?(v/1e12).toFixed(2)+'T':a>=1e9?(v/1e9).toFixed(1)+'B':a>=1e6?(v/1e6).toFixed(1)+'M':a>=1e3?(v/1e3).toFixed(0)+'K':String(v); };
+  window.TH = window.TH || {sel: null};
+  const isNew = x => x.dateAdded && x.dateAdded === x.lastUpdate;
+  const isMoved = x => x.stageSince === x.lastUpdate && String(x.history||'').includes('←');
+
+  dash.calc('themeCounts', {
+    title: 'مراقبة الثيم: العدد حسب المرحلة',
+    description: 'يعد أسهم كل سوق في كل مرحلة، والمكتشفة في آخر تحديث، والتي تغيّرت مرحلتها في آخر تحديث.',
+    inputs: ['theme'],
+    fn: (theme) => ['الأمريكي','السعودي'].map(m => {
+      const r = theme.filter(x => x.market === m);
+      const o = {market: m, total: r.length,
+        fresh: r.filter(x => x.dateAdded && x.dateAdded === x.lastUpdate).length,
+        moved: r.filter(x => x.stageSince === x.lastUpdate && String(x.history||'').includes('←')).length};
+      for (const s of ['Discovered','Monitoring','Base Formation','Recovery Evidence','Ready for Review']) o[s] = r.filter(x => x.stage === s).length;
+      return o;
+    })
+  });
+
+  const cur = () => { const e = document.getElementById('th-market'); return e ? e.value : 'الأمريكي'; };
+  const v = id => { const e = document.getElementById(id); return e ? e.value : ''; };
+
+  dash.draw('thUpd', (el) => {
+    const d = dash.data('theme');
+    if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+    el.textContent = d.data.map(x => x.lastUpdate).filter(Boolean).sort().pop() || '—';
+  });
+
+  dash.draw('thCnt', (el) => {
+    const m = el.closest('.tiles').dataset.m;
+    const d = dash.data('themeCounts');
+    if (d.status !== 'ok' || !d.data) { el.textContent = '—'; return; }
+    const row = d.data.find(x => x.market === m);
+    el.textContent = row ? SP.i(row[el.dataset.k]) : '—';
+  });
+
+  dash.draw('thSector', (sel) => {
+    const d = dash.data('theme'); const keep = sel.value; const m = cur();
+    const secs = d.status === 'ok' ? [...new Set(d.data.filter(x => x.market === m).map(x => x.sector).filter(Boolean))].sort() : [];
+    sel.replaceChildren(new Option('كل القطاعات', ''), new Option('قائمة ثيم أبو خالد فقط', '__lect'), ...secs.map(s => new Option(s, s)));
+    sel.value = [...sel.options].some(o => o.value === keep) ? keep : '';
+  });
+
+  dash.draw('thRows', (tb) => {
+    const d = dash.data('theme'); tb.replaceChildren();
+    const msg = (t) => { const tr=document.createElement('tr'); const td=document.createElement('td'); td.colSpan=12; td.className='empty'; td.textContent=t; tr.appendChild(td); tb.appendChild(tr); };
+    if (d.status === 'error') { msg('تعذّر تحميل قائمة مراقبة الثيم.'); return; }
+    if (d.status !== 'ok') { msg('—'); return; }
+    const m = cur(), q = v('th-search').trim().toLowerCase(), sec = v('th-sector'), st = v('th-stage'), so = v('th-sort') || 'stage';
+    let r = d.data.filter(x => x.market === m
+      && (!q || String(x.symbol||'').toLowerCase().includes(q) || String(x.company||'').toLowerCase().includes(q))
+      && (!sec || (sec === '__lect' ? x.inLecturerList === true : x.sector === sec))
+      && (!st || (st === '__new' ? isNew(x) : st === '__moved' ? isMoved(x) : x.stage === st)));
+    const n = SP.num;
+    const cmp = {
+      stage: (a,b) => (ORDER[a.stage]??9)-(ORDER[b.stage]??9) || (n(b.marketCap)||0)-(n(a.marketCap)||0),
+      mcap: (a,b) => (n(b.marketCap)||0)-(n(a.marketCap)||0),
+      dd: (a,b) => (n(a.drawdown)??0)-(n(b.drawdown)??0),
+      vol: (a,b) => (n(b.relVol20)??-1)-(n(a.relVol20)??-1),
+      beta: (a,b) => (n(b.beta)??-9)-(n(a.beta)??-9)}[so];
+    r.sort(cmp);
+    if (!r.length) { msg(q||sec||st ? 'لا أسهم تطابق البحث أو التصفية.' : 'لا أسهم في القائمة لهذا السوق بعد.'); return; }
+    for (const x of r) {
+      const tr = document.createElement('tr'); tr.dataset.key = x.symbol;
+      const td = (t, c) => { const e=document.createElement('td'); if(c) e.className=c; if (t instanceof Node) e.appendChild(t); else e.textContent=t; tr.appendChild(e); return e; };
+      const s = td('', 'sym'); const b=document.createElement('b'); b.textContent = x.symbol;
+      if (x.inLecturerList === true) { const ch=document.createElement('span'); ch.className='chip'; ch.textContent='ثيم أبو خالد'; b.appendChild(ch); }
+      const sp=document.createElement('span'); sp.textContent = x.company || ''; s.append(b, sp);
+      td(x.inLecturerList === true ? (x.theme||'') : (x.sector||'—'), 'note');
+      td(short(x.marketCap)); td(SP.pct(x.drawdown), 'neg'); td(n(x.beta)==null?'—':(+x.beta).toFixed(2));
+      td(SP.p(x.sma30w)+' ('+SP.pct(x.vsSma30w)+')', n(x.vsSma30w)>0?'pos':'neg');
+      td(SP.p(x.sma50)+' ('+SP.pct(x.vsSma50)+')', n(x.vsSma50)>0?'pos':'neg');
+      td(short(x.volume)+' ('+(n(x.relVol20)==null?'—':(+x.relVol20).toFixed(2)+'×')+')');
+      const p=document.createElement('span'); p.className='pill'; p.textContent = x.stageAr || x.stage || '—'; td(p);
+      td(x.dateAdded||'—'); td(x.lastUpdate||'—');
+      const act = td(''); const bt=document.createElement('button'); bt.type='button'; bt.className='btn sm'; bt.textContent='تفاصيل';
+      bt.addEventListener('click', () => { window.TH.sel = x.symbol; document.querySelectorAll('#th-detail').forEach(e => { e.hidden = false; }); dash.draw('thD'); document.querySelectorAll('#th-detail').forEach(e => e.scrollIntoView({block:'nearest', behavior:'smooth'})); });
+      act.appendChild(bt);
+      tb.appendChild(tr);
+    }
+  });
+
+  dash.draw('thD', (el) => {
+    const d = dash.data('theme'); const k = el.dataset.k;
+    const x = d.status === 'ok' ? d.data.find(r => r.symbol === window.TH.sel) : null;
+    if (!x) { el.textContent = '—'; return; }
+    const f = {
+      inLecturerList: () => x.inLecturerList === true ? 'نعم: «ثيم الذكاء الاصطناعي والبنية التحتية والطاقة… للمتابعة وليست توصية»' : 'لا',
+      stage: () => (x.stageAr||x.stage||'—') + (x.stageSince ? ' منذ ' + x.stageSince : ''),
+      close: () => SP.p(x.close), drawdown: () => SP.pct(x.drawdown), beta: () => SP.num(x.beta)==null?'—':(+x.beta).toFixed(2),
+      relVol20: () => SP.num(x.relVol20)==null?'—':(+x.relVol20).toFixed(2)+'×',
+      mas: () => SP.pct(x.vsSma30w)+' / '+SP.pct(x.vsSma50)+' / '+SP.pct(x.vsSma200),
+      alerts: () => x.alerts || 'لا تنبيهات', history: () => x.history || '—'
+    }[k];
+    el.textContent = f ? f() : (x[k] == null || x[k] === '' ? '—' : String(x[k]));
+  });
+
+  // ---------- listeners ----------
+  function syncMarket(){
+    const m = cur();
+    document.querySelectorAll('#theme .tiles').forEach(t => { t.hidden = t.dataset.m !== m; });
+    syncTiles(); dash.draw('thSector'); dash.draw('thRows');
+  }
+  function syncTiles(){
+    const st = v('th-stage');
+    document.querySelectorAll('#theme .tiles .tile').forEach(t => t.setAttribute('aria-pressed', (t.dataset.st || '') === st ? 'true' : 'false'));
+  }
+  document.querySelectorAll('#th-market').forEach(e => e.addEventListener('change', syncMarket));
+  document.querySelectorAll('#theme .tiles .tile').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('#th-stage').forEach(s => { s.value = (s.value === t.dataset.st) ? '' : t.dataset.st; });
+    syncTiles(); dash.draw('thRows');
+  }));
+  for (const id of ['th-search','th-sector','th-stage','th-sort'])
+    document.querySelectorAll('#'+id).forEach(e => e.addEventListener(e.tagName==='SELECT'?'change':'input', () => { if (id==='th-stage') syncTiles(); dash.draw('thRows'); }));
+  document.querySelectorAll('#th-close').forEach(b => b.addEventListener('click', () => { window.TH.sel = null; document.querySelectorAll('#th-detail').forEach(e => { e.hidden = true; }); }));
+})();
+</script>

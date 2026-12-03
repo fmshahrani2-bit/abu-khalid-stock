@@ -1,0 +1,76 @@
+  <!-- ===== Theme watchlist (independent: no buy/sell, not part of the screener) ===== -->
+  <section id="theme" hidden>
+    <p class="lede">قائمة مراقبة للشركات الكبيرة التي هبطت 30% أو أكثر من قمة السنة، على فكرة قائمة الثيم عند أبو خالد: «قائمة مبنية على الثيم للمستقبل… راقبها حتى يحين الوقت».</p>
+    <div class="warnbox" id="th-warn"><b>للمراقبة فقط وليست توصيات استثمارية.</b> لا شراء ولا بيع من هذا التبويب، وأسهمه لا تدخل قائمة المتابعة ولا الصفقات الافتراضية. حتى «جاهز للدراسة» ليس إشارة دخول؛ الدخول بقواعد الكورس وحدها. في الاختبار التاريخي كان عائد القائمة بعد 120 جلسة أقل من باقي الشركات الكبيرة.</div>
+    <div class="market" id="th-meta">
+      <span class="muted">آخر تحديث <b data-draw="thUpd" data-source="theme" data-field="lastUpdate">—</b></span>
+      <span class="muted">المصدر: بيانات TradingView اليومية (تحديث تلقائي 00:50 بتوقيت الرياض)</span>
+    </div>
+    <div class="bar">
+      <label class="muted" for="th-market">السوق</label>
+      <select class="dash-select" id="th-market" aria-label="السوق"><option value="الأمريكي">الأمريكي</option><option value="السعودي">السعودي</option></select>
+    </div>
+    <div class="tiles" id="th-tiles-us" data-m="الأمريكي">
+      <button type="button" class="tile" data-st="" aria-pressed="false"><span class="muted">كل القائمة</span><span class="n" data-draw="thCnt" data-k="total" data-source="themeCounts" data-field="total" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="Discovered" aria-pressed="false"><span class="muted">اكتُشف</span><span class="n" data-draw="thCnt" data-k="Discovered" data-source="themeCounts" data-field="Discovered" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="Monitoring" aria-pressed="false"><span class="muted">مراقبة</span><span class="n" data-draw="thCnt" data-k="Monitoring" data-source="themeCounts" data-field="Monitoring" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="Base Formation" aria-pressed="false"><span class="muted">بناء قاعدة</span><span class="n" data-draw="thCnt" data-k="Base Formation" data-source="themeCounts" data-field="Base Formation" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="Recovery Evidence" aria-pressed="false"><span class="muted">أدلة تعافٍ</span><span class="n" data-draw="thCnt" data-k="Recovery Evidence" data-source="themeCounts" data-field="Recovery Evidence" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="Ready for Review" aria-pressed="false"><span class="muted">جاهز للدراسة</span><span class="n" data-draw="thCnt" data-k="Ready for Review" data-source="themeCounts" data-field="Ready for Review" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="__new" aria-pressed="false"><span class="muted">مكتشف حديثاً</span><span class="n" data-draw="thCnt" data-k="fresh" data-source="themeCounts" data-field="fresh" data-where="market=الأمريكي">—</span></button>
+      <button type="button" class="tile" data-st="__moved" aria-pressed="false"><span class="muted">انتقل بين المراحل</span><span class="n" data-draw="thCnt" data-k="moved" data-source="themeCounts" data-field="moved" data-where="market=الأمريكي">—</span></button>
+    </div>
+    <div class="tiles" id="th-tiles-sa" data-m="السعودي" hidden>
+      <button type="button" class="tile" data-st="" aria-pressed="false"><span class="muted">كل القائمة</span><span class="n" data-draw="thCnt" data-k="total" data-source="themeCounts" data-field="total" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="Discovered" aria-pressed="false"><span class="muted">اكتُشف</span><span class="n" data-draw="thCnt" data-k="Discovered" data-source="themeCounts" data-field="Discovered" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="Monitoring" aria-pressed="false"><span class="muted">مراقبة</span><span class="n" data-draw="thCnt" data-k="Monitoring" data-source="themeCounts" data-field="Monitoring" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="Base Formation" aria-pressed="false"><span class="muted">بناء قاعدة</span><span class="n" data-draw="thCnt" data-k="Base Formation" data-source="themeCounts" data-field="Base Formation" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="Recovery Evidence" aria-pressed="false"><span class="muted">أدلة تعافٍ</span><span class="n" data-draw="thCnt" data-k="Recovery Evidence" data-source="themeCounts" data-field="Recovery Evidence" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="Ready for Review" aria-pressed="false"><span class="muted">جاهز للدراسة</span><span class="n" data-draw="thCnt" data-k="Ready for Review" data-source="themeCounts" data-field="Ready for Review" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="__new" aria-pressed="false"><span class="muted">مكتشف حديثاً</span><span class="n" data-draw="thCnt" data-k="fresh" data-source="themeCounts" data-field="fresh" data-where="market=السعودي">—</span></button>
+      <button type="button" class="tile" data-st="__moved" aria-pressed="false"><span class="muted">انتقل بين المراحل</span><span class="n" data-draw="thCnt" data-k="moved" data-source="themeCounts" data-field="moved" data-where="market=السعودي">—</span></button>
+    </div>
+    <p class="muted">«مكتشف حديثاً» = دخل القائمة في آخر تحديث. «انتقل بين المراحل» = تغيّرت مرحلته في آخر تحديث.</p>
+    <div class="bar">
+      <input class="grow" type="search" id="th-search" placeholder="ابحث برمز السهم أو اسم الشركة" aria-label="بحث في مراقبة الثيم">
+      <select class="dash-select" id="th-sector" data-draw="thSector" data-source="theme" aria-label="القطاع"></select>
+      <select class="dash-select" id="th-stage" aria-label="المرحلة">
+        <option value="">كل المراحل</option><option value="Discovered">اكتُشف</option><option value="Monitoring">مراقبة</option><option value="Base Formation">بناء قاعدة</option><option value="Recovery Evidence">أدلة تعافٍ</option><option value="Ready for Review">جاهز للدراسة</option><option value="__new">مكتشف حديثاً</option><option value="__moved">انتقل بين المراحل</option>
+      </select>
+      <select class="dash-select" id="th-sort" aria-label="الفرز">
+        <option value="stage">الفرز: المرحلة ثم القيمة السوقية</option><option value="mcap">القيمة السوقية (الأكبر أولاً)</option><option value="dd">الهبوط من القمة (الأعمق أولاً)</option><option value="vol">الحجم النسبي (الأعلى أولاً)</option><option value="beta">البيتا (الأعلى أولاً)</option>
+      </select>
+    </div>
+    <div class="wrap">
+      <table id="th-table" data-source="theme" data-row-key="symbol">
+        <thead><tr>
+          <th data-field="symbol">السهم</th><th data-field="sector">القطاع والثيم</th><th data-field="marketCap">القيمة السوقية</th><th data-field="drawdown">الهبوط من القمة</th><th data-field="beta">بيتا</th><th data-field="sma30w">متوسط 30 أسبوعاً</th><th data-field="sma50">متوسط 50 يوماً</th><th data-field="volume">الحجم (÷ متوسط 20)</th><th data-field="stageAr">المرحلة</th><th data-field="dateAdded">أول دخول</th><th data-field="lastUpdate">آخر تحديث</th><th>تفاصيل</th>
+        </tr></thead>
+        <tbody data-draw="thRows"></tbody>
+      </table>
+    </div>
+    <div class="panel" id="th-detail" hidden>
+      <h2 id="th-detail-head">تفاصيل السهم: <span data-draw="thD" data-k="symbol">—</span></h2>
+      <dl class="kv">
+        <dt>الشركة</dt><dd data-draw="thD" data-k="company">—</dd>
+        <dt>السوق</dt><dd data-draw="thD" data-k="market">—</dd>
+        <dt>القطاع</dt><dd data-draw="thD" data-k="sector">—</dd>
+        <dt>في قائمة ثيم أبو خالد (القروب 18756–18758، 2026-11-20)</dt><dd data-draw="thD" data-k="inLecturerList">—</dd>
+        <dt>المرحلة الحالية ومنذ</dt><dd data-draw="thD" data-k="stage">—</dd>
+        <dt>أول دخول للقائمة</dt><dd data-draw="thD" data-k="dateAdded">—</dd>
+        <dt>الإغلاق</dt><dd data-draw="thD" data-k="close">—</dd>
+        <dt>الهبوط من قمة السنة</dt><dd data-draw="thD" data-k="drawdown">—</dd>
+        <dt>عن متوسط 30 أسبوعاً / 50 / 200</dt><dd data-draw="thD" data-k="mas">—</dd>
+        <dt>الحجم مقابل متوسط 20 جلسة</dt><dd data-draw="thD" data-k="relVol20">—</dd>
+        <dt>بيتا (250 جلسة)</dt><dd data-draw="thD" data-k="beta">—</dd>
+        <dt>تنبيهات آخر تحديث (للمراقبة فقط)</dt><dd data-draw="thD" data-k="alerts">—</dd>
+        <dt>سجل انتقال المراحل</dt><dd data-draw="thD" data-k="history">—</dd>
+      </dl>
+      <div class="row"><button type="button" class="btn sm" id="th-close">إغلاق التفاصيل</button></div>
+    </div>
+    <details id="th-defs">
+      <summary>كيف تُحدد المراحل</summary>
+      <p>اكتُشف: أول يوم تحقق فيه الشرطان (أعلى 30% قيمة سوقية في السوق، وهبوط 30% أو أكثر من قمة السنة). مراقبة: بعد الاكتشاف وقبل أي تحسن. بناء قاعدة: لا قاع جديد منذ الاكتشاف خلال آخر 20 جلسة. أدلة تعافٍ: إغلاق فوق متوسط 50 يوماً. جاهز للدراسة: المرحلة الثانية في الكورس (فوق متوسط 30 أسبوعاً الصاعد وفوق متوسط 200). الحجم الملحوظ في التنبيهات 1.5× للأمريكي و1.25× للسعودي (الكورس). المعايير استكشافية وليست قواعد منسوبة إلى أبو خالد، عدا فكرة القائمة وتعريف المرحلة الثانية وحد الحجم.</p>
+    </details>
+  </section>
+
