@@ -1,5 +1,136 @@
 {
- "computed": "2026-12-03 19:26 UTC",
- "found": {},
- "indices": []
+ "computed": "2026-12-03 19:28 UTC",
+ "found": {
+  "TASI": "Tadawul All Shares Index",
+  "MT30": "MSCI Tadawul 30 Index",
+  "TBNI": "Tadawul Banks Index",
+  "NOMUC": "Tadawul Parallel Market Capped Index",
+  "TENI": "Tadawul Energy Index",
+  "TCGI": "Tadawul Capital Goods Index",
+  "TTNI": "Tadawul Transportation Index",
+  "TCSI": "Tadawul Consumer Services Index",
+  "TISI": "Tadawul Insurance Index",
+  "TMDI": "Tadawul Media & Entertainment Index",
+  "THEI": "Tadawul Health Care Equipment & Service Index",
+  "TMTI": "Tadawul Materials Index",
+  "TRLI": "Tadawul Consumer Discretionary Distribution & Retail Index",
+  "TDAI": "Tadawul Consumer Durables & Apparel Index",
+  "TCBI": "Tadawul Corporate Sukuk and Bonds Index",
+  "TDFI": "Tadawul Financial Services Index",
+  "TRMI": "Tadawul Real Estate Management & Development Index",
+  "TFBI": "Tadawul Food & Beverages Index",
+  "TUTI": "Tadawul Utilities Index",
+  "TCPI": "Tadawul Commercial & Professional Services Index",
+  "TFSI": "Tadawul Consumer Staples Distribution & Retail Index",
+  "TTSI": "Tadawul Telecommunication Services Index",
+  "TSSI": "Tadawul Software & Services Index",
+  "TPBI": "Tadawul Pharma, Biotech & Life Science Index",
+  "TRTI": "Tadawul REITs Index",
+  "THPI": "Household & Personal Products Index",
+  "TT50CI": "Tadawul Top 50 Index",
+  "MT30USD": "MSCI Tadawul 30 Index USD",
+  "TGDI": "Tadawul Government Debt Instruments Index",
+  "TSBI": "Tadawul Sukuk & Bonds Index"
+ },
+ "indices": [
+  {
+   "name": "TDFI",
+   "description": "Tadawul Financial Services Index",
+   "close": 4438.45,
+   "change": -0.15701518188342797,
+   "Perf.W": 4.384995296331134,
+   "Perf.1M": 5.610996897188421,
+   "sym": "TADAWUL:TDFI"
+  },
+  {
+   "name": "TMTI",
+   "description": "Tadawul Materials Index",
+   "close": 4632.76,
+   "change": 0.03022870172045675,
+   "Perf.W": 4.0786662503004845,
+   "Perf.1M": 3.0656557566696963,
+   "sym": "TADAWUL:TMTI"
+  },
+  {
+   "name": "TASI",
+   "description": "Tadawul All Shares Index",
+   "close": 10223.76,
+   "change": 0.1490908592217824,
+   "Perf.W": 3.0252278670435575,
+   "Perf.1M": 3.4672042553708304,
+   "sym": "TADAWUL:TASI"
+  },
+  {
+   "name": "TRMI",
+   "description": "Tadawul Real Estate Management & Development Index",
+   "close": 2763.81,
+   "change": 0.09452411994785338,
+   "Perf.W": 2.832554470770334,
+   "Perf.1M": 4.255375330064124,
+   "sym": "TADAWUL:TRMI"
+  },
+  {
+   "name": "TENI",
+   "description": "Tadawul Energy Index",
+   "close": 5165.62,
+   "change": -0.002903729744075824,
+   "Perf.W": 2.7687532950690863,
+   "Perf.1M": 3.2533390900405013,
+   "sym": "TADAWUL:TENI"
+  },
+  {
+   "name": "MT30",
+   "description": "MSCI Tadawul 30 Index",
+   "close": 1385.15,
+   "change": 0.1330142918073422,
+   "Perf.W": 2.7086948139579867,
+   "Perf.1M": 3.3848335572473607,
+   "sym": "TADAWUL:MT30"
+  },
+  {
+   "name": "TCGI",
+   "description": "Tadawul Capital Goods Index",
+   "close": 12448.8,
+   "change": -0.23728984702378414,
+   "Perf.W": 2.4887827769316204,
+   "Perf.1M": 5.2832773741764605,
+   "sym": "TADAWUL:TCGI"
+  },
+  {
+   "name": "THEI",
+   "description": "Tadawul Health Care Equipment & Service Index",
+   "close": 7894.3,
+   "change": 0.28927031974724654,
+   "Perf.W": 2.351771251058295,
+   "Perf.1M": 1.4232635105967446,
+   "sym": "TADAWUL:THEI"
+  },
+  {
+   "name": "TBNI",
+   "description": "Tadawul Banks Index",
+   "close": 12044.12,
+   "change": 0.3813017934936162,
+   "Perf.W": 2.25252147926785,
+   "Perf.1M": 2.688074865033547,
+   "sym": "TADAWUL:TBNI"
+  },
+  {
+   "name": "TFSI",
+   "description": "Tadawul Consumer Staples Distribution & Retail Index",
+   "close": 4750.35,
+   "change": -0.4309450398351571,
+   "Perf.W": 1.302548157815607,
+   "Perf.1M": -3.063379635014598,
+   "sym": "TADAWUL:TFSI"
+  },
+  {
+   "name": "NOMUC",
+   "description": "Tadawul Parallel Market Capped Index",
+   "close": 21345.57,
+   "change": -0.27312613559221854,
+   "Perf.W": -0.023652708914304467,
+   "Perf.1M": -1.0907299767943568,
+   "sym": "TADAWUL:NOMUC"
+  }
+ ]
 }
