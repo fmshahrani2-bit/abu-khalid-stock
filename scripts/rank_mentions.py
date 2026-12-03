@@ -36,11 +36,6 @@ def bars(sym, market):
 
 IDX = {"sa": hist("TASI", "TADAWUL"), "us": hist("SPX", "SP")}
 
-def swing_lows(lo, k=3, n=90):
-    lo = lo.iloc[-n:]
-    vals = lo.tolist(); idx = lo.index.tolist()
-    return [(idx[i], vals[i]) for i in range(k, len(vals) - k) if vals[i] == min(vals[i - k:i + k + 1])]
-
 def perf(c, k): return (c.iloc[-1] / c.iloc[-1 - k] - 1) * 100 if len(c) > k else None
 
 def features(d, idx):
@@ -59,22 +54,13 @@ def features(d, idx):
         ic = idx["close"]
         f["idx_perf1m"], f["idx_perf3m"] = r2(perf(ic, 21)), r2(perf(ic, 63))
         f["idx_above50"] = bool(ic.iloc[-1] > ic.rolling(50).mean().iloc[-1])
-        sl, il = swing_lows(l), swing_lows(idx["low"])
-        f["stock_lows"] = [[str(a.date()), r2(b)] for a, b in sl[-3:]]
-        f["index_lows"] = [[str(a.date()), r2(b)] for a, b in il[-3:]]
-        f["higher_lows"] = bool(len(sl) >= 2 and sl[-1][1] > sl[-2][1])
-        f["index_lower_lows"] = bool(len(il) >= 2 and il[-1][1] < il[-2][1])
-        st_low, ix_low = l.iloc[-60:].idxmin(), idx["low"].iloc[-60:].idxmin()
-        f["low60_date"], f["idx_low60_date"] = str(st_low.date()), str(ix_low.date())
-        f["low_before_index"] = bool(st_low < ix_low)
+        # قرار المستخدم 2026-12-03: حُذفت القيعان الصاعدة (k=3 على 90 جلسة) والقاع قبل المؤشر (60 جلسة) — نوافذ من المساعد؛
+        # يحكم عليها أبو خالد بالنظر ("لا نحكم الا عندما نشاهد" S26 49:29). تُقرأ من الشارت في مهمة تحليل أسهم أبو خالد.
+        f["by_eye"] = ["قيعان صاعدة والمؤشر يهبط", "قاعه قبل قاع المؤشر", "حجم الصعود > حجم النزول", "هدوء التذبذب"]
         # كم نزل السهم من قمة 3 أشهر مقابل المؤشر (التعريف S26: المؤشر −5% والسهم −1–2%)
         f["dd3m"] = r2((x / h.iloc[-63:].max() - 1) * 100)
         f["idx_dd3m"] = r2((ic.iloc[-1] / idx["high"].iloc[-63:].max() - 1) * 100)
-    chg = c.diff().iloc[-20:]; vv = v.iloc[-20:]
-    upv, dnv = vv[chg > 0].mean(), vv[chg < 0].mean()
-    f["upvol_dnvol"] = r2(upv / dnv) if upv == upv and dnv == dnv and dnv else None
-    rng = lambda n: float(((h - l) / c).iloc[-n:].mean())
-    f["range10_vs_50"] = r2(rng(10) / rng(50))
+    # حجم الصعود/النزول (20 جلسة) والهدوء (10 مقابل 50) حُذفا 2026-12-03: نوافذ من المساعد، والحكم بالنظر (S31 24:16).
     f["avgvol50"] = r2(v.iloc[-50:].mean()); f["relvol"] = r2(v.iloc[-1] / v.iloc[-51:-1].mean())
     f["avg_dollar_vol50"] = r2((v * c).iloc[-50:].mean())
     try: f["shape"] = detect(o.tolist(), h.tolist(), l.tolist(), c.tolist(), v.tolist())
