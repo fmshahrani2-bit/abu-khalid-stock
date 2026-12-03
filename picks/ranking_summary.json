@@ -1,15 +1,15 @@
 {
- "date": "2026-12-02",
- "note": "تشغيل مهمة اختيارات المحاضر (تحديث بطلب المستخدم)",
+ "date": "2026-12-03",
+ "note": "تشغيل مهمة اختيارات المحاضر (الخميس)؛ القطاع احتياطي من حساب المستودع (FINVIZ وتداول لم تُفتحا)",
  "data": {
-  "us_close": "2026-12-01",
-  "sa_close": "2026-12-02 (أثناء الجلسة 11:20 الرياض)",
-  "computed": "2026-12-02 08:20 UTC"
+  "us_close": "2026-12-03 أثناء الجلسة (نحو 09:53 نيويورك)",
+  "sa_close": "2026-12-03",
+  "computed": "2026-12-03 14:53 UTC"
  },
  "sa": {
   "passing": [
-   "6015",
-   "8200"
+   "8200",
+   "6015"
   ],
   "partial": [
    "2381"
@@ -18,18 +18,12 @@
  "us": {
   "passing": [
    "ANET",
-   "U",
-   "XNCR",
-   "KNSA",
-   "TGTX",
    "NTSK",
-   "FIGS",
    "FROG",
-   "XMTR",
-   "PANW",
-   "NET",
-   "MRNA",
-   "PLTR"
+   "CRWD",
+   "U",
+   "PLTR",
+   "FIGS"
   ],
   "partial": [
    "ACHC",
@@ -39,21 +33,29 @@
    "CRVL",
    "CVLT",
    "DIS",
+   "DOCU",
    "DUK",
-   "EVER",
    "GEO",
    "GILD",
+   "GTLB",
+   "KNSA",
    "KYMR",
    "MHK",
+   "MRNA",
+   "NET",
    "OKTA",
+   "PANW",
+   "RYTM",
+   "SAIC",
+   "SEZL",
    "SG",
    "SIRI",
+   "TENB",
+   "TGTX",
    "TLN",
-   "TSLA"
+   "TSLA",
+   "XMTR",
+   "XNCR"
   ]
- },
- "beta_hard_gate_first": {
-  "us": "ANET",
-  "sa": "8200"
  }
 }
