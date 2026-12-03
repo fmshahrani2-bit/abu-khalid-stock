@@ -1,0 +1,4909 @@
+{
+ "us": {
+  "CORT": {
+   "full": "NASDAQ:CORT",
+   "date_added": "2026-10-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GPGI": {
+   "full": "NYSE:GPGI",
+   "date_added": "2026-03-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LEN": {
+   "full": "NYSE:LEN",
+   "date_added": "2026-03-09",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DY": {
+   "full": "NYSE:DY",
+   "date_added": "2026-08-21",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CHTR": {
+   "full": "NASDAQ:CHTR",
+   "date_added": "2026-04-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STVN": {
+   "full": "NYSE:STVN",
+   "date_added": "2026-11-03",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CSGP": {
+   "full": "NASDAQ:CSGP",
+   "date_added": "2026-02-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NOW": {
+   "full": "NYSE:NOW",
+   "date_added": "2026-10-29",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VSH": {
+   "full": "NYSE:VSH",
+   "date_added": "2026-07-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LPLA": {
+   "full": "NASDAQ:LPLA",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MIAX": {
+   "full": "NYSE:MIAX",
+   "date_added": "2026-09-15",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FORM": {
+   "full": "NASDAQ:FORM",
+   "date_added": "2026-10-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "APP": {
+   "full": "NASDAQ:APP",
+   "date_added": "2026-07-09",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ENVA": {
+   "full": "NYSE:ENVA",
+   "date_added": "2026-09-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRUS": {
+   "full": "NASDAQ:CRUS",
+   "date_added": "2026-08-06",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CTVA": {
+   "full": "NYSE:CTVA",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VIAV": {
+   "full": "NASDAQ:VIAV",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PCVX": {
+   "full": "NASDAQ:PCVX",
+   "date_added": "2026-12-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LULU": {
+   "full": "NASDAQ:LULU",
+   "date_added": "2026-04-23",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OGC": {
+   "full": "NYSE:OGC",
+   "date_added": "2026-09-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CMC": {
+   "full": "NYSE:CMC",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BWA": {
+   "full": "NYSE:BWA",
+   "date_added": "2026-10-29",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TTD": {
+   "full": "NASDAQ:TTD",
+   "date_added": "2026-02-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SNAP": {
+   "full": "NYSE:SNAP",
+   "date_added": "2026-10-16",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ACI": {
+   "full": "NYSE:ACI",
+   "date_added": "2026-11-11",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MU": {
+   "full": "NASDAQ:MU",
+   "date_added": "2026-11-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PAAS": {
+   "full": "NYSE:PAAS",
+   "date_added": "2026-09-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GOLF": {
+   "full": "NYSE:GOLF",
+   "date_added": "2026-11-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STEP": {
+   "full": "NASDAQ:STEP",
+   "date_added": "2026-05-22",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CE": {
+   "full": "NYSE:CE",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ASTS": {
+   "full": "NASDAQ:ASTS",
+   "date_added": "2026-06-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BG": {
+   "full": "NYSE:BG",
+   "date_added": "2026-11-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SITM": {
+   "full": "NASDAQ:SITM",
+   "date_added": "2026-10-09",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "INIO": {
+   "full": "NASDAQ:INIO",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "LVS": {
+   "full": "NYSE:LVS",
+   "date_added": "2026-07-31",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SCCO": {
+   "full": "NYSE:SCCO",
+   "date_added": "2026-11-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CEG": {
+   "full": "NASDAQ:CEG",
+   "date_added": "2026-11-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LAZ": {
+   "full": "NYSE:LAZ",
+   "date_added": "2026-11-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KRMN": {
+   "full": "NYSE:KRMN",
+   "date_added": "2026-04-20",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RKT": {
+   "full": "NYSE:RKT",
+   "date_added": "2026-04-21",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SNEX": {
+   "full": "NASDAQ:SNEX",
+   "date_added": "2026-10-06",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DOX": {
+   "full": "NASDAQ:DOX",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SAIA": {
+   "full": "NASDAQ:SAIA",
+   "date_added": "2026-11-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DIOD": {
+   "full": "NASDAQ:DIOD",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MELI": {
+   "full": "NASDAQ:MELI",
+   "date_added": "2026-11-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BLDR": {
+   "full": "NYSE:BLDR",
+   "date_added": "2026-02-25",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SGI": {
+   "full": "NYSE:SGI",
+   "date_added": "2026-11-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IONQ": {
+   "full": "NYSE:IONQ",
+   "date_added": "2026-06-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HL/PB": {
+   "full": "NYSE:HL/PB",
+   "date_added": "2026-08-26",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WDC": {
+   "full": "NASDAQ:WDC",
+   "date_added": "2026-07-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "XENE": {
+   "full": "NASDAQ:XENE",
+   "date_added": "2026-09-18",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ADBE": {
+   "full": "NASDAQ:ADBE",
+   "date_added": "2026-10-27",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RIG": {
+   "full": "NYSE:RIG",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AAL": {
+   "full": "NASDAQ:AAL",
+   "date_added": "2026-11-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HBM": {
+   "full": "NYSE:HBM",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LEA": {
+   "full": "NYSE:LEA",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NTNX": {
+   "full": "NASDAQ:NTNX",
+   "date_added": "2026-11-25",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ORA": {
+   "full": "NYSE:ORA",
+   "date_added": "2026-09-09",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AUGO": {
+   "full": "NASDAQ:AUGO",
+   "date_added": "2026-11-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CAVA": {
+   "full": "NYSE:CAVA",
+   "date_added": "2026-08-26",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IBRX": {
+   "full": "NASDAQ:IBRX",
+   "date_added": "2026-11-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MC": {
+   "full": "NYSE:MC",
+   "date_added": "2026-11-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BIRK": {
+   "full": "NYSE:BIRK",
+   "date_added": "2026-11-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WSO": {
+   "full": "NYSE:WSO",
+   "date_added": "2026-10-26",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NRG": {
+   "full": "NYSE:NRG",
+   "date_added": "2026-08-04",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FIG": {
+   "full": "NYSE:FIG",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PATH": {
+   "full": "NYSE:PATH",
+   "date_added": "2026-10-29",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RBLX": {
+   "full": "NYSE:RBLX",
+   "date_added": "2026-02-17",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CPNG": {
+   "full": "NYSE:CPNG",
+   "date_added": "2026-02-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FPS": {
+   "full": "NYSE:FPS",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "TSEM": {
+   "full": "NASDAQ:TSEM",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WYNN": {
+   "full": "NASDAQ:WYNN",
+   "date_added": "2026-08-31",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STRL": {
+   "full": "NASDAQ:STRL",
+   "date_added": "2026-07-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HPE/PC": {
+   "full": "NYSE:HPE/PC",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SPXC": {
+   "full": "NYSE:SPXC",
+   "date_added": "2026-10-07",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BSX": {
+   "full": "NYSE:BSX",
+   "date_added": "2026-03-02",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DDOG": {
+   "full": "NASDAQ:DDOG",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "INTC": {
+   "full": "NASDAQ:INTC",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KLAR": {
+   "full": "NYSE:KLAR",
+   "date_added": "2026-03-03",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ALB/PA": {
+   "full": "NYSE:ALB/PA",
+   "date_added": "2026-06-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BETA": {
+   "full": "NYSE:BETA",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DOCN": {
+   "full": "NYSE:DOCN",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AG": {
+   "full": "NYSE:AG",
+   "date_added": "2026-05-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FSLR": {
+   "full": "NASDAQ:FSLR",
+   "date_added": "2026-08-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "EGO": {
+   "full": "NYSE:EGO",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GRAL": {
+   "full": "NASDAQ:GRAL",
+   "date_added": "2026-11-13",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GFS": {
+   "full": "NASDAQ:GFS",
+   "date_added": "2026-07-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CAR": {
+   "full": "NASDAQ:CAR",
+   "date_added": "2026-04-22",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MCHPP": {
+   "full": "NASDAQ:MCHPP",
+   "date_added": "2026-11-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ALGM": {
+   "full": "NASDAQ:ALGM",
+   "date_added": "2026-07-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CAMT": {
+   "full": "NASDAQ:CAMT",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ALB": {
+   "full": "NYSE:ALB",
+   "date_added": "2026-06-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LGN": {
+   "full": "NASDAQ:LGN",
+   "date_added": "2026-07-07",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DFTX": {
+   "full": "NASDAQ:DFTX",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AUR": {
+   "full": "NASDAQ:AUR",
+   "date_added": "2026-09-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BWXT": {
+   "full": "NYSE:BWXT",
+   "date_added": "2026-08-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MKSI": {
+   "full": "NASDAQ:MKSI",
+   "date_added": "2026-08-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MTSI": {
+   "full": "NASDAQ:MTSI",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GEV": {
+   "full": "NYSE:GEV",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NVMI": {
+   "full": "NASDAQ:NVMI",
+   "date_added": "2026-07-27",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RITM": {
+   "full": "NYSE:RITM",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SMTC": {
+   "full": "NASDAQ:SMTC",
+   "date_added": "2026-10-29",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PS": {
+   "full": "NYSE:PS",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "TFII": {
+   "full": "NYSE:TFII",
+   "date_added": "2026-10-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DOW": {
+   "full": "NYSE:DOW",
+   "date_added": "2026-11-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GWRE": {
+   "full": "NYSE:GWRE",
+   "date_added": "2026-11-09",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NVDA": {
+   "full": "NASDAQ:NVDA",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ALAB": {
+   "full": "NASDAQ:ALAB",
+   "date_added": "2026-10-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HXL": {
+   "full": "NYSE:HXL",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AMKR": {
+   "full": "NASDAQ:AMKR",
+   "date_added": "2026-07-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DKNG": {
+   "full": "NASDAQ:DKNG",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GRAB": {
+   "full": "NASDAQ:GRAB",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "POWL": {
+   "full": "NASDAQ:POWL",
+   "date_added": "2026-07-27",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "QNT": {
+   "full": "NASDAQ:QNT",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "MTZ": {
+   "full": "NYSE:MTZ",
+   "date_added": "2026-07-31",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DELL": {
+   "full": "NYSE:DELL",
+   "date_added": "2026-11-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "JOBY": {
+   "full": "NYSE:JOBY",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AAOI": {
+   "full": "NASDAQ:AAOI",
+   "date_added": "2026-06-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "XE": {
+   "full": "NASDAQ:XE",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "ESAB": {
+   "full": "NYSE:ESAB",
+   "date_added": "2026-07-07",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ROAD": {
+   "full": "NASDAQ:ROAD",
+   "date_added": "2026-09-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HONA": {
+   "full": "NASDAQ:HONA",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "SMCI": {
+   "full": "NASDAQ:SMCI",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NXE": {
+   "full": "NYSE:NXE",
+   "date_added": "2026-09-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SRAD": {
+   "full": "NASDAQ:SRAD",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TSCO": {
+   "full": "NASDAQ:TSCO",
+   "date_added": "2026-11-30",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ALK": {
+   "full": "NYSE:ALK",
+   "date_added": "2026-08-14",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ORCL": {
+   "full": "NYSE:ORCL",
+   "date_added": "2026-06-03",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NVT": {
+   "full": "NYSE:NVT",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PEGA": {
+   "full": "NASDAQ:PEGA",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FTAI": {
+   "full": "NASDAQ:FTAI",
+   "date_added": "2026-08-18",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AEM": {
+   "full": "NYSE:AEM",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HUBS": {
+   "full": "NYSE:HUBS",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RIVN": {
+   "full": "NASDAQ:RIVN",
+   "date_added": "2026-09-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PPC": {
+   "full": "NASDAQ:PPC",
+   "date_added": "2026-08-26",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "APLD": {
+   "full": "NASDAQ:APLD",
+   "date_added": "2026-07-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRC": {
+   "full": "NYSE:CRC",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AXON": {
+   "full": "NASDAQ:AXON",
+   "date_added": "2026-09-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WING": {
+   "full": "NASDAQ:WING",
+   "date_added": "2026-03-04",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NKE": {
+   "full": "NYSE:NKE",
+   "date_added": "2026-03-12",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BOOT": {
+   "full": "NYSE:BOOT",
+   "date_added": "2026-09-09",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "XP": {
+   "full": "NASDAQ:XP",
+   "date_added": "2026-10-26",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SSRM": {
+   "full": "NASDAQ:SSRM",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "QCOM": {
+   "full": "NASDAQ:QCOM",
+   "date_added": "2026-10-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "QXO": {
+   "full": "NYSE:QXO",
+   "date_added": "2026-05-07",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HL": {
+   "full": "NYSE:HL",
+   "date_added": "2026-03-03",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MDA": {
+   "full": "NYSE:MDA",
+   "date_added": "2026-08-18",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LAD": {
+   "full": "NYSE:LAD",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AVAV": {
+   "full": "NASDAQ:AVAV",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BURL": {
+   "full": "NYSE:BURL",
+   "date_added": "2026-10-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ORCL/PD": {
+   "full": "NYSE:ORCL/PD",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "WSM": {
+   "full": "NYSE:WSM",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRK": {
+   "full": "NYSE:CRK",
+   "date_added": "2026-04-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FND": {
+   "full": "NYSE:FND",
+   "date_added": "2026-03-04",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MRVL": {
+   "full": "NASDAQ:MRVL",
+   "date_added": "2026-10-29",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FICO": {
+   "full": "NYSE:FICO",
+   "date_added": "2026-03-10",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KGC": {
+   "full": "NYSE:KGC",
+   "date_added": "2026-09-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MIR": {
+   "full": "NYSE:MIR",
+   "date_added": "2026-03-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CORZ": {
+   "full": "NASDAQ:CORZ",
+   "date_added": "2026-08-06",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ARWR": {
+   "full": "NASDAQ:ARWR",
+   "date_added": "2026-09-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "UI": {
+   "full": "NYSE:UI",
+   "date_added": "2026-05-11",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRS": {
+   "full": "NYSE:CRS",
+   "date_added": "2026-09-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TXG": {
+   "full": "NASDAQ:TXG",
+   "date_added": "2026-10-30",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SPCX": {
+   "full": "NASDAQ:SPCX",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "COHR": {
+   "full": "NYSE:COHR",
+   "date_added": "2026-10-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ENLT": {
+   "full": "NASDAQ:ENLT",
+   "date_added": "2026-09-10",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IREN": {
+   "full": "NASDAQ:IREN",
+   "date_added": "2026-06-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ONON": {
+   "full": "NYSE:ONON",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SKYD": {
+   "full": "NYSE:SKYD",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FLG": {
+   "full": "NYSE:FLG",
+   "date_added": "2026-11-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "EXE": {
+   "full": "NASDAQ:EXE",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AEIS": {
+   "full": "NASDAQ:AEIS",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PIPR": {
+   "full": "NYSE:PIPR",
+   "date_added": "2026-11-11",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HLNE": {
+   "full": "NASDAQ:HLNE",
+   "date_added": "2026-03-06",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CAT": {
+   "full": "NYSE:CAT",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ZTS": {
+   "full": "NYSE:ZTS",
+   "date_added": "2026-05-07",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SANM": {
+   "full": "NASDAQ:SANM",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DKS": {
+   "full": "NYSE:DKS",
+   "date_added": "2026-08-25",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ENS": {
+   "full": "NYSE:ENS",
+   "date_added": "2026-10-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PODD": {
+   "full": "NASDAQ:PODD",
+   "date_added": "2026-02-27",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WSE": {
+   "full": "NASDAQ:WSE",
+   "date_added": "2026-09-10",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PNR": {
+   "full": "NYSE:PNR",
+   "date_added": "2026-05-07",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OSCR": {
+   "full": "NYSE:OSCR",
+   "date_added": "2026-12-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MOS": {
+   "full": "NYSE:MOS",
+   "date_added": "2026-11-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GLXY": {
+   "full": "NASDAQ:GLXY",
+   "date_added": "2026-06-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "Q": {
+   "full": "NYSE:Q",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VFS": {
+   "full": "NASDAQ:VFS",
+   "date_added": "2026-05-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SOFI": {
+   "full": "NASDAQ:SOFI",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KTOS": {
+   "full": "NASDAQ:KTOS",
+   "date_added": "2026-03-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LKQ": {
+   "full": "NASDAQ:LKQ",
+   "date_added": "2026-07-30",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IP": {
+   "full": "NYSE:IP",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ONTO": {
+   "full": "NYSE:ONTO",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CNR": {
+   "full": "NYSE:CNR",
+   "date_added": "2026-12-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ECG": {
+   "full": "NYSE:ECG",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MCHP": {
+   "full": "NASDAQ:MCHP",
+   "date_added": "2026-11-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SGHC": {
+   "full": "NYSE:SGHC",
+   "date_added": "2026-11-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CIGI": {
+   "full": "NASDAQ:CIGI",
+   "date_added": "2026-02-27",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HPE": {
+   "full": "NYSE:HPE",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DPC": {
+   "full": "NYSE:DPC",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "ALNY": {
+   "full": "NASDAQ:ALNY",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LQDA": {
+   "full": "NASDAQ:LQDA",
+   "date_added": "2026-09-30",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PLXS": {
+   "full": "NASDAQ:PLXS",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MAT": {
+   "full": "NASDAQ:MAT",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AAON": {
+   "full": "NASDAQ:AAON",
+   "date_added": "2026-07-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SNDK": {
+   "full": "NASDAQ:SNDK",
+   "date_added": "2026-10-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "COO": {
+   "full": "NASDAQ:COO",
+   "date_added": "2026-11-12",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AMTM": {
+   "full": "NYSE:AMTM",
+   "date_added": "2026-04-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IBP": {
+   "full": "NYSE:IBP",
+   "date_added": "2026-08-31",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CCJ": {
+   "full": "NYSE:CCJ",
+   "date_added": "2026-09-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BDC": {
+   "full": "NYSE:BDC",
+   "date_added": "2026-10-07",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SITE": {
+   "full": "NYSE:SITE",
+   "date_added": "2026-11-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STWD": {
+   "full": "NYSE:STWD",
+   "date_added": "2026-09-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RRR": {
+   "full": "NASDAQ:RRR",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ON": {
+   "full": "NASDAQ:ON",
+   "date_added": "2026-07-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RDDT": {
+   "full": "NYSE:RDDT",
+   "date_added": "2026-07-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WULF": {
+   "full": "NASDAQ:WULF",
+   "date_added": "2026-07-14",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KD": {
+   "full": "NYSE:KD",
+   "date_added": "2026-02-17",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MSTR": {
+   "full": "NASDAQ:MSTR",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ESI": {
+   "full": "NYSE:ESI",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SFD": {
+   "full": "NASDAQ:SFD",
+   "date_added": "2026-09-09",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RMBS": {
+   "full": "NASDAQ:RMBS",
+   "date_added": "2026-07-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CELH": {
+   "full": "NASDAQ:CELH",
+   "date_added": "2026-03-04",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TER": {
+   "full": "NASDAQ:TER",
+   "date_added": "2026-10-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DVA": {
+   "full": "NYSE:DVA",
+   "date_added": "2026-11-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FLEX": {
+   "full": "NASDAQ:FLEX",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MDB": {
+   "full": "NASDAQ:MDB",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MTRN": {
+   "full": "NYSE:MTRN",
+   "date_added": "2026-10-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PL": {
+   "full": "NYSE:PL",
+   "date_added": "2026-06-05",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RIOT": {
+   "full": "NASDAQ:RIOT",
+   "date_added": "2026-09-30",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VRT": {
+   "full": "NYSE:VRT",
+   "date_added": "2026-09-09",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OTEX": {
+   "full": "NASDAQ:OTEX",
+   "date_added": "2026-12-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RRX": {
+   "full": "NYSE:RRX",
+   "date_added": "2026-11-16",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WSO.B": {
+   "full": "NYSE:WSO.B",
+   "date_added": "2026-07-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PSA/PU": {
+   "full": "NYSE:PSA/PU",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "ISRG": {
+   "full": "NASDAQ:ISRG",
+   "date_added": "2026-12-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BKR": {
+   "full": "NASDAQ:BKR",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AGX": {
+   "full": "NYSE:AGX",
+   "date_added": "2026-08-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NPO": {
+   "full": "NYSE:NPO",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MWH": {
+   "full": "NASDAQ:MWH",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "MAIR": {
+   "full": "NYSE:MAIR",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "XYL": {
+   "full": "NYSE:XYL",
+   "date_added": "2026-10-27",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LUMN": {
+   "full": "NASDAQ:LUMN",
+   "date_added": "2026-06-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FN": {
+   "full": "NYSE:FN",
+   "date_added": "2026-08-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "COIN": {
+   "full": "NASDAQ:COIN",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WMS": {
+   "full": "NYSE:WMS",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "F": {
+   "full": "NYSE:F",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LITE": {
+   "full": "NASDAQ:LITE",
+   "date_added": "2026-11-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SMCIP": {
+   "full": "NASDAQ:SMCIP",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "Z": {
+   "full": "NASDAQ:Z",
+   "date_added": "2026-02-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "THO": {
+   "full": "NYSE:THO",
+   "date_added": "2026-03-09",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "EQX": {
+   "full": "AMEX:EQX",
+   "date_added": "2026-08-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AMAT": {
+   "full": "NASDAQ:AMAT",
+   "date_added": "2026-10-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LEN.B": {
+   "full": "NYSE:LEN.B",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BMNR": {
+   "full": "NYSE:BMNR",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ROL": {
+   "full": "NYSE:ROL",
+   "date_added": "2026-06-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BKNG": {
+   "full": "NASDAQ:BKNG",
+   "date_added": "2026-11-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AMD": {
+   "full": "NASDAQ:AMD",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OKLO": {
+   "full": "NYSE:OKLO",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IESC": {
+   "full": "NASDAQ:IESC",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GIL": {
+   "full": "NYSE:GIL",
+   "date_added": "2026-09-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HOOD": {
+   "full": "NASDAQ:HOOD",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRWV": {
+   "full": "NASDAQ:CRWV",
+   "date_added": "2026-08-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MXL": {
+   "full": "NASDAQ:MXL",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MYRG": {
+   "full": "NASDAQ:MYRG",
+   "date_added": "2026-07-28",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "JBL": {
+   "full": "NYSE:JBL",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NXT": {
+   "full": "NASDAQ:NXT",
+   "date_added": "2026-07-07",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FLUT": {
+   "full": "NYSE:FLUT",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AU": {
+   "full": "NYSE:AU",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "WLK": {
+   "full": "NYSE:WLK",
+   "date_added": "2026-06-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TTMI": {
+   "full": "NASDAQ:TTMI",
+   "date_added": "2026-07-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BA/PA": {
+   "full": "NYSE:BA/PA",
+   "date_added": "2026-10-27",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "EQPT": {
+   "full": "NASDAQ:EQPT",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "CRCL": {
+   "full": "NYSE:CRCL",
+   "date_added": "2026-06-01",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ARE": {
+   "full": "NYSE:ARE",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TWST": {
+   "full": "NASDAQ:TWST",
+   "date_added": "2026-10-30",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MAAS": {
+   "full": "NASDAQ:MAAS",
+   "date_added": "2026-09-29",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NVR": {
+   "full": "NYSE:NVR",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LDOS": {
+   "full": "NYSE:LDOS",
+   "date_added": "2026-11-03",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GLW": {
+   "full": "NYSE:GLW",
+   "date_added": "2026-07-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TRMB": {
+   "full": "NASDAQ:TRMB",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "RKLB": {
+   "full": "NASDAQ:RKLB",
+   "date_added": "2026-06-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FDXF": {
+   "full": "NYSE:FDXF",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "LRCX": {
+   "full": "NASDAQ:LRCX",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VSNT": {
+   "full": "NASDAQ:VSNT",
+   "date_added": "2026-09-03",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CAI": {
+   "full": "NASDAQ:CAI",
+   "date_added": "2026-11-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "INTU": {
+   "full": "NASDAQ:INTU",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NFLX": {
+   "full": "NASDAQ:NFLX",
+   "date_added": "2026-05-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OLED": {
+   "full": "NASDAQ:OLED",
+   "date_added": "2026-03-03",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HII": {
+   "full": "NYSE:HII",
+   "date_added": "2026-08-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FIGR": {
+   "full": "NASDAQ:FIGR",
+   "date_added": "2026-03-04",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LSTR": {
+   "full": "NASDAQ:LSTR",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TPL": {
+   "full": "NYSE:TPL",
+   "date_added": "2026-08-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FIS": {
+   "full": "NYSE:FIS",
+   "date_added": "2026-03-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OWL": {
+   "full": "NYSE:OWL",
+   "date_added": "2026-02-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AROC": {
+   "full": "NYSE:AROC",
+   "date_added": "2026-11-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STLA": {
+   "full": "NYSE:STLA",
+   "date_added": "2026-04-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NTAP": {
+   "full": "NASDAQ:NTAP",
+   "date_added": "2026-12-02",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ESE": {
+   "full": "NYSE:ESE",
+   "date_added": "2026-10-15",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AXSM": {
+   "full": "NASDAQ:AXSM",
+   "date_added": "2026-10-01",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "APTV": {
+   "full": "NYSE:APTV",
+   "date_added": "2026-08-04",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PTCT": {
+   "full": "NASDAQ:PTCT",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AMRZ": {
+   "full": "NYSE:AMRZ",
+   "date_added": "2026-08-17",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ICL": {
+   "full": "NYSE:ICL",
+   "date_added": "2026-10-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CG": {
+   "full": "NASDAQ:CG",
+   "date_added": "2026-08-31",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "B": {
+   "full": "NYSE:B",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SFM": {
+   "full": "NASDAQ:SFM",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "STX": {
+   "full": "NASDAQ:STX",
+   "date_added": "2026-10-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DOCS": {
+   "full": "NYSE:DOCS",
+   "date_added": "2026-02-17",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FCX": {
+   "full": "NYSE:FCX",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TDS": {
+   "full": "NYSE:TDS",
+   "date_added": "2026-11-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NBIS": {
+   "full": "NASDAQ:NBIS",
+   "date_added": "2026-10-13",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MP": {
+   "full": "NYSE:MP",
+   "date_added": "2026-06-03",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BA": {
+   "full": "NYSE:BA",
+   "date_added": "2026-10-27",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CRDO": {
+   "full": "NASDAQ:CRDO",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CLS": {
+   "full": "NYSE:CLS",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KKR": {
+   "full": "NYSE:KKR",
+   "date_added": "2026-09-08",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MKC.V": {
+   "full": "NYSE:MKC.V",
+   "date_added": "2026-11-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MRCY": {
+   "full": "NASDAQ:MRCY",
+   "date_added": "2026-08-28",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "JBS": {
+   "full": "NYSE:JBS",
+   "date_added": "2026-11-10",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BROS": {
+   "full": "NYSE:BROS",
+   "date_added": "2026-08-10",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MKC": {
+   "full": "NYSE:MKC",
+   "date_added": "2026-09-14",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IONS": {
+   "full": "NASDAQ:IONS",
+   "date_added": "2026-09-03",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "QBTS": {
+   "full": "NASDAQ:QBTS",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AA": {
+   "full": "NYSE:AA",
+   "date_added": "2026-06-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CHRW": {
+   "full": "NASDAQ:CHRW",
+   "date_added": "2026-10-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FRVO": {
+   "full": "NASDAQ:FRVO",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "CDE": {
+   "full": "NYSE:CDE",
+   "date_added": "2026-09-23",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "SYM": {
+   "full": "NASDAQ:SYM",
+   "date_added": "2026-04-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GTX": {
+   "full": "NASDAQ:GTX",
+   "date_added": "2026-10-14",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PLNT": {
+   "full": "NYSE:PLNT",
+   "date_added": "2026-03-05",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AGNC": {
+   "full": "NASDAQ:AGNC",
+   "date_added": "2026-11-11",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "QXO/PB": {
+   "full": "NYSE:QXO/PB",
+   "date_added": "2026-05-11",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "IDCC": {
+   "full": "NASDAQ:IDCC",
+   "date_added": "2026-11-19",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CELC": {
+   "full": "NASDAQ:CELC",
+   "date_added": "2026-07-15",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "NU": {
+   "full": "NYSE:NU",
+   "date_added": "2026-10-26",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FIX": {
+   "full": "NYSE:FIX",
+   "date_added": "2026-10-20",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CHWY": {
+   "full": "NYSE:CHWY",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TEAM": {
+   "full": "NASDAQ:TEAM",
+   "date_added": "2026-11-06",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AGI": {
+   "full": "NYSE:AGI",
+   "date_added": "2026-08-26",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FLY": {
+   "full": "NASDAQ:FLY",
+   "date_added": "2026-06-02",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CMI": {
+   "full": "NYSE:CMI",
+   "date_added": "2026-10-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ECHO": {
+   "full": "NASDAQ:ECHO",
+   "date_added": "2026-11-11",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ILMN": {
+   "full": "NASDAQ:ILMN",
+   "date_added": "2026-11-10",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KGS": {
+   "full": "NYSE:KGS",
+   "date_added": "2026-10-08",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MMYT": {
+   "full": "NASDAQ:MMYT",
+   "date_added": "2026-02-17",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "HUT": {
+   "full": "NASDAQ:HUT",
+   "date_added": "2026-09-25",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "OTF": {
+   "full": "NYSE:OTF",
+   "date_added": "2026-09-22",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PRIM": {
+   "full": "NYSE:PRIM",
+   "date_added": "2026-05-06",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PSN": {
+   "full": "NYSE:PSN",
+   "date_added": "2026-03-09",
+   "stage": "Ready for Review",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Ready for Review"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LII": {
+   "full": "NYSE:LII",
+   "date_added": "2026-08-20",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CBRS": {
+   "full": "NASDAQ:CBRS",
+   "date_added": "2026-12-03",
+   "stage": null,
+   "history": [],
+   "last_error": "2026-12-03"
+  },
+  "AKAM": {
+   "full": "NASDAQ:AKAM",
+   "date_added": "2026-09-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "PBF": {
+   "full": "NYSE:PBF",
+   "date_added": "2026-11-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MGM": {
+   "full": "NYSE:MGM",
+   "date_added": "2026-09-24",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "LYB": {
+   "full": "NYSE:LYB",
+   "date_added": "2026-11-18",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "BE": {
+   "full": "NYSE:BE",
+   "date_added": "2026-10-14",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "FFIV": {
+   "full": "NASDAQ:FFIV",
+   "date_added": "2026-11-02",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MOD": {
+   "full": "NYSE:MOD",
+   "date_added": "2026-07-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CW": {
+   "full": "NYSE:CW",
+   "date_added": "2026-09-22",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "JEF": {
+   "full": "NYSE:JEF",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "ZG": {
+   "full": "NASDAQ:ZG",
+   "date_added": "2026-02-17",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "AVGO": {
+   "full": "NASDAQ:AVGO",
+   "date_added": "2026-11-20",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "UFPI": {
+   "full": "NASDAQ:UFPI",
+   "date_added": "2026-12-01",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "CIEN": {
+   "full": "NYSE:CIEN",
+   "date_added": "2026-10-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "GIS": {
+   "full": "NYSE:GIS",
+   "date_added": "2026-11-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "KLAC": {
+   "full": "NASDAQ:KLAC",
+   "date_added": "2026-07-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "MBLY": {
+   "full": "NASDAQ:MBLY",
+   "date_added": "2026-02-17",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "VICR": {
+   "full": "NASDAQ:VICR",
+   "date_added": "2026-10-08",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "DECK": {
+   "full": "NYSE:DECK",
+   "date_added": "2026-11-30",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "TWLO": {
+   "full": "NYSE:TWLO",
+   "date_added": "2026-11-12",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  }
+ },
+ "sa": {
+  "4004": {
+   "full": "TADAWUL:4004",
+   "date_added": "2026-08-04",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4100": {
+   "full": "TADAWUL:4100",
+   "date_added": "2026-12-03",
+   "stage": "Discovered",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Discovered"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4321": {
+   "full": "TADAWUL:4321",
+   "date_added": "2026-11-16",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "1322": {
+   "full": "TADAWUL:1322",
+   "date_added": "2026-09-13",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4018": {
+   "full": "TADAWUL:4018",
+   "date_added": "2026-03-09",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "1810": {
+   "full": "TADAWUL:1810",
+   "date_added": "2026-09-10",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4264": {
+   "full": "TADAWUL:4264",
+   "date_added": "2026-07-07",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "2080": {
+   "full": "TADAWUL:2080",
+   "date_added": "2026-07-26",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4072": {
+   "full": "TADAWUL:4072",
+   "date_added": "2026-04-28",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "1111": {
+   "full": "TADAWUL:1111",
+   "date_added": "2026-02-19",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "1303": {
+   "full": "TADAWUL:1303",
+   "date_added": "2026-10-07",
+   "stage": "Base Formation",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Base Formation"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "2320": {
+   "full": "TADAWUL:2320",
+   "date_added": "2026-12-02",
+   "stage": "Recovery Evidence",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Recovery Evidence"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "6004": {
+   "full": "TADAWUL:6004",
+   "date_added": "2026-08-31",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "4220": {
+   "full": "TADAWUL:4220",
+   "date_added": "2026-09-21",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  },
+  "2060": {
+   "full": "TADAWUL:2060",
+   "date_added": "2026-09-24",
+   "stage": "Monitoring",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "stage": "Monitoring"
+    }
+   ],
+   "seeded": true,
+   "last_update": "2026-12-03"
+  }
+ }
+}
