@@ -28,7 +28,16 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: art}
       - run: |
-          for d in art/*; do cp $d/hist_us/*.csv bt/hist_us/ 2>/dev/null; cp $d/hist/*.csv bt/hist/ 2>/dev/null; done
+          python - <<'PY'
+          import glob, os, shutil
+          for sub in ("hist_us", "hist"):
+              best = {}
+              for f in glob.glob(f"art/*/{sub}/*.csv"):
+                  n = os.path.basename(f); last = open(f).read().strip().splitlines()[-1].split(",")[0]
+                  if n not in best or last > best[n][0]: best[n] = (last, f)
+              for n, (l, f) in best.items(): shutil.copy(f, f"bt/{sub}/{n}")
+              print(sub, len(best))
+          PY
           tail -1 bt/hist_us/SPX.csv; tail -1 bt/hist/TASI.csv
           python scripts/bt_theory.py
           git config user.name "github-actions[bot]"
