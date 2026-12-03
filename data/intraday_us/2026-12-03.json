@@ -1,12 +1,14 @@
 {
  "sent": {
   "CVLT|trigger": "19:12",
-  "ELF|trigger": "19:12"
+  "ELF|trigger": "19:12",
+  "EXPD|trigger": "20:00"
  },
  "runs": [
   "19:12",
   "19:30",
-  "19:45"
+  "19:45",
+  "20:00"
  ],
  "issue": 7
 }
