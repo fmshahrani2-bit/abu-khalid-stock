@@ -18,13 +18,32 @@ for st in ("index", "indices", ""):
     except Exception as e:
         print("search err", st, e)
 print(found)
-COLS = ["name", "description", "close", "change", "Perf.W", "Perf.1M"]
-tick = [f"TADAWUL:{s.replace('<em>','').replace('</em>','')}" for s in found]
+# ليست قطاعات: المؤشر العام، ومؤشرات MSCI والأكبر 50، ونمو، والصكوك والسندات
+NOT_SECTOR = {"TASI", "MT30", "MT30USD", "TT50CI", "NOMUC", "TCBI", "TGDI", "TSBI"}
+import time
+import tvDatafeed as tvd
+tv = tvd.TvDatafeed()
 rows = []
-if tick:
-    r = requests.post("https://scanner.tradingview.com/ksa/scan", json={"symbols": {"tickers": tick}, "columns": COLS}, timeout=60).json()
-    rows = [dict(zip(COLS, x["d"]), sym=x["s"]) for x in r.get("data", [])]
-rows.sort(key=lambda x: -(x["Perf.W"] if x.get("Perf.W") is not None else -1e9))
-json.dump({"computed": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "found": found, "indices": rows},
+for s, desc in found.items():
+    if s in NOT_SECTOR: continue
+    d = None
+    for _ in range(3):
+        try:
+            d = tv.get_hist(s, "TADAWUL", tvd.Interval.in_daily, n_bars=30)
+            if d is not None and len(d) > 6: break
+        except Exception: pass
+        time.sleep(1)
+    if d is None or len(d) < 6:
+        rows.append({"sym": s, "description": desc, "error": "no bars"}); continue
+    c = d["close"]
+    # أداء الأسبوع = آخر 5 جلسات (أسبوع تداول السعودي)، كما في صفحات الأداء الجاهزة (أداء أسبوع)
+    rows.append({"sym": s, "description": desc, "date": str(d.index[-1].date()), "close": round(float(c.iloc[-1]), 2),
+                 "perfW": round((float(c.iloc[-1]) / float(c.iloc[-6]) - 1) * 100, 2),
+                 "perf1M": round((float(c.iloc[-1]) / float(c.iloc[-22]) - 1) * 100, 2) if len(c) >= 22 else None})
+    time.sleep(0.3)
+rows.sort(key=lambda x: -(x["perfW"] if x.get("perfW") is not None else -1e9))
+for i, x in enumerate([r for r in rows if r.get("perfW") is not None], 1): x["rank"] = i
+json.dump({"computed": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "source": "مؤشرات قطاعات تداول الرسمية عبر TradingView",
+           "definition": "perfW = تغيّر آخر 5 جلسات؛ rank 1 = أفضل قطاع هذا الأسبوع", "sectors": rows},
           open(os.path.join(ROOT, "data", "sa_sectors.json"), "w"), ensure_ascii=False, indent=1)
-for x in rows: print(x["sym"], x["description"], x.get("Perf.W"))
+for x in rows: print(x.get("rank"), x["sym"], x["description"], x.get("perfW"))
