@@ -317,10 +317,19 @@
      "close": 57.97,
      "sma50": 49.34,
      "sma100": 46.52,
+     "sma150": 46.84,
      "sma200": 50.06,
      "vs_sma50_pct": 17.5,
      "vs_sma100_pct": 24.6,
+     "vs_sma150_pct": 23.8,
      "vs_sma200_pct": 15.8,
+     "volume": 6867245,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 1.68,
      "stage": "Ready for Review",
@@ -345,10 +354,19 @@
      "close": 144.77,
      "sma50": 181.27,
      "sma100": 164.76,
+     "sma150": 139.4,
      "sma200": 122.43,
      "vs_sma50_pct": -20.1,
      "vs_sma100_pct": -12.1,
+     "vs_sma150_pct": 3.8,
      "vs_sma200_pct": 18.2,
+     "volume": 2976114,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 0.73,
      "stage": "Ready for Review",
@@ -371,10 +389,19 @@
      "close": 215.53,
      "sma50": 244.71,
      "sma100": 225.45,
+     "sma150": 203.87,
      "sma200": 184.25,
      "vs_sma50_pct": -11.9,
      "vs_sma100_pct": -4.4,
+     "vs_sma150_pct": 5.7,
      "vs_sma200_pct": 17.0,
+     "volume": 1716704,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.92,
      "beta": 1.13,
      "stage": "Ready for Review",
@@ -397,10 +424,19 @@
      "close": 37.73,
      "sma50": 34.88,
      "sma100": 34.08,
+     "sma150": 33.03,
      "sma200": 36.35,
      "vs_sma50_pct": 8.2,
      "vs_sma100_pct": 10.7,
+     "vs_sma150_pct": 14.2,
      "vs_sma200_pct": 3.8,
+     "volume": 11173431,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 1.07,
      "beta": 0.12,
      "stage": "Ready for Review",
@@ -423,10 +459,19 @@
      "close": 153.0,
      "sma50": 159.5,
      "sma100": 161.76,
+     "sma150": 151.84,
      "sma200": 150.07,
      "vs_sma50_pct": -4.1,
      "vs_sma100_pct": -5.4,
+     "vs_sma150_pct": 0.8,
      "vs_sma200_pct": 2.0,
+     "volume": 1439177,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 1.43,
      "beta": 0.72,
      "stage": "Ready for Review",
@@ -449,10 +494,19 @@
      "close": 62.12,
      "sma50": 70.33,
      "sma100": 64.26,
+     "sma150": 52.74,
      "sma200": 44.86,
      "vs_sma50_pct": -11.7,
      "vs_sma100_pct": -3.3,
+     "vs_sma150_pct": 17.8,
      "vs_sma200_pct": 38.5,
+     "volume": 1763196,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 2.42,
      "stage": "Ready for Review",
@@ -475,10 +529,19 @@
      "close": 118.15,
      "sma50": 142.93,
      "sma100": 132.11,
+     "sma150": 112.58,
      "sma200": 97.05,
      "vs_sma50_pct": -17.3,
      "vs_sma100_pct": -10.6,
+     "vs_sma150_pct": 4.9,
      "vs_sma200_pct": 21.7,
+     "volume": 931105,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.43,
      "beta": 2.7,
      "stage": "Ready for Review",
@@ -501,10 +564,19 @@
      "close": 56.25,
      "sma50": 47.84,
      "sma100": 48.48,
+     "sma150": 50.3,
      "sma200": 52.07,
      "vs_sma50_pct": 17.6,
      "vs_sma100_pct": 16.0,
+     "vs_sma150_pct": 11.8,
      "vs_sma200_pct": 8.0,
+     "volume": 1164021,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 1.19,
      "beta": 1.1,
      "stage": "Ready for Review",
@@ -527,10 +599,19 @@
      "close": 29.44,
      "sma50": 30.73,
      "sma100": 27.45,
+     "sma150": 25.51,
      "sma200": 25.19,
      "vs_sma50_pct": -4.2,
      "vs_sma100_pct": 7.2,
+     "vs_sma150_pct": 15.4,
      "vs_sma200_pct": 16.9,
+     "volume": 1436286,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 0.63,
      "stage": "Ready for Review",
@@ -553,10 +634,19 @@
      "close": 53.24,
      "sma50": 47.27,
      "sma100": 51.55,
+     "sma150": 50.31,
      "sma200": 49.38,
      "vs_sma50_pct": 12.6,
      "vs_sma100_pct": 3.3,
+     "vs_sma150_pct": 5.8,
      "vs_sma200_pct": 7.8,
+     "volume": 694554,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.86,
      "beta": 1.09,
      "stage": "Ready for Review",
@@ -579,10 +669,19 @@
      "close": 108.02,
      "sma50": 126.8,
      "sma100": 100.74,
+     "sma150": 88.32,
      "sma200": 79.53,
      "vs_sma50_pct": -14.8,
      "vs_sma100_pct": 7.2,
+     "vs_sma150_pct": 22.3,
      "vs_sma200_pct": 35.8,
+     "volume": 408218,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.6,
      "beta": 2.56,
      "stage": "Ready for Review",
@@ -605,10 +704,19 @@
      "close": 16.75,
      "sma50": 14.18,
      "sma100": 13.55,
+     "sma150": 13.03,
      "sma200": 13.01,
      "vs_sma50_pct": 18.1,
      "vs_sma100_pct": 23.6,
+     "vs_sma150_pct": 28.5,
      "vs_sma200_pct": 28.7,
+     "volume": 3015286,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Ready for Review"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 0.88,
      "stage": "Ready for Review",
@@ -631,10 +739,19 @@
      "close": 340.36,
      "sma50": 338.29,
      "sma100": 358.45,
+     "sma150": 374.31,
      "sma200": 367.24,
      "vs_sma50_pct": 0.6,
      "vs_sma100_pct": -5.0,
+     "vs_sma150_pct": -9.1,
      "vs_sma200_pct": -7.3,
+     "volume": 17673752,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 2.08,
      "stage": "Recovery Evidence",
@@ -657,10 +774,19 @@
      "close": 422.37,
      "sma50": 319.49,
      "sma100": 335.43,
+     "sma150": 392.67,
      "sma200": 403.86,
      "vs_sma50_pct": 32.2,
      "vs_sma100_pct": 25.9,
+     "vs_sma150_pct": 7.6,
      "vs_sma200_pct": 4.6,
+     "volume": 2681417,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.43,
      "beta": 1.41,
      "stage": "Recovery Evidence",
@@ -683,10 +809,19 @@
      "close": 96.16,
      "sma50": 93.36,
      "sma100": 98.73,
+     "sma150": 97.85,
      "sma200": 96.99,
      "vs_sma50_pct": 3.0,
      "vs_sma100_pct": -2.6,
+     "vs_sma150_pct": -1.7,
      "vs_sma200_pct": -0.9,
+     "volume": 5411014,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.06,
      "beta": 1.28,
      "stage": "Recovery Evidence",
@@ -709,10 +844,19 @@
      "close": 225.79,
      "sma50": 222.1,
      "sma100": 224.48,
+     "sma150": 243.47,
      "sma200": 225.19,
      "vs_sma50_pct": 1.7,
      "vs_sma100_pct": 0.6,
+     "vs_sma150_pct": -7.3,
      "vs_sma200_pct": 0.3,
+     "volume": 16629900,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 4.18,
      "stage": "Recovery Evidence",
@@ -735,10 +879,19 @@
      "close": 44.09,
      "sma50": 43.87,
      "sma100": 45.35,
+     "sma150": 46.77,
      "sma200": 52.0,
      "vs_sma50_pct": 0.5,
      "vs_sma100_pct": -2.8,
+     "vs_sma150_pct": -5.7,
      "vs_sma200_pct": -15.2,
+     "volume": 11513135,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.75,
      "beta": 0.25,
      "stage": "Recovery Evidence",
@@ -761,10 +914,19 @@
      "close": 260.64,
      "sma50": 246.7,
      "sma100": 271.74,
+     "sma150": 303.97,
      "sma200": 296.67,
      "vs_sma50_pct": 5.6,
      "vs_sma100_pct": -4.1,
+     "vs_sma150_pct": -14.3,
      "vs_sma200_pct": -12.1,
+     "volume": 6819275,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 3.56,
      "stage": "Recovery Evidence",
@@ -787,10 +949,19 @@
      "close": 15.58,
      "sma50": 12.76,
      "sma100": 13.24,
+     "sma150": 13.53,
      "sma200": 14.03,
      "vs_sma50_pct": 22.1,
      "vs_sma100_pct": 17.7,
+     "vs_sma150_pct": 15.1,
      "vs_sma200_pct": 11.1,
+     "volume": 118011879,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 2.98,
      "beta": 1.38,
      "stage": "Recovery Evidence",
@@ -815,10 +986,19 @@
      "close": 718.14,
      "sma50": 617.81,
      "sma100": 591.09,
+     "sma150": 605.97,
      "sma200": 666.37,
      "vs_sma50_pct": 16.2,
      "vs_sma100_pct": 21.5,
+     "vs_sma150_pct": 18.5,
      "vs_sma200_pct": 7.8,
+     "volume": 76633,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 1.9,
      "stage": "Recovery Evidence",
@@ -841,10 +1021,19 @@
      "close": 16.59,
      "sma50": 14.86,
      "sma100": 15.36,
+     "sma150": 15.99,
      "sma200": 16.86,
      "vs_sma50_pct": 11.6,
      "vs_sma100_pct": 8.0,
+     "vs_sma150_pct": 3.7,
      "vs_sma200_pct": -1.6,
+     "volume": 16492943,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.98,
      "beta": 1.18,
      "stage": "Recovery Evidence",
@@ -867,10 +1056,19 @@
      "close": 94.87,
      "sma50": 93.07,
      "sma100": 91.49,
+     "sma150": 99.98,
      "sma200": 104.28,
      "vs_sma50_pct": 1.9,
      "vs_sma100_pct": 3.7,
+     "vs_sma150_pct": -5.1,
      "vs_sma200_pct": -9.0,
+     "volume": 2141452,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 1.64,
      "stage": "Recovery Evidence",
@@ -893,10 +1091,19 @@
      "close": 42.54,
      "sma50": 39.06,
      "sma100": 40.51,
+     "sma150": 42.66,
      "sma200": 45.63,
      "vs_sma50_pct": 8.9,
      "vs_sma100_pct": 5.0,
+     "vs_sma150_pct": -0.3,
      "vs_sma200_pct": -6.8,
+     "volume": 2595135,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.18,
      "beta": 2.31,
      "stage": "Recovery Evidence",
@@ -919,10 +1126,19 @@
      "close": 42.59,
      "sma50": 39.73,
      "sma100": 42.69,
+     "sma150": 45.97,
      "sma200": 49.04,
      "vs_sma50_pct": 7.2,
      "vs_sma100_pct": -0.2,
+     "vs_sma150_pct": -7.4,
      "vs_sma200_pct": -13.2,
+     "volume": 4642172,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.21,
      "beta": 1.14,
      "stage": "Recovery Evidence",
@@ -947,10 +1163,19 @@
      "close": 101.78,
      "sma50": 97.07,
      "sma100": 108.67,
+     "sma150": 118.24,
      "sma200": 128.63,
      "vs_sma50_pct": 4.9,
      "vs_sma100_pct": -6.3,
+     "vs_sma150_pct": -13.9,
      "vs_sma200_pct": -20.9,
+     "volume": 2651549,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 1.44,
      "stage": "Recovery Evidence",
@@ -973,10 +1198,19 @@
      "close": 152.3,
      "sma50": 120.0,
      "sma100": 131.49,
+     "sma150": 134.94,
      "sma200": 156.41,
      "vs_sma50_pct": 26.9,
      "vs_sma100_pct": 15.8,
+     "vs_sma150_pct": 12.9,
      "vs_sma200_pct": -2.6,
+     "volume": 2968375,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.82,
      "beta": 0.04,
      "stage": "Recovery Evidence",
@@ -999,10 +1233,19 @@
      "close": 177.87,
      "sma50": 171.84,
      "sma100": 187.96,
+     "sma150": 208.94,
      "sma200": 220.79,
      "vs_sma50_pct": 3.5,
      "vs_sma100_pct": -5.4,
+     "vs_sma150_pct": -14.9,
      "vs_sma200_pct": -19.4,
+     "volume": 1477994,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.84,
      "beta": 2.37,
      "stage": "Recovery Evidence",
@@ -1025,10 +1268,19 @@
      "close": 37.91,
      "sma50": 34.85,
      "sma100": 36.12,
+     "sma150": 40.22,
      "sma200": 44.17,
      "vs_sma50_pct": 8.8,
      "vs_sma100_pct": 5.0,
+     "vs_sma150_pct": -5.7,
      "vs_sma200_pct": -14.2,
+     "volume": 4140211,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.79,
      "beta": 0.09,
      "stage": "Recovery Evidence",
@@ -1051,10 +1303,19 @@
      "close": 144.24,
      "sma50": 139.14,
      "sma100": 149.64,
+     "sma150": 159.92,
      "sma200": 164.0,
      "vs_sma50_pct": 3.7,
      "vs_sma100_pct": -3.6,
+     "vs_sma150_pct": -9.8,
      "vs_sma200_pct": -12.0,
+     "volume": 1713808,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.99,
      "beta": 0.64,
      "stage": "Recovery Evidence",
@@ -1077,10 +1338,19 @@
      "close": 131.98,
      "sma50": 128.52,
      "sma100": 128.3,
+     "sma150": 125.63,
      "sma200": 135.05,
      "vs_sma50_pct": 2.7,
      "vs_sma100_pct": 2.9,
+     "vs_sma150_pct": 5.1,
      "vs_sma200_pct": -2.3,
+     "volume": 716607,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 0.26,
      "stage": "Recovery Evidence",
@@ -1103,10 +1373,19 @@
      "close": 190.38,
      "sma50": 187.94,
      "sma100": 231.13,
+     "sma150": 283.81,
      "sma200": 293.95,
      "vs_sma50_pct": 1.3,
      "vs_sma100_pct": -17.6,
+     "vs_sma150_pct": -32.9,
      "vs_sma200_pct": -35.2,
+     "volume": 2670906,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.38,
      "beta": 1.75,
      "stage": "Recovery Evidence",
@@ -1131,10 +1410,19 @@
      "close": 9.64,
      "sma50": 9.46,
      "sma100": 10.16,
+     "sma150": 9.99,
      "sma200": 9.87,
      "vs_sma50_pct": 1.9,
      "vs_sma100_pct": -5.2,
+     "vs_sma150_pct": -3.5,
      "vs_sma200_pct": -2.3,
+     "volume": 21460149,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.26,
      "beta": 1.43,
      "stage": "Recovery Evidence",
@@ -1157,10 +1445,19 @@
      "close": 63.14,
      "sma50": 62.95,
      "sma100": 65.02,
+     "sma150": 67.2,
      "sma200": 70.34,
      "vs_sma50_pct": 0.3,
      "vs_sma100_pct": -2.9,
+     "vs_sma150_pct": -6.0,
      "vs_sma200_pct": -10.2,
+     "volume": 2279593,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.61,
      "beta": 1.35,
      "stage": "Recovery Evidence",
@@ -1185,10 +1482,19 @@
      "close": 41.0,
      "sma50": 39.14,
      "sma100": 42.71,
+     "sma150": 43.65,
      "sma200": 45.05,
      "vs_sma50_pct": 4.7,
      "vs_sma100_pct": -4.0,
+     "vs_sma150_pct": -6.1,
      "vs_sma200_pct": -9.0,
+     "volume": 4092156,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 1.42,
      "stage": "Recovery Evidence",
@@ -1211,10 +1517,19 @@
      "close": 11.83,
      "sma50": 11.33,
      "sma100": 11.88,
+     "sma150": 12.06,
      "sma200": 12.17,
      "vs_sma50_pct": 4.4,
      "vs_sma100_pct": -0.4,
+     "vs_sma150_pct": -1.9,
      "vs_sma200_pct": -2.8,
+     "volume": 2016515,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.6,
      "beta": 0.72,
      "stage": "Recovery Evidence",
@@ -1237,10 +1552,19 @@
      "close": 12.86,
      "sma50": 12.27,
      "sma100": 12.67,
+     "sma150": 12.8,
      "sma200": 13.74,
      "vs_sma50_pct": 4.8,
      "vs_sma100_pct": 1.5,
+     "vs_sma150_pct": 0.5,
      "vs_sma200_pct": -6.4,
+     "volume": 11818325,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 0.17,
      "stage": "Recovery Evidence",
@@ -1265,10 +1589,19 @@
      "close": 94.97,
      "sma50": 94.97,
      "sma100": 104.34,
+     "sma150": 113.95,
      "sma200": 111.5,
      "vs_sma50_pct": 0.0,
      "vs_sma100_pct": -9.0,
+     "vs_sma150_pct": -16.7,
      "vs_sma200_pct": -14.8,
+     "volume": 3561865,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.48,
      "beta": 1.46,
      "stage": "Recovery Evidence",
@@ -1291,10 +1624,19 @@
      "close": 147.88,
      "sma50": 141.73,
      "sma100": 157.79,
+     "sma150": 179.65,
      "sma200": 186.05,
      "vs_sma50_pct": 4.3,
      "vs_sma100_pct": -6.3,
+     "vs_sma150_pct": -17.7,
      "vs_sma200_pct": -20.5,
+     "volume": 1601834,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 0.82,
      "stage": "Recovery Evidence",
@@ -1317,10 +1659,19 @@
      "close": 32.55,
      "sma50": 30.53,
      "sma100": 30.49,
+     "sma150": 31.0,
      "sma200": 33.82,
      "vs_sma50_pct": 6.6,
      "vs_sma100_pct": 6.8,
+     "vs_sma150_pct": 5.0,
      "vs_sma200_pct": -3.7,
+     "volume": 7028939,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.38,
      "beta": 0.03,
      "stage": "Recovery Evidence",
@@ -1343,10 +1694,19 @@
      "close": 48.24,
      "sma50": 47.79,
      "sma100": 50.38,
+     "sma150": 49.75,
      "sma200": 51.75,
      "vs_sma50_pct": 0.9,
      "vs_sma100_pct": -4.2,
+     "vs_sma150_pct": -3.0,
      "vs_sma200_pct": -6.8,
+     "volume": 3581,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.55,
      "beta": -0.31,
      "stage": "Recovery Evidence",
@@ -1369,10 +1729,19 @@
      "close": 48.06,
      "sma50": 47.13,
      "sma100": 49.79,
+     "sma150": 49.37,
      "sma200": 51.38,
      "vs_sma50_pct": 2.0,
      "vs_sma100_pct": -3.5,
+     "vs_sma150_pct": -2.6,
      "vs_sma200_pct": -6.5,
+     "volume": 3754200,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.71,
      "beta": -0.23,
      "stage": "Recovery Evidence",
@@ -1395,10 +1764,19 @@
      "close": 308.97,
      "sma50": 303.35,
      "sma100": 315.41,
+     "sma150": 341.87,
      "sma200": 356.04,
      "vs_sma50_pct": 1.9,
      "vs_sma100_pct": -2.0,
+     "vs_sma150_pct": -9.6,
      "vs_sma200_pct": -13.2,
+     "volume": 469974,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.69,
      "beta": 0.79,
      "stage": "Recovery Evidence",
@@ -1423,10 +1801,19 @@
      "close": 12.03,
      "sma50": 11.57,
      "sma100": 12.65,
+     "sma150": 14.08,
      "sma200": 15.98,
      "vs_sma50_pct": 4.0,
      "vs_sma100_pct": -4.9,
+     "vs_sma150_pct": -14.6,
      "vs_sma200_pct": -24.7,
+     "volume": 12324620,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.6,
      "beta": 2.5,
      "stage": "Recovery Evidence",
@@ -1449,10 +1836,19 @@
      "close": 354.27,
      "sma50": 354.04,
      "sma100": 392.4,
+     "sma150": 436.61,
      "sma200": 452.53,
      "vs_sma50_pct": 0.1,
      "vs_sma100_pct": -9.7,
+     "vs_sma150_pct": -18.9,
      "vs_sma200_pct": -21.7,
+     "volume": 1097382,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.39,
      "beta": 1.06,
      "stage": "Recovery Evidence",
@@ -1477,10 +1873,19 @@
      "close": 306.52,
      "sma50": 284.53,
      "sma100": 290.17,
+     "sma150": 295.3,
      "sma200": 323.16,
      "vs_sma50_pct": 7.7,
      "vs_sma100_pct": 5.6,
+     "vs_sma150_pct": 3.8,
      "vs_sma200_pct": -5.1,
+     "volume": 319579,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.77,
      "beta": 0.69,
      "stage": "Recovery Evidence",
@@ -1503,10 +1908,19 @@
      "close": 103.91,
      "sma50": 102.29,
      "sma100": 108.49,
+     "sma150": 112.85,
      "sma200": 125.53,
      "vs_sma50_pct": 1.6,
      "vs_sma100_pct": -4.2,
+     "vs_sma150_pct": -7.9,
      "vs_sma200_pct": -17.2,
+     "volume": 2859003,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.01,
      "beta": 0.93,
      "stage": "Recovery Evidence",
@@ -1529,10 +1943,19 @@
      "close": 59.54,
      "sma50": 59.25,
      "sma100": 64.27,
+     "sma150": 64.55,
      "sma200": 66.72,
      "vs_sma50_pct": 0.5,
      "vs_sma100_pct": -7.4,
+     "vs_sma150_pct": -7.8,
      "vs_sma200_pct": -10.8,
+     "volume": 5504720,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.79,
      "beta": 0.43,
      "stage": "Recovery Evidence",
@@ -1558,10 +1981,19 @@
      "close": 70.17,
      "sma50": 61.48,
      "sma100": 62.15,
+     "sma150": 66.32,
      "sma200": 72.55,
      "vs_sma50_pct": 14.1,
      "vs_sma100_pct": 12.9,
+     "vs_sma150_pct": 5.8,
      "vs_sma200_pct": -3.3,
+     "volume": 1981299,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 0.73,
      "stage": "Recovery Evidence",
@@ -1584,10 +2016,19 @@
      "close": 166.19,
      "sma50": 162.48,
      "sma100": 170.31,
+     "sma150": 184.28,
      "sma200": 188.45,
      "vs_sma50_pct": 2.3,
      "vs_sma100_pct": -2.4,
+     "vs_sma150_pct": -9.8,
      "vs_sma200_pct": -11.8,
+     "volume": 852162,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 2.08,
      "stage": "Recovery Evidence",
@@ -1612,10 +2053,19 @@
      "close": 73.3,
      "sma50": 67.5,
      "sma100": 74.6,
+     "sma150": 80.06,
      "sma200": 78.75,
      "vs_sma50_pct": 8.6,
      "vs_sma100_pct": -1.7,
+     "vs_sma150_pct": -8.4,
      "vs_sma200_pct": -6.9,
+     "volume": 351345,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.71,
      "beta": 1.77,
      "stage": "Recovery Evidence",
@@ -1640,10 +2090,19 @@
      "close": 5.8,
      "sma50": 5.62,
      "sma100": 5.42,
+     "sma150": 5.4,
      "sma200": 5.31,
      "vs_sma50_pct": 3.2,
      "vs_sma100_pct": 7.0,
+     "vs_sma150_pct": 7.4,
      "vs_sma200_pct": 9.2,
+     "volume": 36699564,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 2.36,
      "stage": "Recovery Evidence",
@@ -1666,10 +2125,19 @@
      "close": 345.0,
      "sma50": 336.58,
      "sma100": 354.07,
+     "sma150": 385.21,
      "sma200": 384.38,
      "vs_sma50_pct": 2.5,
      "vs_sma100_pct": -2.6,
+     "vs_sma150_pct": -10.4,
      "vs_sma200_pct": -10.2,
+     "volume": 219390,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 1.24,
      "stage": "Recovery Evidence",
@@ -1692,10 +2160,19 @@
      "close": 33.42,
      "sma50": 31.47,
      "sma100": 37.32,
+     "sma150": 39.46,
      "sma200": 38.88,
      "vs_sma50_pct": 6.2,
      "vs_sma100_pct": -10.5,
+     "vs_sma150_pct": -15.3,
      "vs_sma200_pct": -14.0,
+     "volume": 3137647,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 0.7,
      "stage": "Recovery Evidence",
@@ -1718,10 +2195,19 @@
      "close": 82.27,
      "sma50": 79.35,
      "sma100": 87.4,
+     "sma150": 92.06,
      "sma200": 95.15,
      "vs_sma50_pct": 3.7,
      "vs_sma100_pct": -5.9,
+     "vs_sma150_pct": -10.6,
      "vs_sma200_pct": -13.5,
+     "volume": 1254442,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 0.82,
      "stage": "Recovery Evidence",
@@ -1744,10 +2230,19 @@
      "close": 20.71,
      "sma50": 17.03,
      "sma100": 18.9,
+     "sma150": 20.86,
      "sma200": 19.54,
      "vs_sma50_pct": 21.6,
      "vs_sma100_pct": 9.6,
+     "vs_sma150_pct": -0.7,
      "vs_sma200_pct": 6.0,
+     "volume": 15574617,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 3.24,
      "stage": "Recovery Evidence",
@@ -1770,10 +2265,19 @@
      "close": 30.93,
      "sma50": 29.39,
      "sma100": 29.49,
+     "sma150": 29.79,
      "sma200": 32.32,
      "vs_sma50_pct": 5.2,
      "vs_sma100_pct": 4.9,
+     "vs_sma150_pct": 3.8,
      "vs_sma200_pct": -4.3,
+     "volume": 17340223,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 2.52,
      "beta": 0.85,
      "stage": "Recovery Evidence",
@@ -1799,10 +2303,19 @@
      "close": 19.16,
      "sma50": 18.81,
      "sma100": 21.05,
+     "sma150": 22.58,
      "sma200": 23.49,
      "vs_sma50_pct": 1.9,
      "vs_sma100_pct": -9.0,
+     "vs_sma150_pct": -15.2,
      "vs_sma200_pct": -18.4,
+     "volume": 1339581,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": -0.09,
      "stage": "Recovery Evidence",
@@ -1827,10 +2340,19 @@
      "close": 40.7,
      "sma50": 40.42,
      "sma100": 45.66,
+     "sma150": 50.56,
      "sma200": 52.31,
      "vs_sma50_pct": 0.7,
      "vs_sma100_pct": -10.9,
+     "vs_sma150_pct": -19.5,
      "vs_sma200_pct": -22.2,
+     "volume": 7000949,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.95,
      "beta": 2.07,
      "stage": "Recovery Evidence",
@@ -1855,10 +2377,19 @@
      "close": 60.05,
      "sma50": 55.41,
      "sma100": 59.45,
+     "sma150": 66.25,
      "sma200": 70.59,
      "vs_sma50_pct": 8.4,
      "vs_sma100_pct": 1.0,
+     "vs_sma150_pct": -9.4,
      "vs_sma200_pct": -14.9,
+     "volume": 1653547,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 1.22,
      "stage": "Recovery Evidence",
@@ -1883,10 +2414,19 @@
      "close": 29.36,
      "sma50": 28.19,
      "sma100": 28.78,
+     "sma150": 28.79,
      "sma200": 30.88,
      "vs_sma50_pct": 4.1,
      "vs_sma100_pct": 2.0,
+     "vs_sma150_pct": 2.0,
      "vs_sma200_pct": -4.9,
+     "volume": 828079,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.88,
      "beta": -0.08,
      "stage": "Recovery Evidence",
@@ -1911,10 +2451,19 @@
      "close": 21.88,
      "sma50": 20.35,
      "sma100": 21.95,
+     "sma150": 22.03,
      "sma200": 23.06,
      "vs_sma50_pct": 7.5,
      "vs_sma100_pct": -0.3,
+     "vs_sma150_pct": -0.7,
      "vs_sma200_pct": -5.1,
+     "volume": 5243243,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 0.74,
      "stage": "Recovery Evidence",
@@ -1937,10 +2486,19 @@
      "close": 14.58,
      "sma50": 13.27,
      "sma100": 14.38,
+     "sma150": 16.43,
      "sma200": 18.29,
      "vs_sma50_pct": 9.9,
      "vs_sma100_pct": 1.4,
+     "vs_sma150_pct": -11.2,
      "vs_sma200_pct": -20.3,
+     "volume": 15432514,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 1.14,
      "stage": "Recovery Evidence",
@@ -1963,10 +2521,19 @@
      "close": 83.12,
      "sma50": 77.15,
      "sma100": 82.22,
+     "sma150": 97.0,
      "sma200": 95.37,
      "vs_sma50_pct": 7.7,
      "vs_sma100_pct": 1.1,
+     "vs_sma150_pct": -14.3,
      "vs_sma200_pct": -12.8,
+     "volume": 859968,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.53,
      "beta": 1.86,
      "stage": "Recovery Evidence",
@@ -1991,10 +2558,19 @@
      "close": 29.86,
      "sma50": 29.61,
      "sma100": 31.6,
+     "sma150": 32.93,
      "sma200": 35.65,
      "vs_sma50_pct": 0.9,
      "vs_sma100_pct": -5.5,
+     "vs_sma150_pct": -9.3,
      "vs_sma200_pct": -16.3,
+     "volume": 3398622,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 1.14,
      "stage": "Recovery Evidence",
@@ -2019,10 +2595,19 @@
      "close": 181.99,
      "sma50": 166.82,
      "sma100": 184.25,
+     "sma150": 217.09,
      "sma200": 212.21,
      "vs_sma50_pct": 9.1,
      "vs_sma100_pct": -1.2,
+     "vs_sma150_pct": -16.2,
      "vs_sma200_pct": -14.2,
+     "volume": 629135,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 2.23,
      "stage": "Recovery Evidence",
@@ -2045,10 +2630,19 @@
      "close": 13.06,
      "sma50": 12.74,
      "sma100": 14.88,
+     "sma150": 18.06,
      "sma200": 17.77,
      "vs_sma50_pct": 2.5,
      "vs_sma100_pct": -12.2,
+     "vs_sma150_pct": -27.7,
      "vs_sma200_pct": -26.5,
+     "volume": 37964417,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 3.61,
      "stage": "Recovery Evidence",
@@ -2073,10 +2667,19 @@
      "close": 241.24,
      "sma50": 208.62,
      "sma100": 219.17,
+     "sma150": 219.85,
      "sma200": 237.97,
      "vs_sma50_pct": 15.6,
      "vs_sma100_pct": 10.1,
+     "vs_sma150_pct": 9.7,
      "vs_sma200_pct": 1.4,
+     "volume": 276023,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 1.21,
      "stage": "Recovery Evidence",
@@ -2099,10 +2702,19 @@
      "close": 58.76,
      "sma50": 58.28,
      "sma100": 63.33,
+     "sma150": 67.94,
      "sma200": 73.6,
      "vs_sma50_pct": 0.8,
      "vs_sma100_pct": -7.2,
+     "vs_sma150_pct": -13.5,
      "vs_sma200_pct": -20.2,
+     "volume": 1000891,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.52,
      "beta": 1.32,
      "stage": "Recovery Evidence",
@@ -2125,10 +2737,19 @@
      "close": 27.5,
      "sma50": 26.01,
      "sma100": 29.35,
+     "sma150": 30.54,
      "sma200": 31.22,
      "vs_sma50_pct": 5.7,
      "vs_sma100_pct": -6.3,
+     "vs_sma150_pct": -10.0,
      "vs_sma200_pct": -11.9,
+     "volume": 2449030,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.53,
      "beta": 2.45,
      "stage": "Recovery Evidence",
@@ -2151,10 +2772,19 @@
      "close": 24.38,
      "sma50": 20.88,
      "sma100": 21.03,
+     "sma150": 21.55,
      "sma200": 23.15,
      "vs_sma50_pct": 16.8,
      "vs_sma100_pct": 16.0,
+     "vs_sma150_pct": 13.1,
      "vs_sma200_pct": 5.3,
+     "volume": 3339673,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.24,
      "beta": 0.77,
      "stage": "Recovery Evidence",
@@ -2177,10 +2807,19 @@
      "close": 48.09,
      "sma50": 44.75,
      "sma100": 46.14,
+     "sma150": 46.68,
      "sma200": 47.13,
      "vs_sma50_pct": 7.5,
      "vs_sma100_pct": 4.2,
+     "vs_sma150_pct": 3.0,
      "vs_sma200_pct": 2.0,
+     "volume": 867358,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.87,
      "beta": 1.59,
      "stage": "Recovery Evidence",
@@ -2203,10 +2842,19 @@
      "close": 12.83,
      "sma50": 11.95,
      "sma100": 14.48,
+     "sma150": 13.87,
      "sma200": 12.05,
      "vs_sma50_pct": 7.3,
      "vs_sma100_pct": -11.4,
+     "vs_sma150_pct": -7.5,
      "vs_sma200_pct": 6.4,
+     "volume": 197885,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 3.55,
      "beta": 0.76,
      "stage": "Recovery Evidence",
@@ -2233,10 +2881,19 @@
      "close": 14.75,
      "sma50": 13.25,
      "sma100": 14.98,
+     "sma150": 15.69,
      "sma200": 15.25,
      "vs_sma50_pct": 11.3,
      "vs_sma100_pct": -1.5,
+     "vs_sma150_pct": -6.0,
      "vs_sma200_pct": -3.3,
+     "volume": 7232252,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 1.99,
      "stage": "Recovery Evidence",
@@ -2259,10 +2916,19 @@
      "close": 60.85,
      "sma50": 46.47,
      "sma100": 61.27,
+     "sma150": 62.1,
      "sma200": 55.66,
      "vs_sma50_pct": 31.0,
      "vs_sma100_pct": -0.7,
+     "vs_sma150_pct": -2.0,
      "vs_sma200_pct": 9.3,
+     "volume": 2092936,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.03,
      "beta": 0.84,
      "stage": "Recovery Evidence",
@@ -2285,10 +2951,19 @@
      "close": 85.43,
      "sma50": 78.6,
      "sma100": 87.0,
+     "sma150": 92.86,
      "sma200": 90.08,
      "vs_sma50_pct": 8.7,
      "vs_sma100_pct": -1.8,
+     "vs_sma150_pct": -8.0,
      "vs_sma200_pct": -5.2,
+     "volume": 541691,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 2.03,
      "stage": "Recovery Evidence",
@@ -2311,10 +2986,19 @@
      "close": 83.23,
      "sma50": 73.49,
      "sma100": 77.08,
+     "sma150": 82.61,
      "sma200": 88.46,
      "vs_sma50_pct": 13.3,
      "vs_sma100_pct": 8.0,
+     "vs_sma150_pct": 0.7,
      "vs_sma200_pct": -5.9,
+     "volume": 454628,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.51,
      "beta": 1.62,
      "stage": "Recovery Evidence",
@@ -2337,10 +3021,19 @@
      "close": 143.96,
      "sma50": 115.13,
      "sma100": 128.21,
+     "sma150": 141.07,
      "sma200": 154.49,
      "vs_sma50_pct": 25.0,
      "vs_sma100_pct": 12.3,
+     "vs_sma150_pct": 2.0,
      "vs_sma200_pct": -6.8,
+     "volume": 454538,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 0.62,
      "stage": "Recovery Evidence",
@@ -2363,10 +3056,19 @@
      "close": 30.91,
      "sma50": 28.67,
      "sma100": 29.91,
+     "sma150": 32.75,
      "sma200": 32.15,
      "vs_sma50_pct": 7.8,
      "vs_sma100_pct": 3.4,
+     "vs_sma150_pct": -5.6,
      "vs_sma200_pct": -3.9,
+     "volume": 505095,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 1.94,
      "stage": "Recovery Evidence",
@@ -2389,10 +3091,19 @@
      "close": 116.04,
      "sma50": 102.97,
      "sma100": 100.29,
+     "sma150": 104.29,
      "sma200": 112.51,
      "vs_sma50_pct": 12.7,
      "vs_sma100_pct": 15.7,
+     "vs_sma150_pct": 11.3,
      "vs_sma200_pct": 3.1,
+     "volume": 432479,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.36,
      "beta": 0.91,
      "stage": "Recovery Evidence",
@@ -2415,10 +3126,19 @@
      "close": 88.63,
      "sma50": 86.76,
      "sma100": 91.44,
+     "sma150": 88.86,
      "sma200": 91.98,
      "vs_sma50_pct": 2.2,
      "vs_sma100_pct": -3.1,
+     "vs_sma150_pct": -0.3,
      "vs_sma200_pct": -3.6,
+     "volume": 344206,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.59,
      "beta": 1.33,
      "stage": "Recovery Evidence",
@@ -2441,10 +3161,19 @@
      "close": 95.4,
      "sma50": 92.19,
      "sma100": 95.81,
+     "sma150": 95.96,
      "sma200": 99.66,
      "vs_sma50_pct": 3.5,
      "vs_sma100_pct": -0.4,
+     "vs_sma150_pct": -0.6,
      "vs_sma200_pct": -4.3,
+     "volume": 72145,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.35,
      "beta": 0.56,
      "stage": "Recovery Evidence",
@@ -2467,10 +3196,19 @@
      "close": 47.9,
      "sma50": 47.19,
      "sma100": 54.08,
+     "sma150": 59.48,
      "sma200": 59.18,
      "vs_sma50_pct": 1.5,
      "vs_sma100_pct": -11.4,
+     "vs_sma150_pct": -19.5,
      "vs_sma200_pct": -19.1,
+     "volume": 2440044,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.04,
      "beta": 1.03,
      "stage": "Recovery Evidence",
@@ -2495,10 +3233,19 @@
      "close": 35.39,
      "sma50": 33.06,
      "sma100": 35.33,
+     "sma150": 36.82,
      "sma200": 36.8,
      "vs_sma50_pct": 7.0,
      "vs_sma100_pct": 0.2,
+     "vs_sma150_pct": -3.9,
      "vs_sma200_pct": -3.8,
+     "volume": 2036908,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.98,
      "beta": 0.45,
      "stage": "Recovery Evidence",
@@ -2521,10 +3268,19 @@
      "close": 303.08,
      "sma50": 282.14,
      "sma100": 304.2,
+     "sma150": 352.9,
      "sma200": 337.2,
      "vs_sma50_pct": 7.4,
      "vs_sma100_pct": -0.4,
+     "vs_sma150_pct": -14.1,
      "vs_sma200_pct": -10.1,
+     "volume": 279717,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.94,
      "beta": 1.77,
      "stage": "Recovery Evidence",
@@ -2547,10 +3303,19 @@
      "close": 18.79,
      "sma50": 16.59,
      "sma100": 16.17,
+     "sma150": 16.76,
      "sma200": 17.54,
      "vs_sma50_pct": 13.2,
      "vs_sma100_pct": 16.2,
+     "vs_sma150_pct": 12.1,
      "vs_sma200_pct": 7.2,
+     "volume": 2288066,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 1.66,
      "stage": "Recovery Evidence",
@@ -2573,10 +3338,19 @@
      "close": 15.75,
      "sma50": 13.0,
      "sma100": 13.32,
+     "sma150": 13.45,
      "sma200": 14.7,
      "vs_sma50_pct": 21.1,
      "vs_sma100_pct": 18.2,
+     "vs_sma150_pct": 17.1,
      "vs_sma200_pct": 7.1,
+     "volume": 2129399,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.14,
      "beta": 1.87,
      "stage": "Recovery Evidence",
@@ -2599,10 +3373,19 @@
      "close": 164.59,
      "sma50": 136.95,
      "sma100": 128.55,
+     "sma150": 135.68,
      "sma200": 151.83,
      "vs_sma50_pct": 20.2,
      "vs_sma100_pct": 28.0,
+     "vs_sma150_pct": 21.3,
      "vs_sma200_pct": 8.4,
+     "volume": 1393857,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 1.38,
      "beta": 0.75,
      "stage": "Recovery Evidence",
@@ -2625,10 +3408,19 @@
      "close": 81.1,
      "sma50": 79.91,
      "sma100": 83.2,
+     "sma150": 83.45,
      "sma200": 86.45,
      "vs_sma50_pct": 1.5,
      "vs_sma100_pct": -2.5,
+     "vs_sma150_pct": -2.8,
      "vs_sma200_pct": -6.2,
+     "volume": 359320,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.92,
      "beta": 0.66,
      "stage": "Recovery Evidence",
@@ -2651,10 +3443,19 @@
      "close": 57.93,
      "sma50": 52.54,
      "sma100": 52.28,
+     "sma150": 52.42,
      "sma200": 58.29,
      "vs_sma50_pct": 10.3,
      "vs_sma100_pct": 10.8,
+     "vs_sma150_pct": 10.5,
      "vs_sma200_pct": -0.6,
+     "volume": 1024051,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 0.28,
      "stage": "Recovery Evidence",
@@ -2677,10 +3478,19 @@
      "close": 107.95,
      "sma50": 105.29,
      "sma100": 111.35,
+     "sma150": 111.34,
      "sma200": 115.3,
      "vs_sma50_pct": 2.5,
      "vs_sma100_pct": -3.0,
+     "vs_sma150_pct": -3.0,
      "vs_sma200_pct": -6.4,
+     "volume": 304794,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.71,
      "stage": "Recovery Evidence",
@@ -2703,10 +3513,19 @@
      "close": 136.07,
      "sma50": 127.81,
      "sma100": 139.85,
+     "sma150": 147.64,
      "sma200": 152.55,
      "vs_sma50_pct": 6.5,
      "vs_sma100_pct": -2.7,
+     "vs_sma150_pct": -7.8,
      "vs_sma200_pct": -10.8,
+     "volume": 485268,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 0.92,
      "stage": "Recovery Evidence",
@@ -2731,10 +3550,19 @@
      "close": 41.31,
      "sma50": 37.75,
      "sma100": 49.44,
+     "sma150": 51.77,
      "sma200": 52.14,
      "vs_sma50_pct": 9.4,
      "vs_sma100_pct": -16.4,
+     "vs_sma150_pct": -20.2,
      "vs_sma200_pct": -20.8,
+     "volume": 1021066,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 0.76,
      "stage": "Recovery Evidence",
@@ -2757,10 +3585,19 @@
      "close": 39.15,
      "sma50": 34.33,
      "sma100": 38.48,
+     "sma150": 40.54,
      "sma200": 40.78,
      "vs_sma50_pct": 14.0,
      "vs_sma100_pct": 1.7,
+     "vs_sma150_pct": -3.4,
      "vs_sma200_pct": -4.0,
+     "volume": 921370,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.91,
      "beta": 0.42,
      "stage": "Recovery Evidence",
@@ -2783,10 +3620,19 @@
      "close": 22.17,
      "sma50": 20.35,
      "sma100": 21.29,
+     "sma150": 26.05,
      "sma200": 26.64,
      "vs_sma50_pct": 9.0,
      "vs_sma100_pct": 4.1,
+     "vs_sma150_pct": -14.9,
      "vs_sma200_pct": -16.8,
+     "volume": 2368995,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.52,
      "beta": 3.69,
      "stage": "Recovery Evidence",
@@ -2809,10 +3655,19 @@
      "close": 73.25,
      "sma50": 72.94,
      "sma100": 74.53,
+     "sma150": 74.98,
      "sma200": 77.53,
      "vs_sma50_pct": 0.4,
      "vs_sma100_pct": -1.7,
+     "vs_sma150_pct": -2.3,
      "vs_sma200_pct": -5.5,
+     "volume": 684286,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.84,
      "beta": 0.82,
      "stage": "Recovery Evidence",
@@ -2837,10 +3692,19 @@
      "close": 38.36,
      "sma50": 37.63,
      "sma100": 40.07,
+     "sma150": 41.64,
      "sma200": 42.61,
      "vs_sma50_pct": 1.9,
      "vs_sma100_pct": -4.3,
+     "vs_sma150_pct": -7.9,
      "vs_sma200_pct": -10.0,
+     "volume": 1292323,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.92,
      "beta": 1.72,
      "stage": "Recovery Evidence",
@@ -2863,10 +3727,19 @@
      "close": 75.36,
      "sma50": 67.35,
      "sma100": 78.45,
+     "sma150": 89.84,
      "sma200": 95.9,
      "vs_sma50_pct": 11.9,
      "vs_sma100_pct": -3.9,
+     "vs_sma150_pct": -16.1,
      "vs_sma200_pct": -21.4,
+     "volume": 953969,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.89,
      "beta": 1.15,
      "stage": "Recovery Evidence",
@@ -2889,10 +3762,19 @@
      "close": 33.84,
      "sma50": 33.62,
      "sma100": 34.27,
+     "sma150": 36.13,
      "sma200": 38.17,
      "vs_sma50_pct": 0.7,
      "vs_sma100_pct": -1.3,
+     "vs_sma150_pct": -6.3,
      "vs_sma200_pct": -11.3,
+     "volume": 1185012,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 0.54,
      "stage": "Recovery Evidence",
@@ -2917,10 +3799,19 @@
      "close": 276.53,
      "sma50": 311.29,
      "sma100": 318.14,
+     "sma150": 318.33,
      "sma200": 342.25,
      "vs_sma50_pct": -11.2,
      "vs_sma100_pct": -13.1,
+     "vs_sma150_pct": -13.1,
      "vs_sma200_pct": -19.2,
+     "volume": 3502149,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.0,
      "beta": 0.38,
      "stage": "Base Formation",
@@ -2943,10 +3834,19 @@
      "close": 35.46,
      "sma50": 36.64,
      "sma100": 38.39,
+     "sma150": 40.14,
      "sma200": 43.17,
      "vs_sma50_pct": -3.2,
      "vs_sma100_pct": -7.6,
+     "vs_sma150_pct": -11.7,
      "vs_sma200_pct": -17.9,
+     "volume": 15756986,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.61,
      "beta": 0.67,
      "stage": "Base Formation",
@@ -2969,10 +3869,19 @@
      "close": 78.0,
      "sma50": 78.31,
      "sma100": 76.74,
+     "sma150": 78.27,
      "sma200": 88.8,
      "vs_sma50_pct": -0.4,
      "vs_sma100_pct": 1.6,
+     "vs_sma150_pct": -0.3,
      "vs_sma200_pct": -12.2,
+     "volume": 5390583,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 0.54,
      "stage": "Base Formation",
@@ -2997,10 +3906,19 @@
      "close": 36.38,
      "sma50": 38.2,
      "sma100": 41.62,
+     "sma150": 44.33,
      "sma200": 46.95,
      "vs_sma50_pct": -4.8,
      "vs_sma100_pct": -12.6,
+     "vs_sma150_pct": -17.9,
      "vs_sma200_pct": -22.5,
+     "volume": 6761857,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.06,
      "beta": 0.4,
      "stage": "Base Formation",
@@ -3023,10 +3941,19 @@
      "close": 98.14,
      "sma50": 99.55,
      "sma100": 107.3,
+     "sma150": 109.15,
      "sma200": 112.78,
      "vs_sma50_pct": -1.4,
      "vs_sma100_pct": -8.5,
+     "vs_sma150_pct": -10.1,
      "vs_sma200_pct": -13.0,
+     "volume": 2266921,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.82,
      "beta": 0.52,
      "stage": "Base Formation",
@@ -3049,10 +3976,19 @@
      "close": 79.51,
      "sma50": 82.25,
      "sma100": 83.13,
+     "sma150": 84.9,
      "sma200": 87.91,
      "vs_sma50_pct": -3.3,
      "vs_sma100_pct": -4.4,
+     "vs_sma150_pct": -6.3,
      "vs_sma200_pct": -9.6,
+     "volume": 3896088,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 0.68,
      "stage": "Base Formation",
@@ -3075,10 +4011,19 @@
      "close": 684.55,
      "sma50": 724.4,
      "sma100": 915.01,
+     "sma150": 1002.47,
      "sma200": 1041.15,
      "vs_sma50_pct": -5.5,
      "vs_sma100_pct": -25.2,
+     "vs_sma150_pct": -31.7,
      "vs_sma200_pct": -34.3,
+     "volume": 443325,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.73,
      "beta": 0.26,
      "stage": "Base Formation",
@@ -3101,10 +4046,19 @@
      "close": 2.86,
      "sma50": 3.03,
      "sma100": 3.23,
+     "sma150": 3.35,
      "sma200": 3.49,
      "vs_sma50_pct": -5.5,
      "vs_sma100_pct": -11.4,
+     "vs_sma150_pct": -14.7,
      "vs_sma200_pct": -18.0,
+     "volume": 59075898,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 1.02,
      "stage": "Base Formation",
@@ -3127,10 +4081,19 @@
      "close": 201.78,
      "sma50": 221.01,
      "sma100": 226.05,
+     "sma150": 218.11,
      "sma200": 224.4,
      "vs_sma50_pct": -8.7,
      "vs_sma100_pct": -10.7,
+     "vs_sma150_pct": -7.5,
      "vs_sma200_pct": -10.1,
+     "volume": 1051040,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 0.33,
      "stage": "Base Formation",
@@ -3153,10 +4116,19 @@
      "close": 134.78,
      "sma50": 142.0,
      "sma100": 145.9,
+     "sma150": 148.53,
      "sma200": 166.15,
      "vs_sma50_pct": -5.1,
      "vs_sma100_pct": -7.6,
+     "vs_sma150_pct": -9.3,
      "vs_sma200_pct": -18.9,
+     "volume": 1656210,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 0.33,
      "stage": "Base Formation",
@@ -3179,10 +4151,19 @@
      "close": 19.8,
      "sma50": 20.48,
      "sma100": 21.43,
+     "sma150": 21.25,
      "sma200": 22.42,
      "vs_sma50_pct": -3.3,
      "vs_sma100_pct": -7.6,
+     "vs_sma150_pct": -6.8,
      "vs_sma200_pct": -11.7,
+     "volume": 7538187,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.09,
      "beta": 0.79,
      "stage": "Base Formation",
@@ -3205,10 +4186,19 @@
      "close": 148.7,
      "sma50": 154.99,
      "sma100": 185.9,
+     "sma150": 202.38,
      "sma200": 194.5,
      "vs_sma50_pct": -4.1,
      "vs_sma100_pct": -20.0,
+     "vs_sma150_pct": -26.5,
      "vs_sma200_pct": -23.5,
+     "volume": 677955,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 0.77,
      "stage": "Base Formation",
@@ -3231,10 +4221,19 @@
      "close": 30.1,
      "sma50": 30.27,
      "sma100": 32.18,
+     "sma150": 33.38,
      "sma200": 35.98,
      "vs_sma50_pct": -0.6,
      "vs_sma100_pct": -6.4,
+     "vs_sma150_pct": -9.8,
      "vs_sma200_pct": -16.3,
+     "volume": 795576,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 1.13,
      "stage": "Base Formation",
@@ -3257,10 +4256,19 @@
      "close": 112.56,
      "sma50": 114.97,
      "sma100": 118.88,
+     "sma150": 133.3,
      "sma200": 136.97,
      "vs_sma50_pct": -2.1,
      "vs_sma100_pct": -5.3,
+     "vs_sma150_pct": -15.6,
      "vs_sma200_pct": -17.8,
+     "volume": 705738,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.87,
      "beta": 1.06,
      "stage": "Base Formation",
@@ -3285,10 +4293,19 @@
      "close": 47.74,
      "sma50": 47.82,
      "sma100": 50.83,
+     "sma150": 51.02,
      "sma200": 52.33,
      "vs_sma50_pct": -0.2,
      "vs_sma100_pct": -6.1,
+     "vs_sma150_pct": -6.4,
      "vs_sma200_pct": -8.8,
+     "volume": 2283890,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 1.37,
      "stage": "Base Formation",
@@ -3313,10 +4330,19 @@
      "close": 29.62,
      "sma50": 33.12,
      "sma100": 33.19,
+     "sma150": 33.24,
      "sma200": 35.51,
      "vs_sma50_pct": -10.6,
      "vs_sma100_pct": -10.8,
+     "vs_sma150_pct": -10.9,
      "vs_sma200_pct": -16.6,
+     "volume": 1453387,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 0.59,
      "stage": "Base Formation",
@@ -3339,10 +4365,19 @@
      "close": 19.04,
      "sma50": 20.58,
      "sma100": 22.68,
+     "sma150": 23.93,
      "sma200": 25.62,
      "vs_sma50_pct": -7.5,
      "vs_sma100_pct": -16.1,
+     "vs_sma150_pct": -20.4,
      "vs_sma200_pct": -25.7,
+     "volume": 2360569,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.69,
      "beta": 0.61,
      "stage": "Base Formation",
@@ -3365,10 +4400,19 @@
      "close": 37.08,
      "sma50": 37.69,
      "sma100": 41.02,
+     "sma150": 42.26,
      "sma200": 42.31,
      "vs_sma50_pct": -1.6,
      "vs_sma100_pct": -9.6,
+     "vs_sma150_pct": -12.2,
      "vs_sma200_pct": -12.4,
+     "volume": 2002724,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 2.09,
      "stage": "Base Formation",
@@ -3393,10 +4437,19 @@
      "close": 9.08,
      "sma50": 9.44,
      "sma100": 10.12,
+     "sma150": 10.37,
      "sma200": 10.72,
      "vs_sma50_pct": -3.8,
      "vs_sma100_pct": -10.3,
+     "vs_sma150_pct": -12.4,
      "vs_sma200_pct": -15.3,
+     "volume": 3289144,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 1.03,
      "beta": 0.62,
      "stage": "Base Formation",
@@ -3419,10 +4472,19 @@
      "close": 82.21,
      "sma50": 82.71,
      "sma100": 82.91,
+     "sma150": 84.96,
      "sma200": 88.23,
      "vs_sma50_pct": -0.6,
      "vs_sma100_pct": -0.8,
+     "vs_sma150_pct": -3.2,
      "vs_sma200_pct": -6.8,
+     "volume": 384951,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 1.24,
      "stage": "Base Formation",
@@ -3448,10 +4510,19 @@
      "close": 151.72,
      "sma50": 197.93,
      "sma100": 206.52,
+     "sma150": 207.37,
      "sma200": 202.21,
      "vs_sma50_pct": -23.3,
      "vs_sma100_pct": -26.5,
+     "vs_sma150_pct": -26.8,
      "vs_sma200_pct": -25.0,
+     "volume": 206435675,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 2.44,
      "stage": "Monitoring",
@@ -3474,10 +4545,19 @@
      "close": 719.51,
      "sma50": 868.58,
      "sma100": 900.16,
+     "sma150": 902.58,
      "sma200": 782.24,
      "vs_sma50_pct": -17.2,
      "vs_sma100_pct": -20.1,
+     "vs_sma150_pct": -20.3,
      "vs_sma200_pct": -8.0,
+     "volume": 32932713,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.85,
      "beta": 3.49,
      "stage": "Monitoring",
@@ -3500,10 +4580,19 @@
      "close": 107.19,
      "sma50": 126.87,
      "sma100": 134.19,
+     "sma150": 150.27,
      "sma200": 151.47,
      "vs_sma50_pct": -15.5,
      "vs_sma100_pct": -20.1,
+     "vs_sma150_pct": -28.7,
      "vs_sma200_pct": -29.2,
+     "volume": 24358992,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 2.32,
      "stage": "Monitoring",
@@ -3526,10 +4615,19 @@
      "close": 60.5,
      "sma50": 83.23,
      "sma100": 90.49,
+     "sma150": 99.38,
      "sma200": 87.92,
      "vs_sma50_pct": -27.3,
      "vs_sma100_pct": -33.1,
+     "vs_sma150_pct": -39.1,
      "vs_sma200_pct": -31.2,
+     "volume": 92942772,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 3.16,
      "stage": "Monitoring",
@@ -3552,10 +4650,19 @@
      "close": 586.16,
      "sma50": 681.4,
      "sma100": 758.18,
+     "sma150": 814.81,
      "sma200": 797.36,
      "vs_sma50_pct": -14.0,
      "vs_sma100_pct": -22.7,
+     "vs_sma150_pct": -28.1,
      "vs_sma200_pct": -26.5,
+     "volume": 2437412,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 1.8,
      "stage": "Monitoring",
@@ -3578,10 +4685,19 @@
      "close": 331.23,
      "sma50": 410.7,
      "sma100": 453.49,
+     "sma150": 473.0,
      "sma200": 446.89,
      "vs_sma50_pct": -19.3,
      "vs_sma100_pct": -27.0,
+     "vs_sma150_pct": -30.0,
      "vs_sma200_pct": -25.9,
+     "volume": 7153752,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 2.89,
      "stage": "Monitoring",
@@ -3604,10 +4720,19 @@
      "close": 199.11,
      "sma50": 255.34,
      "sma100": 280.69,
+     "sma150": 297.43,
      "sma200": 282.17,
      "vs_sma50_pct": -22.0,
      "vs_sma100_pct": -29.1,
+     "vs_sma150_pct": -33.1,
      "vs_sma200_pct": -29.4,
+     "volume": 11292415,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.77,
      "beta": 3.26,
      "stage": "Monitoring",
@@ -3630,10 +4755,19 @@
      "close": 60.2,
      "sma50": 65.26,
      "sma100": 70.47,
+     "sma150": 74.33,
      "sma200": 79.26,
      "vs_sma50_pct": -7.8,
      "vs_sma100_pct": -14.6,
+     "vs_sma150_pct": -19.0,
      "vs_sma200_pct": -24.1,
+     "volume": 33318645,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.87,
      "beta": 0.37,
      "stage": "Monitoring",
@@ -3656,10 +4790,19 @@
      "close": 357.15,
      "sma50": 438.32,
      "sma100": 453.15,
+     "sma150": 418.48,
      "sma200": 355.42,
      "vs_sma50_pct": -18.5,
      "vs_sma100_pct": -21.2,
+     "vs_sma150_pct": -14.7,
      "vs_sma200_pct": 0.5,
+     "volume": 7473898,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 2.88,
      "stage": "Monitoring",
@@ -3684,10 +4827,19 @@
      "close": 819.28,
      "sma50": 871.33,
      "sma100": 925.05,
+     "sma150": 962.8,
      "sma200": 950.38,
      "vs_sma50_pct": -6.0,
      "vs_sma100_pct": -11.4,
+     "vs_sma150_pct": -14.9,
      "vs_sma200_pct": -13.8,
+     "volume": 3043178,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.69,
      "beta": 1.94,
      "stage": "Monitoring",
@@ -3710,10 +4862,19 @@
      "close": 146.96,
      "sma50": 164.27,
      "sma100": 177.69,
+     "sma150": 189.7,
      "sma200": 181.78,
      "vs_sma50_pct": -10.5,
      "vs_sma100_pct": -17.3,
+     "vs_sma150_pct": -22.5,
      "vs_sma200_pct": -19.2,
+     "volume": 9555097,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 2.9,
      "stage": "Monitoring",
@@ -3736,10 +4897,19 @@
      "close": 165.68,
      "sma50": 174.17,
      "sma100": 171.73,
+     "sma150": 183.6,
      "sma200": 171.7,
      "vs_sma50_pct": -4.9,
      "vs_sma100_pct": -3.5,
+     "vs_sma150_pct": -9.8,
      "vs_sma200_pct": -3.5,
+     "volume": 27415,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.0,
      "beta": 2.06,
      "stage": "Monitoring",
@@ -3762,10 +4932,19 @@
      "close": 420.49,
      "sma50": 428.63,
      "sma100": 400.96,
+     "sma150": 408.31,
      "sma200": 425.4,
      "vs_sma50_pct": -1.9,
      "vs_sma100_pct": 4.9,
+     "vs_sma150_pct": 3.0,
      "vs_sma200_pct": -1.2,
+     "volume": 2298530,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.95,
      "beta": 0.87,
      "stage": "Monitoring",
@@ -3788,10 +4967,19 @@
      "close": 172.9,
      "sma50": 179.28,
      "sma100": 197.37,
+     "sma150": 205.96,
      "sma200": 208.92,
      "vs_sma50_pct": -3.6,
      "vs_sma100_pct": -12.4,
+     "vs_sma150_pct": -16.1,
      "vs_sma200_pct": -17.2,
+     "volume": 5347512,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.76,
      "beta": 1.01,
      "stage": "Monitoring",
@@ -3814,10 +5002,19 @@
      "close": 54.93,
      "sma50": 56.53,
      "sma100": 61.67,
+     "sma150": 64.49,
      "sma200": 65.83,
      "vs_sma50_pct": -2.8,
      "vs_sma100_pct": -10.9,
+     "vs_sma150_pct": -14.8,
      "vs_sma200_pct": -16.6,
+     "volume": 1423934,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.95,
      "beta": 0.83,
      "stage": "Monitoring",
@@ -3842,10 +5039,19 @@
      "close": 153.92,
      "sma50": 206.78,
      "sma100": 212.03,
+     "sma150": 218.91,
      "sma200": 190.79,
      "vs_sma50_pct": -25.6,
      "vs_sma100_pct": -27.4,
+     "vs_sma150_pct": -29.7,
      "vs_sma200_pct": -19.3,
+     "volume": 49655507,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.47,
      "beta": 3.42,
      "stage": "Monitoring",
@@ -3868,10 +5074,19 @@
      "close": 577.38,
      "sma50": 661.91,
      "sma100": 752.88,
+     "sma150": 792.95,
      "sma200": 706.92,
      "vs_sma50_pct": -12.8,
      "vs_sma100_pct": -23.3,
+     "vs_sma150_pct": -27.2,
      "vs_sma200_pct": -18.3,
+     "volume": 3420221,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 2.69,
      "stage": "Monitoring",
@@ -3894,10 +5109,19 @@
      "close": 150.63,
      "sma50": 179.38,
      "sma100": 185.34,
+     "sma150": 182.28,
      "sma200": 181.45,
      "vs_sma50_pct": -16.0,
      "vs_sma100_pct": -18.7,
+     "vs_sma150_pct": -17.4,
      "vs_sma200_pct": -17.0,
+     "volume": 2125855,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.41,
      "beta": 2.17,
      "stage": "Monitoring",
@@ -3920,10 +5144,19 @@
      "close": 323.2,
      "sma50": 354.9,
      "sma100": 416.05,
+     "sma150": 460.41,
      "sma200": 423.15,
      "vs_sma50_pct": -8.9,
      "vs_sma100_pct": -22.3,
+     "vs_sma150_pct": -29.8,
      "vs_sma200_pct": -23.6,
+     "volume": 4509917,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 3.11,
      "stage": "Monitoring",
@@ -3946,10 +5179,19 @@
      "close": 151.4,
      "sma50": 157.0,
      "sma100": 174.77,
+     "sma150": 172.72,
      "sma200": 172.95,
      "vs_sma50_pct": -3.6,
      "vs_sma100_pct": -13.4,
+     "vs_sma150_pct": -12.3,
      "vs_sma200_pct": -12.5,
+     "volume": 9247348,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.31,
      "beta": 0.71,
      "stage": "Monitoring",
@@ -3972,10 +5214,19 @@
      "close": 90.07,
      "sma50": 151.0,
      "sma100": 169.59,
+     "sma150": 183.91,
      "sma200": 161.11,
      "vs_sma50_pct": -40.4,
      "vs_sma100_pct": -46.9,
+     "vs_sma150_pct": -51.0,
      "vs_sma200_pct": -44.1,
+     "volume": 119081694,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.97,
      "beta": 3.83,
      "stage": "Monitoring",
@@ -3998,10 +5249,19 @@
      "close": 115.73,
      "sma50": 129.77,
      "sma100": 141.82,
+     "sma150": 158.36,
      "sma200": 155.7,
      "vs_sma50_pct": -10.8,
      "vs_sma100_pct": -18.4,
+     "vs_sma150_pct": -26.9,
      "vs_sma200_pct": -25.7,
+     "volume": 5507225,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 3.03,
      "stage": "Monitoring",
@@ -4024,10 +5284,19 @@
      "close": 90.04,
      "sma50": 121.22,
      "sma100": 122.5,
+     "sma150": 115.76,
      "sma200": 112.81,
      "vs_sma50_pct": -25.7,
      "vs_sma100_pct": -26.5,
+     "vs_sma150_pct": -22.2,
      "vs_sma200_pct": -20.2,
+     "volume": 16123470,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.98,
      "beta": 0.79,
      "stage": "Monitoring",
@@ -4050,10 +5319,19 @@
      "close": 261.14,
      "sma50": 264.16,
      "sma100": 267.82,
+     "sma150": 269.35,
      "sma200": 277.18,
      "vs_sma50_pct": -1.1,
      "vs_sma100_pct": -2.5,
+     "vs_sma150_pct": -3.0,
      "vs_sma200_pct": -5.8,
+     "volume": 2956767,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.33,
      "stage": "Monitoring",
@@ -4076,10 +5354,19 @@
      "close": 174.39,
      "sma50": 179.2,
      "sma100": 179.78,
+     "sma150": 176.62,
      "sma200": 185.67,
      "vs_sma50_pct": -2.7,
      "vs_sma100_pct": -3.0,
+     "vs_sma150_pct": -1.3,
      "vs_sma200_pct": -6.1,
+     "volume": 2699558,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.05,
      "beta": 1.51,
      "stage": "Monitoring",
@@ -4102,10 +5389,19 @@
      "close": 222.81,
      "sma50": 240.4,
      "sma100": 248.56,
+     "sma150": 243.16,
      "sma200": 245.12,
      "vs_sma50_pct": -7.3,
      "vs_sma100_pct": -10.4,
+     "vs_sma150_pct": -8.4,
      "vs_sma200_pct": -9.1,
+     "volume": 2982521,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.77,
      "beta": 0.23,
      "stage": "Monitoring",
@@ -4128,10 +5424,19 @@
      "close": 202.97,
      "sma50": 215.0,
      "sma100": 242.02,
+     "sma150": 269.59,
      "sma200": 270.3,
      "vs_sma50_pct": -5.6,
      "vs_sma100_pct": -16.1,
+     "vs_sma150_pct": -24.7,
      "vs_sma200_pct": -24.9,
+     "volume": 4183777,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 2.79,
      "stage": "Monitoring",
@@ -4154,10 +5459,19 @@
      "close": 1524.04,
      "sma50": 1663.04,
      "sma100": 1769.53,
+     "sma150": 1741.43,
      "sma200": 1748.78,
      "vs_sma50_pct": -8.4,
      "vs_sma100_pct": -13.9,
+     "vs_sma150_pct": -12.5,
      "vs_sma200_pct": -12.9,
+     "volume": 412772,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 1.13,
      "stage": "Monitoring",
@@ -4180,10 +5494,19 @@
      "close": 53.09,
      "sma50": 63.41,
      "sma100": 66.16,
+     "sma150": 65.26,
      "sma200": 64.52,
      "vs_sma50_pct": -16.3,
      "vs_sma100_pct": -19.8,
+     "vs_sma150_pct": -18.7,
      "vs_sma200_pct": -17.7,
+     "volume": 15971025,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 2.15,
      "stage": "Monitoring",
@@ -4206,10 +5529,19 @@
      "close": 75.42,
      "sma50": 92.04,
      "sma100": 97.87,
+     "sma150": 95.35,
      "sma200": 90.62,
      "vs_sma50_pct": -18.1,
      "vs_sma100_pct": -22.9,
+     "vs_sma150_pct": -20.9,
      "vs_sma200_pct": -16.8,
+     "volume": 17122498,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.88,
      "beta": 2.71,
      "stage": "Monitoring",
@@ -4232,10 +5564,19 @@
      "close": 188.0,
      "sma50": 229.33,
      "sma100": 236.23,
+     "sma150": 231.95,
      "sma200": 204.23,
      "vs_sma50_pct": -18.0,
      "vs_sma100_pct": -20.4,
+     "vs_sma150_pct": -18.9,
      "vs_sma200_pct": -7.9,
+     "volume": 7307399,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.38,
      "beta": 1.46,
      "stage": "Monitoring",
@@ -4258,10 +5599,19 @@
      "close": 449.22,
      "sma50": 489.87,
      "sma100": 546.22,
+     "sma150": 590.4,
      "sma200": 587.95,
      "vs_sma50_pct": -8.3,
      "vs_sma100_pct": -17.8,
+     "vs_sma150_pct": -23.9,
      "vs_sma200_pct": -23.6,
+     "volume": 1319612,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.51,
      "stage": "Monitoring",
@@ -4284,10 +5634,19 @@
      "close": 46.13,
      "sma50": 55.6,
      "sma100": 54.3,
+     "sma150": 50.04,
      "sma200": 43.45,
      "vs_sma50_pct": -17.0,
      "vs_sma100_pct": -15.1,
+     "vs_sma150_pct": -7.8,
      "vs_sma200_pct": 6.2,
+     "volume": 19062440,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.94,
      "beta": 2.41,
      "stage": "Monitoring",
@@ -4310,10 +5669,19 @@
      "close": 118.29,
      "sma50": 142.35,
      "sma100": 139.33,
+     "sma150": 128.77,
      "sma200": 112.75,
      "vs_sma50_pct": -16.9,
      "vs_sma100_pct": -15.1,
+     "vs_sma150_pct": -8.1,
      "vs_sma200_pct": 4.9,
+     "volume": 320978,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.21,
      "beta": 2.31,
      "stage": "Monitoring",
@@ -4336,10 +5704,19 @@
      "close": 12.5,
      "sma50": 13.24,
      "sma100": 13.82,
+     "sma150": 13.55,
      "sma200": 13.87,
      "vs_sma50_pct": -5.6,
      "vs_sma100_pct": -9.6,
+     "vs_sma150_pct": -7.7,
      "vs_sma200_pct": -9.9,
+     "volume": 58008056,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.88,
      "beta": 1.34,
      "stage": "Monitoring",
@@ -4362,10 +5739,19 @@
      "close": 36.31,
      "sma50": 38.73,
      "sma100": 40.13,
+     "sma150": 40.1,
      "sma200": 40.87,
      "vs_sma50_pct": -6.2,
      "vs_sma100_pct": -9.5,
+     "vs_sma150_pct": -9.5,
      "vs_sma200_pct": -11.2,
+     "volume": 11550752,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.98,
      "beta": 1.62,
      "stage": "Monitoring",
@@ -4388,10 +5774,19 @@
      "close": 587.32,
      "sma50": 774.52,
      "sma100": 811.44,
+     "sma150": 836.2,
      "sma200": 814.69,
      "vs_sma50_pct": -24.2,
      "vs_sma100_pct": -27.6,
+     "vs_sma150_pct": -29.8,
      "vs_sma200_pct": -27.9,
+     "volume": 4354174,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 3.16,
      "stage": "Monitoring",
@@ -4414,10 +5809,19 @@
      "close": 11.47,
      "sma50": 12.1,
      "sma100": 13.08,
+     "sma150": 13.39,
      "sma200": 13.15,
      "vs_sma50_pct": -5.2,
      "vs_sma100_pct": -12.3,
+     "vs_sma150_pct": -14.3,
      "vs_sma200_pct": -12.8,
+     "volume": 88342483,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.81,
      "beta": 0.94,
      "stage": "Monitoring",
@@ -4443,10 +5847,19 @@
      "close": 1243.49,
      "sma50": 1352.33,
      "sma100": 1511.16,
+     "sma150": 1635.05,
      "sma200": 1597.9,
      "vs_sma50_pct": -8.0,
      "vs_sma100_pct": -17.7,
+     "vs_sma150_pct": -23.9,
      "vs_sma200_pct": -22.2,
+     "volume": 421571,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 2.37,
      "stage": "Monitoring",
@@ -4469,10 +5882,19 @@
      "close": 291.34,
      "sma50": 324.19,
      "sma100": 352.36,
+     "sma150": 405.01,
      "sma200": 405.61,
      "vs_sma50_pct": -10.1,
      "vs_sma100_pct": -17.3,
+     "vs_sma150_pct": -28.1,
      "vs_sma200_pct": -28.2,
+     "volume": 2363054,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.75,
      "beta": 2.89,
      "stage": "Monitoring",
@@ -4495,10 +5917,19 @@
      "close": 79.18,
      "sma50": 87.91,
      "sma100": 92.42,
+     "sma150": 91.54,
      "sma200": 94.54,
      "vs_sma50_pct": -9.9,
      "vs_sma100_pct": -14.3,
+     "vs_sma150_pct": -13.5,
      "vs_sma200_pct": -16.2,
+     "volume": 1901652,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 1.92,
      "stage": "Monitoring",
@@ -4521,10 +5952,19 @@
      "close": 241.0,
      "sma50": 310.02,
      "sma100": 337.93,
+     "sma150": 352.48,
      "sma200": 346.52,
      "vs_sma50_pct": -22.3,
      "vs_sma100_pct": -28.7,
+     "vs_sma150_pct": -31.6,
      "vs_sma200_pct": -30.5,
+     "volume": 2510161,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.62,
      "beta": 3.34,
      "stage": "Monitoring",
@@ -4547,10 +5987,19 @@
      "close": 58.56,
      "sma50": 59.35,
      "sma100": 64.46,
+     "sma150": 78.67,
      "sma200": 77.07,
      "vs_sma50_pct": -1.3,
      "vs_sma100_pct": -9.2,
+     "vs_sma150_pct": -25.6,
      "vs_sma200_pct": -24.0,
+     "volume": 11113774,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.59,
      "beta": 3.53,
      "stage": "Monitoring",
@@ -4573,10 +6022,19 @@
      "close": 207.54,
      "sma50": 272.89,
      "sma100": 288.42,
+     "sma150": 301.77,
      "sma200": 260.83,
      "vs_sma50_pct": -23.9,
      "vs_sma100_pct": -28.0,
+     "vs_sma150_pct": -31.2,
      "vs_sma200_pct": -20.4,
+     "volume": 9785557,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.61,
      "beta": 4.17,
      "stage": "Monitoring",
@@ -4601,10 +6059,19 @@
      "close": 83.97,
      "sma50": 130.06,
      "sma100": 121.93,
+     "sma150": 126.67,
      "sma200": 130.03,
      "vs_sma50_pct": -35.4,
      "vs_sma100_pct": -31.1,
+     "vs_sma150_pct": -33.7,
      "vs_sma200_pct": -35.4,
+     "volume": 13429500,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 2.92,
      "stage": "Monitoring",
@@ -4627,10 +6094,19 @@
      "close": 53.97,
      "sma50": 61.08,
      "sma100": 63.52,
+     "sma150": 68.69,
      "sma200": 67.26,
      "vs_sma50_pct": -11.6,
      "vs_sma100_pct": -15.0,
+     "vs_sma150_pct": -21.4,
      "vs_sma200_pct": -19.8,
+     "volume": 722918,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.64,
      "beta": 1.98,
      "stage": "Monitoring",
@@ -4655,10 +6131,19 @@
      "close": 61.83,
      "sma50": 70.57,
      "sma100": 73.61,
+     "sma150": 80.26,
      "sma200": 78.14,
      "vs_sma50_pct": -12.4,
      "vs_sma100_pct": -16.0,
+     "vs_sma150_pct": -23.0,
      "vs_sma200_pct": -20.9,
+     "volume": 12369939,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 2.19,
      "stage": "Monitoring",
@@ -4681,10 +6166,19 @@
      "close": 6.43,
      "sma50": 7.96,
      "sma100": 8.74,
+     "sma150": 9.18,
      "sma200": 9.47,
      "vs_sma50_pct": -19.2,
      "vs_sma100_pct": -26.4,
+     "vs_sma150_pct": -29.9,
      "vs_sma200_pct": -32.1,
+     "volume": 13311613,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.85,
      "beta": 0.87,
      "stage": "Monitoring",
@@ -4707,10 +6201,19 @@
      "close": 194.1,
      "sma50": 239.37,
      "sma100": 231.08,
+     "sma150": 220.65,
      "sma200": 197.37,
      "vs_sma50_pct": -18.9,
      "vs_sma100_pct": -16.0,
+     "vs_sma150_pct": -12.0,
      "vs_sma200_pct": -1.7,
+     "volume": 1364792,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 1.47,
      "stage": "Monitoring",
@@ -4733,10 +6236,19 @@
      "close": 102.32,
      "sma50": 163.73,
      "sma100": 188.23,
+     "sma150": 199.78,
      "sma200": 179.83,
      "vs_sma50_pct": -37.5,
      "vs_sma100_pct": -45.6,
+     "vs_sma150_pct": -48.8,
      "vs_sma200_pct": -43.1,
+     "volume": 20747791,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.6,
      "beta": 4.15,
      "stage": "Monitoring",
@@ -4759,10 +6271,19 @@
      "close": 67.22,
      "sma50": 76.98,
      "sma100": 85.9,
+     "sma150": 93.02,
      "sma200": 98.51,
      "vs_sma50_pct": -12.7,
      "vs_sma100_pct": -21.7,
+     "vs_sma150_pct": -27.7,
      "vs_sma200_pct": -31.8,
+     "volume": 3659241,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.87,
      "beta": 2.1,
      "stage": "Monitoring",
@@ -4785,10 +6306,19 @@
      "close": 79.05,
      "sma50": 90.21,
      "sma100": 103.14,
+     "sma150": 115.57,
      "sma200": 104.29,
      "vs_sma50_pct": -12.4,
      "vs_sma100_pct": -23.4,
+     "vs_sma150_pct": -31.6,
      "vs_sma200_pct": -24.2,
+     "volume": 4025773,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 2.97,
      "stage": "Monitoring",
@@ -4811,10 +6341,19 @@
      "close": 229.88,
      "sma50": 284.94,
      "sma100": 304.13,
+     "sma150": 328.28,
      "sma200": 324.08,
      "vs_sma50_pct": -19.3,
      "vs_sma100_pct": -24.4,
+     "vs_sma150_pct": -30.0,
      "vs_sma200_pct": -29.1,
+     "volume": 1612521,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.44,
      "beta": 2.89,
      "stage": "Monitoring",
@@ -4837,10 +6376,19 @@
      "close": 52.11,
      "sma50": 62.95,
      "sma100": 74.01,
+     "sma150": 84.51,
      "sma200": 86.35,
      "vs_sma50_pct": -17.2,
      "vs_sma100_pct": -29.6,
+     "vs_sma150_pct": -38.3,
      "vs_sma200_pct": -39.6,
+     "volume": 44952449,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.61,
      "beta": 3.75,
      "stage": "Monitoring",
@@ -4863,10 +6411,19 @@
      "close": 354.95,
      "sma50": 382.34,
      "sma100": 463.41,
+     "sma150": 461.15,
      "sma200": 459.66,
      "vs_sma50_pct": -7.2,
      "vs_sma100_pct": -23.4,
+     "vs_sma150_pct": -23.0,
      "vs_sma200_pct": -22.8,
+     "volume": 885427,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.45,
      "beta": 1.42,
      "stage": "Monitoring",
@@ -4889,10 +6446,19 @@
      "close": 108.1,
      "sma50": 152.69,
      "sma100": 160.53,
+     "sma150": 165.24,
      "sma200": 170.57,
      "vs_sma50_pct": -29.2,
      "vs_sma100_pct": -32.7,
+     "vs_sma150_pct": -34.6,
      "vs_sma200_pct": -36.6,
+     "volume": 6275325,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 2.52,
      "stage": "Monitoring",
@@ -4915,10 +6481,19 @@
      "close": 69.76,
      "sma50": 72.84,
      "sma100": 75.78,
+     "sma150": 87.34,
      "sma200": 82.81,
      "vs_sma50_pct": -4.2,
      "vs_sma100_pct": -7.9,
+     "vs_sma150_pct": -20.1,
      "vs_sma200_pct": -15.8,
+     "volume": 6109724,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.57,
      "beta": 2.54,
      "stage": "Monitoring",
@@ -4941,10 +6516,19 @@
      "close": 256.06,
      "sma50": 274.25,
      "sma100": 296.09,
+     "sma150": 316.77,
      "sma200": 307.65,
      "vs_sma50_pct": -6.6,
      "vs_sma100_pct": -13.5,
+     "vs_sma150_pct": -19.2,
      "vs_sma200_pct": -16.8,
+     "volume": 1158979,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.95,
      "beta": 2.05,
      "stage": "Monitoring",
@@ -4967,10 +6551,19 @@
      "close": 117.15,
      "sma50": 119.67,
      "sma100": 124.6,
+     "sma150": 133.97,
      "sma200": 130.96,
      "vs_sma50_pct": -2.1,
      "vs_sma100_pct": -6.0,
+     "vs_sma150_pct": -12.6,
      "vs_sma200_pct": -10.5,
+     "volume": 2366158,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.99,
      "beta": 2.46,
      "stage": "Monitoring",
@@ -4993,10 +6586,19 @@
      "close": 19.57,
      "sma50": 21.98,
      "sma100": 24.69,
+     "sma150": 25.54,
      "sma200": 27.21,
      "vs_sma50_pct": -11.0,
      "vs_sma100_pct": -20.7,
+     "vs_sma150_pct": -23.4,
      "vs_sma200_pct": -28.1,
+     "volume": 6721562,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 1.69,
      "stage": "Monitoring",
@@ -5019,10 +6621,19 @@
      "close": 164.66,
      "sma50": 197.41,
      "sma100": 221.77,
+     "sma150": 246.56,
      "sma200": 265.17,
      "vs_sma50_pct": -16.6,
      "vs_sma100_pct": -25.8,
+     "vs_sma150_pct": -33.2,
      "vs_sma200_pct": -37.9,
+     "volume": 2458982,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.91,
      "beta": 0.69,
      "stage": "Monitoring",
@@ -5045,10 +6656,19 @@
      "close": 39.83,
      "sma50": 43.81,
      "sma100": 46.84,
+     "sma150": 56.75,
      "sma200": 54.66,
      "vs_sma50_pct": -9.1,
      "vs_sma100_pct": -15.0,
+     "vs_sma150_pct": -29.8,
      "vs_sma200_pct": -27.1,
+     "volume": 2456362,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 2.24,
      "stage": "Monitoring",
@@ -5071,10 +6691,19 @@
      "close": 113.02,
      "sma50": 159.71,
      "sma100": 185.54,
+     "sma150": 199.06,
      "sma200": 180.71,
      "vs_sma50_pct": -29.2,
      "vs_sma100_pct": -39.1,
+     "vs_sma150_pct": -43.2,
      "vs_sma200_pct": -37.5,
+     "volume": 19187986,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 2.04,
      "beta": 3.52,
      "stage": "Monitoring",
@@ -5099,10 +6728,19 @@
      "close": 29.18,
      "sma50": 30.42,
      "sma100": 30.3,
+     "sma150": 31.52,
      "sma200": 32.77,
      "vs_sma50_pct": -4.1,
      "vs_sma100_pct": -3.7,
+     "vs_sma150_pct": -7.4,
      "vs_sma200_pct": -10.9,
+     "volume": 10750782,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.35,
      "beta": -0.28,
      "stage": "Monitoring",
@@ -5125,10 +6763,19 @@
      "close": 87.66,
      "sma50": 88.08,
      "sma100": 90.8,
+     "sma150": 91.4,
      "sma200": 94.51,
      "vs_sma50_pct": -0.5,
      "vs_sma100_pct": -3.5,
+     "vs_sma150_pct": -4.1,
      "vs_sma200_pct": -7.2,
+     "volume": 2062925,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": -0.06,
      "stage": "Monitoring",
@@ -5151,10 +6798,19 @@
      "close": 274.2,
      "sma50": 315.15,
      "sma100": 346.79,
+     "sma150": 362.84,
      "sma200": 392.68,
      "vs_sma50_pct": -13.0,
      "vs_sma100_pct": -20.9,
+     "vs_sma150_pct": -24.4,
      "vs_sma200_pct": -30.2,
+     "volume": 444063,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 0.34,
      "stage": "Monitoring",
@@ -5177,10 +6833,19 @@
      "close": 331.72,
      "sma50": 389.57,
      "sma100": 397.61,
+     "sma150": 393.83,
      "sma200": 368.32,
      "vs_sma50_pct": -14.9,
      "vs_sma100_pct": -16.6,
+     "vs_sma150_pct": -15.8,
      "vs_sma200_pct": -9.9,
+     "volume": 504161,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.62,
      "beta": 1.14,
      "stage": "Monitoring",
@@ -5203,10 +6868,19 @@
      "close": 77.23,
      "sma50": 80.82,
      "sma100": 81.63,
+     "sma150": 83.24,
      "sma200": 85.56,
      "vs_sma50_pct": -4.4,
      "vs_sma100_pct": -5.4,
+     "vs_sma150_pct": -7.2,
      "vs_sma200_pct": -9.7,
+     "volume": 71534,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 0.68,
      "stage": "Monitoring",
@@ -5229,10 +6903,19 @@
      "close": 116.56,
      "sma50": 134.4,
      "sma100": 145.46,
+     "sma150": 152.17,
      "sma200": 144.74,
      "vs_sma50_pct": -13.3,
      "vs_sma100_pct": -19.9,
+     "vs_sma150_pct": -23.4,
      "vs_sma200_pct": -19.5,
+     "volume": 2365224,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.73,
      "beta": 2.23,
      "stage": "Monitoring",
@@ -5255,10 +6938,19 @@
      "close": 97.18,
      "sma50": 124.28,
      "sma100": 143.22,
+     "sma150": 152.14,
      "sma200": 150.19,
      "vs_sma50_pct": -21.8,
      "vs_sma100_pct": -32.1,
+     "vs_sma150_pct": -36.1,
      "vs_sma200_pct": -35.3,
+     "volume": 3196994,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 1.94,
      "stage": "Monitoring",
@@ -5281,10 +6973,19 @@
      "close": 33.73,
      "sma50": 33.88,
      "sma100": 35.84,
+     "sma150": 35.37,
      "sma200": 36.26,
      "vs_sma50_pct": -0.4,
      "vs_sma100_pct": -5.9,
+     "vs_sma150_pct": -4.6,
      "vs_sma200_pct": -7.0,
+     "volume": 7588132,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.86,
      "beta": -0.45,
      "stage": "Monitoring",
@@ -5307,10 +7008,19 @@
      "close": 55.7,
      "sma50": 61.02,
      "sma100": 61.78,
+     "sma150": 62.86,
      "sma200": 64.59,
      "vs_sma50_pct": -8.7,
      "vs_sma100_pct": -9.8,
+     "vs_sma150_pct": -11.4,
      "vs_sma200_pct": -13.8,
+     "volume": 5312920,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.17,
      "beta": -0.48,
      "stage": "Monitoring",
@@ -5333,10 +7043,19 @@
      "close": 234.42,
      "sma50": 256.7,
      "sma100": 265.48,
+     "sma150": 295.97,
      "sma200": 282.98,
      "vs_sma50_pct": -8.7,
      "vs_sma100_pct": -11.7,
+     "vs_sma150_pct": -20.8,
      "vs_sma200_pct": -17.2,
+     "volume": 1402992,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 2.87,
      "stage": "Monitoring",
@@ -5359,10 +7078,19 @@
      "close": 12.28,
      "sma50": 13.01,
      "sma100": 14.56,
+     "sma150": 14.95,
      "sma200": 15.14,
      "vs_sma50_pct": -5.6,
      "vs_sma100_pct": -15.7,
+     "vs_sma150_pct": -17.9,
      "vs_sma200_pct": -18.9,
+     "volume": 20702075,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 1.81,
      "stage": "Monitoring",
@@ -5385,10 +7113,19 @@
      "close": 13.78,
      "sma50": 15.28,
      "sma100": 16.47,
+     "sma150": 16.61,
      "sma200": 16.89,
      "vs_sma50_pct": -9.8,
      "vs_sma100_pct": -16.3,
+     "vs_sma150_pct": -17.1,
      "vs_sma200_pct": -18.4,
+     "volume": 39892273,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.82,
      "beta": 2.12,
      "stage": "Monitoring",
@@ -5411,10 +7148,19 @@
      "close": 92.74,
      "sma50": 100.62,
      "sma100": 108.07,
+     "sma150": 112.15,
      "sma200": 114.89,
      "vs_sma50_pct": -7.8,
      "vs_sma100_pct": -14.2,
+     "vs_sma150_pct": -17.3,
      "vs_sma200_pct": -19.3,
+     "volume": 1230817,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 0.03,
      "stage": "Monitoring",
@@ -5437,10 +7183,19 @@
      "close": 479.29,
      "sma50": 489.97,
      "sma100": 573.0,
+     "sma150": 629.84,
      "sma200": 647.69,
      "vs_sma50_pct": -2.2,
      "vs_sma100_pct": -16.4,
+     "vs_sma150_pct": -23.9,
      "vs_sma200_pct": -26.0,
+     "volume": 366816,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.06,
      "beta": 1.17,
      "stage": "Monitoring",
@@ -5463,10 +7218,19 @@
      "close": 25.58,
      "sma50": 32.95,
      "sma100": 33.52,
+     "sma150": 33.5,
      "sma200": 32.1,
      "vs_sma50_pct": -22.4,
      "vs_sma100_pct": -23.7,
+     "vs_sma150_pct": -23.6,
      "vs_sma200_pct": -20.3,
+     "volume": 27409006,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 3.48,
      "stage": "Monitoring",
@@ -5489,10 +7253,19 @@
      "close": 31.3,
      "sma50": 33.36,
      "sma100": 36.08,
+     "sma150": 35.53,
      "sma200": 36.11,
      "vs_sma50_pct": -6.2,
      "vs_sma100_pct": -13.3,
+     "vs_sma150_pct": -11.9,
      "vs_sma200_pct": -13.3,
+     "volume": 7762945,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.18,
      "beta": 0.91,
      "stage": "Monitoring",
@@ -5515,10 +7288,19 @@
      "close": 151.82,
      "sma50": 171.93,
      "sma100": 192.53,
+     "sma150": 211.35,
      "sma200": 208.5,
      "vs_sma50_pct": -11.7,
      "vs_sma100_pct": -21.1,
+     "vs_sma150_pct": -28.2,
      "vs_sma200_pct": -27.2,
+     "volume": 2135726,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.59,
      "beta": 1.52,
      "stage": "Monitoring",
@@ -5541,10 +7323,19 @@
      "close": 141.4,
      "sma50": 180.39,
      "sma100": 203.56,
+     "sma150": 219.33,
      "sma200": 205.99,
      "vs_sma50_pct": -21.6,
      "vs_sma100_pct": -30.5,
+     "vs_sma150_pct": -35.5,
      "vs_sma200_pct": -31.4,
+     "volume": 2681614,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.8,
      "beta": 3.25,
      "stage": "Monitoring",
@@ -5567,10 +7358,19 @@
      "close": 297.29,
      "sma50": 326.23,
      "sma100": 417.34,
+     "sma150": 447.81,
      "sma200": 436.63,
      "vs_sma50_pct": -8.9,
      "vs_sma100_pct": -28.8,
+     "vs_sma150_pct": -33.6,
      "vs_sma200_pct": -31.9,
+     "volume": 707858,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 1.69,
      "stage": "Monitoring",
@@ -5593,10 +7393,19 @@
      "close": 35.18,
      "sma50": 40.74,
      "sma100": 44.56,
+     "sma150": 46.7,
      "sma200": 49.35,
      "vs_sma50_pct": -13.6,
      "vs_sma100_pct": -21.0,
+     "vs_sma150_pct": -24.7,
      "vs_sma200_pct": -28.7,
+     "volume": 4585749,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.86,
      "stage": "Monitoring",
@@ -5619,10 +7428,19 @@
      "close": 229.79,
      "sma50": 253.57,
      "sma100": 284.26,
+     "sma150": 295.31,
      "sma200": 301.32,
      "vs_sma50_pct": -9.4,
      "vs_sma100_pct": -19.2,
+     "vs_sma150_pct": -22.2,
      "vs_sma200_pct": -23.7,
+     "volume": 1493702,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.96,
      "beta": 0.65,
      "stage": "Monitoring",
@@ -5645,10 +7463,19 @@
      "close": 210.47,
      "sma50": 223.95,
      "sma100": 256.0,
+     "sma150": 284.2,
      "sma200": 274.74,
      "vs_sma50_pct": -6.0,
      "vs_sma100_pct": -17.8,
+     "vs_sma150_pct": -25.9,
      "vs_sma200_pct": -23.4,
+     "volume": 1128881,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 2.77,
      "stage": "Monitoring",
@@ -5671,10 +7498,19 @@
      "close": 26.91,
      "sma50": 32.48,
      "sma100": 36.79,
+     "sma150": 38.42,
      "sma200": 40.88,
      "vs_sma50_pct": -17.1,
      "vs_sma100_pct": -26.9,
+     "vs_sma150_pct": -30.0,
      "vs_sma200_pct": -34.2,
+     "volume": 5336090,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 0.16,
      "stage": "Monitoring",
@@ -5697,10 +7533,19 @@
      "close": 3.64,
      "sma50": 4.21,
      "sma100": 4.83,
+     "sma150": 5.51,
      "sma200": 6.0,
      "vs_sma50_pct": -13.6,
      "vs_sma100_pct": -24.6,
+     "vs_sma150_pct": -33.9,
      "vs_sma200_pct": -39.3,
+     "volume": 49346518,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 1.06,
      "stage": "Monitoring",
@@ -5723,10 +7568,19 @@
      "close": 452.8,
      "sma50": 508.03,
      "sma100": 553.24,
+     "sma150": 601.0,
      "sma200": 551.82,
      "vs_sma50_pct": -10.9,
      "vs_sma100_pct": -18.2,
+     "vs_sma150_pct": -24.7,
      "vs_sma200_pct": -17.9,
+     "volume": 346605,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.39,
      "beta": 3.23,
      "stage": "Monitoring",
@@ -5749,10 +7603,19 @@
      "close": 12.9,
      "sma50": 14.9,
      "sma100": 16.67,
+     "sma150": 16.93,
      "sma200": 17.88,
      "vs_sma50_pct": -13.5,
      "vs_sma100_pct": -22.6,
+     "vs_sma150_pct": -23.8,
      "vs_sma200_pct": -27.8,
+     "volume": 42999304,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.21,
      "beta": 2.67,
      "stage": "Monitoring",
@@ -5775,10 +7638,19 @@
      "close": 50.39,
      "sma50": 72.83,
      "sma100": 75.37,
+     "sma150": 80.92,
      "sma200": 85.44,
      "vs_sma50_pct": -30.8,
      "vs_sma100_pct": -33.1,
+     "vs_sma150_pct": -37.7,
      "vs_sma200_pct": -41.0,
+     "volume": 7362873,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 2.59,
      "stage": "Monitoring",
@@ -5801,10 +7673,19 @@
      "close": 46.91,
      "sma50": 64.46,
      "sma100": 63.98,
+     "sma150": 58.93,
      "sma200": 54.07,
      "vs_sma50_pct": -27.2,
      "vs_sma100_pct": -26.7,
+     "vs_sma150_pct": -20.4,
      "vs_sma200_pct": -13.2,
+     "volume": 3162333,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.88,
      "beta": 1.04,
      "stage": "Monitoring",
@@ -5827,10 +7708,19 @@
      "close": 305.28,
      "sma50": 348.73,
      "sma100": 403.6,
+     "sma150": 364.21,
      "sma200": 341.65,
      "vs_sma50_pct": -12.5,
      "vs_sma100_pct": -24.4,
+     "vs_sma150_pct": -16.2,
      "vs_sma200_pct": -10.6,
+     "volume": 185,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 0.2,
      "stage": "Monitoring",
@@ -5853,10 +7743,19 @@
      "close": 55.31,
      "sma50": 58.29,
      "sma100": 57.8,
+     "sma150": 56.88,
      "sma200": 59.38,
      "vs_sma50_pct": -5.1,
      "vs_sma100_pct": -4.3,
+     "vs_sma150_pct": -2.8,
      "vs_sma200_pct": -6.9,
+     "volume": 1632634,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 0.79,
      "stage": "Monitoring",
@@ -5879,10 +7778,19 @@
      "close": 351.54,
      "sma50": 369.06,
      "sma100": 414.23,
+     "sma150": 482.19,
      "sma200": 507.67,
      "vs_sma50_pct": -4.7,
      "vs_sma100_pct": -15.1,
+     "vs_sma150_pct": -27.1,
      "vs_sma200_pct": -30.8,
+     "volume": 762747,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.61,
      "beta": 3.1,
      "stage": "Monitoring",
@@ -5905,10 +7813,19 @@
      "close": 36.4,
      "sma50": 36.7,
      "sma100": 39.2,
+     "sma150": 42.25,
      "sma200": 46.86,
      "vs_sma50_pct": -0.8,
      "vs_sma100_pct": -7.1,
+     "vs_sma150_pct": -13.8,
      "vs_sma200_pct": -22.3,
+     "volume": 54602,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 1.97,
      "stage": "Monitoring",
@@ -5931,10 +7848,19 @@
      "close": 28.79,
      "sma50": 32.98,
      "sma100": 36.11,
+     "sma150": 42.41,
      "sma200": 40.61,
      "vs_sma50_pct": -12.7,
      "vs_sma100_pct": -20.3,
+     "vs_sma150_pct": -32.1,
      "vs_sma200_pct": -29.1,
+     "volume": 20441048,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 3.34,
      "stage": "Monitoring",
@@ -5957,10 +7883,19 @@
      "close": 28.19,
      "sma50": 30.26,
      "sma100": 31.8,
+     "sma150": 33.39,
      "sma200": 36.67,
      "vs_sma50_pct": -6.9,
      "vs_sma100_pct": -11.4,
+     "vs_sma150_pct": -15.6,
      "vs_sma200_pct": -23.1,
+     "volume": 7176402,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.54,
      "beta": 1.55,
      "stage": "Monitoring",
@@ -5985,10 +7920,19 @@
      "close": 30.13,
      "sma50": 41.41,
      "sma100": 52.18,
+     "sma150": 63.49,
      "sma200": 69.35,
      "vs_sma50_pct": -27.2,
      "vs_sma100_pct": -42.3,
+     "vs_sma150_pct": -52.5,
      "vs_sma200_pct": -56.6,
+     "volume": 12167473,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.58,
      "beta": 3.6,
      "stage": "Monitoring",
@@ -6011,10 +7955,19 @@
      "close": 67.6,
      "sma50": 77.44,
      "sma100": 88.73,
+     "sma150": 93.26,
      "sma200": 97.24,
      "vs_sma50_pct": -12.7,
      "vs_sma100_pct": -23.8,
+     "vs_sma150_pct": -27.5,
      "vs_sma200_pct": -30.5,
+     "volume": 1708640,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.57,
      "beta": 0.39,
      "stage": "Monitoring",
@@ -6037,10 +7990,19 @@
      "close": 77.16,
      "sma50": 83.51,
      "sma100": 88.07,
+     "sma150": 100.4,
      "sma200": 103.96,
      "vs_sma50_pct": -7.6,
      "vs_sma100_pct": -12.4,
+     "vs_sma150_pct": -23.2,
      "vs_sma200_pct": -25.8,
+     "volume": 1874699,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 2.48,
      "stage": "Monitoring",
@@ -6063,10 +8025,19 @@
      "close": 9.71,
      "sma50": 10.55,
      "sma100": 10.93,
+     "sma150": 11.18,
      "sma200": 12.18,
      "vs_sma50_pct": -7.9,
      "vs_sma100_pct": -11.1,
+     "vs_sma150_pct": -13.1,
      "vs_sma200_pct": -20.3,
+     "volume": 9439543,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.76,
      "beta": 1.94,
      "stage": "Monitoring",
@@ -6089,10 +8060,19 @@
      "close": 126.69,
      "sma50": 129.57,
      "sma100": 146.0,
+     "sma150": 163.51,
      "sma200": 175.62,
      "vs_sma50_pct": -2.2,
      "vs_sma100_pct": -13.2,
+     "vs_sma150_pct": -22.5,
      "vs_sma200_pct": -27.9,
+     "volume": 1330059,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.94,
      "beta": 1.73,
      "stage": "Monitoring",
@@ -6115,10 +8095,19 @@
      "close": 5.0,
      "sma50": 5.51,
      "sma100": 5.53,
+     "sma150": 5.69,
      "sma200": 5.87,
      "vs_sma50_pct": -9.2,
      "vs_sma100_pct": -9.5,
+     "vs_sma150_pct": -12.1,
      "vs_sma200_pct": -14.8,
+     "volume": 78239262,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.3,
      "beta": 0.41,
      "stage": "Monitoring",
@@ -6141,10 +8130,19 @@
      "close": 81.45,
      "sma50": 83.11,
      "sma100": 87.51,
+     "sma150": 93.24,
      "sma200": 96.65,
      "vs_sma50_pct": -2.0,
      "vs_sma100_pct": -6.9,
+     "vs_sma150_pct": -12.6,
      "vs_sma200_pct": -15.7,
+     "volume": 2928687,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.01,
      "stage": "Monitoring",
@@ -6167,10 +8165,19 @@
      "close": 328.73,
      "sma50": 332.54,
      "sma100": 361.5,
+     "sma150": 411.68,
      "sma200": 425.49,
      "vs_sma50_pct": -1.1,
      "vs_sma100_pct": -9.1,
+     "vs_sma150_pct": -20.1,
      "vs_sma200_pct": -22.7,
+     "volume": 205732,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 2.52,
      "stage": "Monitoring",
@@ -6195,10 +8202,19 @@
      "close": 30.74,
      "sma50": 33.11,
      "sma100": 32.68,
+     "sma150": 34.18,
      "sma200": 35.33,
      "vs_sma50_pct": -7.2,
      "vs_sma100_pct": -5.9,
+     "vs_sma150_pct": -10.1,
      "vs_sma200_pct": -13.0,
+     "volume": 4630561,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.47,
      "beta": 1.18,
      "stage": "Monitoring",
@@ -6221,10 +8237,19 @@
      "close": 51.17,
      "sma50": 54.98,
      "sma100": 59.99,
+     "sma150": 62.35,
      "sma200": 60.43,
      "vs_sma50_pct": -6.9,
      "vs_sma100_pct": -14.7,
+     "vs_sma150_pct": -17.9,
      "vs_sma200_pct": -15.3,
+     "volume": 2595396,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.0,
      "beta": 1.41,
      "stage": "Monitoring",
@@ -6247,10 +8272,19 @@
      "close": 160.52,
      "sma50": 177.59,
      "sma100": 188.06,
+     "sma150": 192.91,
      "sma200": 182.44,
      "vs_sma50_pct": -9.6,
      "vs_sma100_pct": -14.6,
+     "vs_sma150_pct": -16.8,
      "vs_sma200_pct": -12.0,
+     "volume": 568201,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.74,
      "beta": -0.08,
      "stage": "Monitoring",
@@ -6273,10 +8307,19 @@
      "close": 107.03,
      "sma50": 138.08,
      "sma100": 138.29,
+     "sma150": 140.79,
      "sma200": 127.59,
      "vs_sma50_pct": -22.5,
      "vs_sma100_pct": -22.6,
+     "vs_sma150_pct": -24.0,
      "vs_sma200_pct": -16.1,
+     "volume": 2938003,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 3.43,
      "stage": "Monitoring",
@@ -6299,10 +8342,19 @@
      "close": 7.86,
      "sma50": 8.63,
      "sma100": 9.66,
+     "sma150": 9.97,
      "sma200": 10.13,
      "vs_sma50_pct": -8.9,
      "vs_sma100_pct": -18.7,
+     "vs_sma150_pct": -21.1,
      "vs_sma200_pct": -22.4,
+     "volume": 23227270,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 0.65,
      "stage": "Monitoring",
@@ -6325,10 +8377,19 @@
      "close": 327.63,
      "sma50": 383.09,
      "sma100": 465.61,
+     "sma150": 577.18,
      "sma200": 541.4,
      "vs_sma50_pct": -14.5,
      "vs_sma100_pct": -29.6,
+     "vs_sma150_pct": -43.2,
      "vs_sma200_pct": -39.5,
+     "volume": 1004449,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.94,
      "beta": 3.1,
      "stage": "Monitoring",
@@ -6351,10 +8412,19 @@
      "close": 38.01,
      "sma50": 42.05,
      "sma100": 47.09,
+     "sma150": 53.47,
      "sma200": 57.94,
      "vs_sma50_pct": -9.6,
      "vs_sma100_pct": -19.3,
+     "vs_sma150_pct": -28.9,
      "vs_sma200_pct": -34.4,
+     "volume": 538774,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 2.36,
      "beta": 1.01,
      "stage": "Monitoring",
@@ -6379,10 +8449,19 @@
      "close": 83.71,
      "sma50": 95.28,
      "sma100": 110.09,
+     "sma150": 128.27,
      "sma200": 140.67,
      "vs_sma50_pct": -12.1,
      "vs_sma100_pct": -24.0,
+     "vs_sma150_pct": -34.7,
      "vs_sma200_pct": -40.5,
+     "volume": 1963694,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.8,
      "beta": 1.11,
      "stage": "Monitoring",
@@ -6405,10 +8484,19 @@
      "close": 82.93,
      "sma50": 101.58,
      "sma100": 112.2,
+     "sma150": 126.09,
      "sma200": 113.81,
      "vs_sma50_pct": -18.4,
      "vs_sma100_pct": -26.1,
+     "vs_sma150_pct": -34.2,
      "vs_sma200_pct": -27.1,
+     "volume": 1998350,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 3.07,
      "stage": "Monitoring",
@@ -6431,10 +8519,19 @@
      "close": 37.0,
      "sma50": 39.81,
      "sma100": 43.98,
+     "sma150": 50.37,
      "sma200": 53.94,
      "vs_sma50_pct": -7.1,
      "vs_sma100_pct": -15.9,
+     "vs_sma150_pct": -26.5,
      "vs_sma200_pct": -31.4,
+     "volume": 4855821,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.0,
      "beta": 1.51,
      "stage": "Monitoring",
@@ -6457,10 +8554,19 @@
      "close": 42.46,
      "sma50": 45.11,
      "sma100": 49.42,
+     "sma150": 50.95,
      "sma200": 49.19,
      "vs_sma50_pct": -5.9,
      "vs_sma100_pct": -14.1,
+     "vs_sma150_pct": -16.7,
      "vs_sma200_pct": -13.7,
+     "volume": 2194263,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.07,
      "beta": 1.51,
      "stage": "Monitoring",
@@ -6483,10 +8589,19 @@
      "close": 17.85,
      "sma50": 20.5,
      "sma100": 22.56,
+     "sma150": 21.96,
      "sma200": 22.31,
      "vs_sma50_pct": -12.9,
      "vs_sma100_pct": -20.9,
+     "vs_sma150_pct": -18.7,
      "vs_sma200_pct": -20.0,
+     "volume": 9425159,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.77,
      "beta": 1.33,
      "stage": "Monitoring",
@@ -6509,10 +8624,19 @@
      "close": 194.71,
      "sma50": 229.48,
      "sma100": 255.63,
+     "sma150": 268.63,
      "sma200": 258.82,
      "vs_sma50_pct": -15.2,
      "vs_sma100_pct": -23.8,
+     "vs_sma150_pct": -27.5,
      "vs_sma200_pct": -24.8,
+     "volume": 695316,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.57,
      "beta": 3.23,
      "stage": "Monitoring",
@@ -6535,10 +8659,19 @@
      "close": 227.36,
      "sma50": 241.51,
      "sma100": 266.52,
+     "sma150": 289.57,
      "sma200": 302.28,
      "vs_sma50_pct": -5.9,
      "vs_sma100_pct": -14.7,
+     "vs_sma150_pct": -21.5,
      "vs_sma200_pct": -24.8,
+     "volume": 313531,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.45,
      "beta": 2.72,
      "stage": "Monitoring",
@@ -6561,10 +8694,19 @@
      "close": 14.04,
      "sma50": 20.8,
      "sma100": 20.81,
+     "sma150": 19.79,
      "sma200": 20.05,
      "vs_sma50_pct": -32.5,
      "vs_sma100_pct": -32.5,
+     "vs_sma150_pct": -29.0,
      "vs_sma200_pct": -30.0,
+     "volume": 28415154,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 3.33,
      "stage": "Monitoring",
@@ -6587,10 +8729,19 @@
      "close": 119.04,
      "sma50": 126.83,
      "sma100": 133.17,
+     "sma150": 136.02,
      "sma200": 139.39,
      "vs_sma50_pct": -6.1,
      "vs_sma100_pct": -10.6,
+     "vs_sma150_pct": -12.5,
      "vs_sma200_pct": -14.6,
+     "volume": 482852,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.53,
      "beta": 1.58,
      "stage": "Monitoring",
@@ -6613,10 +8764,19 @@
      "close": 19.55,
      "sma50": 22.69,
      "sma100": 24.31,
+     "sma150": 24.65,
      "sma200": 24.27,
      "vs_sma50_pct": -13.8,
      "vs_sma100_pct": -19.6,
+     "vs_sma150_pct": -20.7,
      "vs_sma200_pct": -19.4,
+     "volume": 4422292,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 2.56,
      "stage": "Monitoring",
@@ -6639,10 +8799,19 @@
      "close": 163.34,
      "sma50": 177.41,
      "sma100": 188.6,
+     "sma150": 206.01,
      "sma200": 191.23,
      "vs_sma50_pct": -7.9,
      "vs_sma100_pct": -13.4,
+     "vs_sma150_pct": -20.7,
      "vs_sma200_pct": -14.6,
+     "volume": 861654,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.75,
      "beta": 2.51,
      "stage": "Monitoring",
@@ -6665,10 +8834,19 @@
      "close": 34.67,
      "sma50": 41.65,
      "sma100": 47.66,
+     "sma150": 56.66,
      "sma200": 55.62,
      "vs_sma50_pct": -16.8,
      "vs_sma100_pct": -27.2,
+     "vs_sma150_pct": -38.8,
      "vs_sma200_pct": -37.7,
+     "volume": 3231323,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.82,
      "beta": 3.34,
      "stage": "Monitoring",
@@ -6691,10 +8869,19 @@
      "close": 17.13,
      "sma50": 19.5,
      "sma100": 21.84,
+     "sma150": 23.1,
      "sma200": 23.18,
      "vs_sma50_pct": -12.1,
      "vs_sma100_pct": -21.6,
+     "vs_sma150_pct": -25.8,
      "vs_sma200_pct": -26.1,
+     "volume": 8212612,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.44,
      "beta": 0.57,
      "stage": "Monitoring",
@@ -6717,10 +8904,19 @@
      "close": 12.57,
      "sma50": 14.59,
      "sma100": 16.23,
+     "sma150": 16.39,
      "sma200": 17.29,
      "vs_sma50_pct": -13.9,
      "vs_sma100_pct": -22.5,
+     "vs_sma150_pct": -23.3,
      "vs_sma200_pct": -27.3,
+     "volume": 38110211,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.19,
      "beta": 2.39,
      "stage": "Monitoring",
@@ -6743,10 +8939,19 @@
      "close": 50.78,
      "sma50": 63.76,
      "sma100": 65.61,
+     "sma150": 69.7,
      "sma200": 67.72,
      "vs_sma50_pct": -20.4,
      "vs_sma100_pct": -22.6,
+     "vs_sma150_pct": -27.1,
      "vs_sma200_pct": -25.0,
+     "volume": 910,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 0.34,
      "stage": "Monitoring",
@@ -6769,10 +8974,19 @@
      "close": 78.31,
      "sma50": 89.49,
      "sma100": 91.31,
+     "sma150": 105.01,
      "sma200": 104.52,
      "vs_sma50_pct": -12.5,
      "vs_sma100_pct": -14.2,
+     "vs_sma150_pct": -25.4,
      "vs_sma200_pct": -25.1,
+     "volume": 1030621,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.75,
      "beta": 3.4,
      "stage": "Monitoring",
@@ -6795,10 +9009,19 @@
      "close": 16.54,
      "sma50": 20.56,
      "sma100": 19.12,
+     "sma150": 18.33,
      "sma200": 18.72,
      "vs_sma50_pct": -19.6,
      "vs_sma100_pct": -13.5,
+     "vs_sma150_pct": -9.8,
      "vs_sma200_pct": -11.6,
+     "volume": 6317921,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.62,
      "beta": 1.7,
      "stage": "Monitoring",
@@ -6821,10 +9044,19 @@
      "close": 12.45,
      "sma50": 12.86,
      "sma100": 13.57,
+     "sma150": 13.95,
      "sma200": 13.37,
      "vs_sma50_pct": -3.2,
      "vs_sma100_pct": -8.3,
+     "vs_sma150_pct": -10.8,
      "vs_sma200_pct": -6.9,
+     "volume": 65340605,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 1.78,
      "stage": "Monitoring",
@@ -6847,10 +9079,19 @@
      "close": 204.9,
      "sma50": 233.06,
      "sma100": 283.09,
+     "sma150": 303.17,
      "sma200": 289.87,
      "vs_sma50_pct": -12.1,
      "vs_sma100_pct": -27.6,
+     "vs_sma150_pct": -32.4,
      "vs_sma200_pct": -29.3,
+     "volume": 391766,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 2.52,
      "stage": "Monitoring",
@@ -6873,10 +9114,19 @@
      "close": 67.99,
      "sma50": 68.95,
      "sma100": 81.16,
+     "sma150": 90.57,
      "sma200": 82.4,
      "vs_sma50_pct": -1.4,
      "vs_sma100_pct": -16.2,
+     "vs_sma150_pct": -24.9,
      "vs_sma200_pct": -17.5,
+     "volume": 5140666,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.73,
      "beta": 3.86,
      "stage": "Monitoring",
@@ -6899,10 +9149,19 @@
      "close": 4.03,
      "sma50": 4.79,
      "sma100": 5.56,
+     "sma150": 5.95,
      "sma200": 5.6,
      "vs_sma50_pct": -15.9,
      "vs_sma100_pct": -27.5,
+     "vs_sma150_pct": -32.3,
      "vs_sma200_pct": -28.0,
+     "volume": 29647739,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.15,
      "beta": 2.46,
      "stage": "Monitoring",
@@ -6925,10 +9184,19 @@
      "close": 73.6,
      "sma50": 92.72,
      "sma100": 100.98,
+     "sma150": 91.25,
      "sma200": 78.15,
      "vs_sma50_pct": -20.6,
      "vs_sma100_pct": -27.1,
+     "vs_sma150_pct": -19.3,
      "vs_sma200_pct": -5.8,
+     "volume": 1249352,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.11,
      "beta": 1.72,
      "stage": "Monitoring",
@@ -6951,10 +9219,19 @@
      "close": 50.88,
      "sma50": 62.09,
      "sma100": 60.28,
+     "sma150": 57.68,
      "sma200": 57.93,
      "vs_sma50_pct": -18.1,
      "vs_sma100_pct": -15.6,
+     "vs_sma150_pct": -11.8,
      "vs_sma200_pct": -12.2,
+     "volume": 4533599,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 2.06,
      "beta": 1.1,
      "stage": "Monitoring",
@@ -6979,10 +9256,19 @@
      "close": 98.03,
      "sma50": 105.94,
      "sma100": 122.46,
+     "sma150": 130.67,
      "sma200": 127.29,
      "vs_sma50_pct": -7.5,
      "vs_sma100_pct": -19.9,
+     "vs_sma150_pct": -25.0,
      "vs_sma200_pct": -23.0,
+     "volume": 288219,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 1.06,
      "stage": "Monitoring",
@@ -7005,10 +9291,19 @@
      "close": 30.66,
      "sma50": 34.01,
      "sma100": 36.3,
+     "sma150": 34.79,
      "sma200": 35.39,
      "vs_sma50_pct": -9.8,
      "vs_sma100_pct": -15.5,
+     "vs_sma150_pct": -11.9,
      "vs_sma200_pct": -13.4,
+     "volume": 3273013,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.95,
      "beta": 1.81,
      "stage": "Monitoring",
@@ -7031,10 +9326,19 @@
      "close": 32.86,
      "sma50": 34.24,
      "sma100": 35.27,
+     "sma150": 37.84,
      "sma200": 37.16,
      "vs_sma50_pct": -4.0,
      "vs_sma100_pct": -6.8,
+     "vs_sma150_pct": -13.2,
      "vs_sma200_pct": -11.6,
+     "volume": 1944719,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 2.02,
      "stage": "Monitoring",
@@ -7057,10 +9361,19 @@
      "close": 32.04,
      "sma50": 34.7,
      "sma100": 36.43,
+     "sma150": 40.75,
      "sma200": 39.45,
      "vs_sma50_pct": -7.7,
      "vs_sma100_pct": -12.0,
+     "vs_sma150_pct": -21.4,
      "vs_sma200_pct": -18.8,
+     "volume": 4607263,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 2.72,
      "stage": "Monitoring",
@@ -7083,10 +9396,19 @@
      "close": 60.74,
      "sma50": 63.58,
      "sma100": 69.27,
+     "sma150": 75.08,
      "sma200": 83.97,
      "vs_sma50_pct": -4.5,
      "vs_sma100_pct": -12.3,
+     "vs_sma150_pct": -19.1,
      "vs_sma200_pct": -27.7,
+     "volume": 917095,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.96,
      "beta": 0.29,
      "stage": "Monitoring",
@@ -7109,10 +9431,19 @@
      "close": 54.65,
      "sma50": 56.43,
      "sma100": 69.48,
+     "sma150": 72.19,
      "sma200": 69.98,
      "vs_sma50_pct": -3.1,
      "vs_sma100_pct": -21.3,
+     "vs_sma150_pct": -24.3,
      "vs_sma200_pct": -21.9,
+     "volume": 1548816,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.59,
      "beta": 1.26,
      "stage": "Monitoring",
@@ -7135,10 +9466,19 @@
      "close": 143.07,
      "sma50": 144.98,
      "sma100": 164.85,
+     "sma150": 192.5,
      "sma200": 195.68,
      "vs_sma50_pct": -1.3,
      "vs_sma100_pct": -13.2,
+     "vs_sma150_pct": -25.7,
      "vs_sma200_pct": -26.9,
+     "volume": 1473474,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.52,
      "beta": 2.54,
      "stage": "Monitoring",
@@ -7161,10 +9501,19 @@
      "close": 72.1,
      "sma50": 91.64,
      "sma100": 108.42,
+     "sma150": 130.95,
      "sma200": 125.18,
      "vs_sma50_pct": -21.3,
      "vs_sma100_pct": -33.5,
+     "vs_sma150_pct": -44.9,
      "vs_sma200_pct": -42.4,
+     "volume": 1886868,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.44,
      "beta": 3.64,
      "stage": "Monitoring",
@@ -7187,10 +9536,19 @@
      "close": 37.21,
      "sma50": 41.81,
      "sma100": 45.86,
+     "sma150": 51.05,
      "sma200": 53.51,
      "vs_sma50_pct": -11.0,
      "vs_sma100_pct": -18.9,
+     "vs_sma150_pct": -27.1,
      "vs_sma200_pct": -30.5,
+     "volume": 3850055,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.02,
      "beta": 1.23,
      "stage": "Monitoring",
@@ -7213,10 +9571,19 @@
      "close": 148.84,
      "sma50": 159.41,
      "sma100": 181.64,
+     "sma150": 194.74,
      "sma200": 199.49,
      "vs_sma50_pct": -6.6,
      "vs_sma100_pct": -18.1,
+     "vs_sma150_pct": -23.6,
      "vs_sma200_pct": -25.4,
+     "volume": 402761,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 1.65,
      "stage": "Monitoring",
@@ -7239,10 +9606,19 @@
      "close": 60.29,
      "sma50": 73.8,
      "sma100": 71.68,
+     "sma150": 62.16,
      "sma200": 57.16,
      "vs_sma50_pct": -18.3,
      "vs_sma100_pct": -15.9,
+     "vs_sma150_pct": -3.0,
      "vs_sma200_pct": 5.5,
+     "volume": 1395099,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.63,
      "beta": -0.4,
      "stage": "Monitoring",
@@ -7265,10 +9641,19 @@
      "close": 228.49,
      "sma50": 243.66,
      "sma100": 269.32,
+     "sma150": 285.37,
      "sma200": 286.03,
      "vs_sma50_pct": -6.2,
      "vs_sma100_pct": -15.2,
+     "vs_sma150_pct": -19.9,
      "vs_sma200_pct": -20.1,
+     "volume": 193635,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.71,
      "beta": 1.18,
      "stage": "Monitoring",
@@ -7291,10 +9676,19 @@
      "close": 151.78,
      "sma50": 203.7,
      "sma100": 207.29,
+     "sma150": 237.89,
      "sma200": 226.25,
      "vs_sma50_pct": -25.5,
      "vs_sma100_pct": -26.8,
+     "vs_sma150_pct": -36.2,
      "vs_sma200_pct": -32.9,
+     "volume": 1335671,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.62,
      "beta": 3.63,
      "stage": "Monitoring",
@@ -7319,10 +9713,19 @@
      "close": 16.26,
      "sma50": 26.79,
      "sma100": 33.74,
+     "sma150": 40.4,
      "sma200": 40.75,
      "vs_sma50_pct": -39.3,
      "vs_sma100_pct": -51.8,
+     "vs_sma150_pct": -59.8,
      "vs_sma200_pct": -60.1,
+     "volume": 68201681,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 4.2,
      "stage": "Monitoring",
@@ -7345,10 +9748,19 @@
      "close": 25.22,
      "sma50": 30.72,
      "sma100": 30.73,
+     "sma150": 29.01,
      "sma200": 25.25,
      "vs_sma50_pct": -17.9,
      "vs_sma100_pct": -17.9,
+     "vs_sma150_pct": -13.1,
      "vs_sma200_pct": -0.1,
+     "volume": 4904031,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 1.16,
      "stage": "Monitoring",
@@ -7371,10 +9783,19 @@
      "close": 2.85,
      "sma50": 3.04,
      "sma100": 3.09,
+     "sma150": 3.21,
      "sma200": 3.31,
      "vs_sma50_pct": -6.3,
      "vs_sma100_pct": -7.6,
+     "vs_sma150_pct": -11.1,
      "vs_sma200_pct": -13.8,
+     "volume": 676916,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.46,
      "beta": 0.92,
      "stage": "Monitoring",
@@ -7397,10 +9818,19 @@
      "close": 255.22,
      "sma50": 306.92,
      "sma100": 312.04,
+     "sma150": 298.62,
      "sma200": 311.27,
      "vs_sma50_pct": -16.8,
      "vs_sma100_pct": -18.2,
+     "vs_sma150_pct": -14.5,
      "vs_sma200_pct": -18.0,
+     "volume": 189867,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.79,
      "beta": 1.38,
      "stage": "Monitoring",
@@ -7423,10 +9853,19 @@
      "close": 35.05,
      "sma50": 38.9,
      "sma100": 45.88,
+     "sma150": 49.37,
      "sma200": 52.2,
      "vs_sma50_pct": -9.9,
      "vs_sma100_pct": -23.6,
+     "vs_sma150_pct": -29.0,
      "vs_sma200_pct": -32.9,
+     "volume": 1204662,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.48,
      "beta": 1.44,
      "stage": "Monitoring",
@@ -7449,10 +9888,19 @@
      "close": 81.24,
      "sma50": 104.98,
      "sma100": 107.99,
+     "sma150": 116.02,
      "sma200": 114.16,
      "vs_sma50_pct": -22.6,
      "vs_sma100_pct": -24.8,
+     "vs_sma150_pct": -30.0,
      "vs_sma200_pct": -28.8,
+     "volume": 1110926,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.73,
      "beta": 3.13,
      "stage": "Monitoring",
@@ -7475,10 +9923,19 @@
      "close": 36.02,
      "sma50": 38.44,
      "sma100": 45.94,
+     "sma150": 50.78,
      "sma200": 51.11,
      "vs_sma50_pct": -6.3,
      "vs_sma100_pct": -21.6,
+     "vs_sma150_pct": -29.1,
      "vs_sma200_pct": -29.5,
+     "volume": 1829901,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.36,
      "beta": 1.51,
      "stage": "Monitoring",
@@ -7501,10 +9958,19 @@
      "close": 290.34,
      "sma50": 297.06,
      "sma100": 328.71,
+     "sma150": 316.63,
      "sma200": 304.56,
      "vs_sma50_pct": -2.3,
      "vs_sma100_pct": -11.7,
+     "vs_sma150_pct": -8.3,
      "vs_sma200_pct": -4.7,
+     "volume": 186376,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.96,
      "beta": 0.39,
      "stage": "Monitoring",
@@ -7527,10 +9993,19 @@
      "close": 11.9,
      "sma50": 12.97,
      "sma100": 13.69,
+     "sma150": 12.77,
      "sma200": 12.31,
      "vs_sma50_pct": -8.2,
      "vs_sma100_pct": -13.1,
+     "vs_sma150_pct": -6.8,
      "vs_sma200_pct": -3.4,
+     "volume": 48514479,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.88,
      "beta": 1.02,
      "stage": "Monitoring",
@@ -7555,10 +10030,19 @@
      "close": 5.82,
      "sma50": 8.04,
      "sma100": 7.91,
+     "sma150": 7.88,
      "sma200": 7.95,
      "vs_sma50_pct": -27.6,
      "vs_sma100_pct": -26.4,
+     "vs_sma150_pct": -26.1,
      "vs_sma200_pct": -26.8,
+     "volume": 7721370,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 1.28,
      "stage": "Monitoring",
@@ -7581,10 +10065,19 @@
      "close": 12.32,
      "sma50": 15.11,
      "sma100": 16.89,
+     "sma150": 17.57,
      "sma200": 18.94,
      "vs_sma50_pct": -18.4,
      "vs_sma100_pct": -27.1,
+     "vs_sma150_pct": -29.9,
      "vs_sma200_pct": -34.9,
+     "volume": 10713306,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.69,
      "beta": 2.39,
      "stage": "Monitoring",
@@ -7607,10 +10100,19 @@
      "close": 33.79,
      "sma50": 34.28,
      "sma100": 35.59,
+     "sma150": 37.73,
      "sma200": 37.83,
      "vs_sma50_pct": -1.4,
      "vs_sma100_pct": -5.1,
+     "vs_sma150_pct": -10.5,
      "vs_sma200_pct": -10.7,
+     "volume": 1657556,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.1,
      "beta": 1.12,
      "stage": "Monitoring",
@@ -7633,10 +10135,19 @@
      "close": 78.07,
      "sma50": 81.95,
      "sma100": 90.15,
+     "sma150": 91.39,
      "sma200": 89.96,
      "vs_sma50_pct": -4.7,
      "vs_sma100_pct": -13.4,
+     "vs_sma150_pct": -14.6,
      "vs_sma200_pct": -13.2,
+     "volume": 596221,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 0.88,
      "stage": "Monitoring",
@@ -7659,10 +10170,19 @@
      "close": 31.33,
      "sma50": 37.89,
      "sma100": 44.83,
+     "sma150": 48.4,
      "sma200": 56.29,
      "vs_sma50_pct": -17.3,
      "vs_sma100_pct": -30.1,
+     "vs_sma150_pct": -35.3,
      "vs_sma200_pct": -44.3,
+     "volume": 2612947,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.51,
      "beta": 1.96,
      "stage": "Monitoring",
@@ -7685,10 +10205,19 @@
      "close": 31.55,
      "sma50": 32.46,
      "sma100": 36.47,
+     "sma150": 41.43,
      "sma200": 39.98,
      "vs_sma50_pct": -2.8,
      "vs_sma100_pct": -13.5,
+     "vs_sma150_pct": -23.8,
      "vs_sma200_pct": -21.1,
+     "volume": 2881662,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.06,
      "beta": 3.03,
      "stage": "Monitoring",
@@ -7711,10 +10240,19 @@
      "close": 196.13,
      "sma50": 236.26,
      "sma100": 300.88,
+     "sma150": 352.13,
      "sma200": 359.48,
      "vs_sma50_pct": -17.0,
      "vs_sma100_pct": -34.8,
+     "vs_sma150_pct": -44.3,
      "vs_sma200_pct": -45.4,
+     "volume": 790952,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.1,
      "beta": 1.73,
      "stage": "Monitoring",
@@ -7737,10 +10275,19 @@
      "close": 69.03,
      "sma50": 76.78,
      "sma100": 75.35,
+     "sma150": 73.35,
      "sma200": 76.1,
      "vs_sma50_pct": -10.1,
      "vs_sma100_pct": -8.4,
+     "vs_sma150_pct": -5.9,
      "vs_sma200_pct": -9.3,
+     "volume": 774740,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 2.77,
      "stage": "Monitoring",
@@ -7763,10 +10310,19 @@
      "close": 26.19,
      "sma50": 26.25,
      "sma100": 26.93,
+     "sma150": 27.29,
      "sma200": 29.15,
      "vs_sma50_pct": -0.2,
      "vs_sma100_pct": -2.7,
+     "vs_sma150_pct": -4.0,
      "vs_sma200_pct": -10.2,
+     "volume": 2370338,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 2.91,
      "beta": 1.55,
      "stage": "Monitoring",
@@ -7791,10 +10347,19 @@
      "close": 4.44,
      "sma50": 4.71,
      "sma100": 5.07,
+     "sma150": 5.29,
      "sma200": 5.27,
      "vs_sma50_pct": -5.8,
      "vs_sma100_pct": -12.5,
+     "vs_sma150_pct": -16.1,
      "vs_sma200_pct": -15.8,
+     "volume": 1502452,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 0.5,
      "stage": "Monitoring",
@@ -7817,10 +10382,19 @@
      "close": 12.05,
      "sma50": 12.68,
      "sma100": 12.59,
+     "sma150": 13.51,
      "sma200": 14.44,
      "vs_sma50_pct": -4.9,
      "vs_sma100_pct": -4.3,
+     "vs_sma150_pct": -10.8,
      "vs_sma200_pct": -16.6,
+     "volume": 7260231,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.1,
      "beta": -0.17,
      "stage": "Monitoring",
@@ -7843,10 +10417,19 @@
      "close": 23.07,
      "sma50": 24.51,
      "sma100": 24.27,
+     "sma150": 23.79,
      "sma200": 23.64,
      "vs_sma50_pct": -5.9,
      "vs_sma100_pct": -4.9,
+     "vs_sma150_pct": -3.0,
      "vs_sma200_pct": -2.4,
+     "volume": 842004,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 0.62,
      "stage": "Monitoring",
@@ -7869,10 +10452,19 @@
      "close": 208.89,
      "sma50": 228.54,
      "sma100": 240.57,
+     "sma150": 251.92,
      "sma200": 241.56,
      "vs_sma50_pct": -8.6,
      "vs_sma100_pct": -13.2,
+     "vs_sma150_pct": -17.1,
      "vs_sma200_pct": -13.5,
+     "volume": 158327,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.56,
      "beta": 1.75,
      "stage": "Monitoring",
@@ -7895,10 +10487,19 @@
      "close": 8.16,
      "sma50": 11.3,
      "sma100": 11.86,
+     "sma150": 11.93,
      "sma200": 11.96,
      "vs_sma50_pct": -27.8,
      "vs_sma100_pct": -31.2,
+     "vs_sma150_pct": -31.6,
      "vs_sma200_pct": -31.8,
+     "volume": 23286675,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.87,
      "beta": 0.28,
      "stage": "Monitoring",
@@ -7921,10 +10522,19 @@
      "close": 88.2,
      "sma50": 89.97,
      "sma100": 96.69,
+     "sma150": 106.58,
      "sma200": 107.78,
      "vs_sma50_pct": -2.0,
      "vs_sma100_pct": -8.8,
+     "vs_sma150_pct": -17.2,
      "vs_sma200_pct": -18.2,
+     "volume": 484305,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 0.82,
      "stage": "Monitoring",
@@ -7947,10 +10557,19 @@
      "close": 10.53,
      "sma50": 11.15,
      "sma100": 12.46,
+     "sma150": 12.8,
      "sma200": 12.34,
      "vs_sma50_pct": -5.5,
      "vs_sma100_pct": -15.5,
+     "vs_sma150_pct": -17.8,
      "vs_sma200_pct": -14.7,
+     "volume": 1756527,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 0.62,
      "stage": "Monitoring",
@@ -7973,10 +10592,19 @@
      "close": 7.67,
      "sma50": 8.24,
      "sma100": 9.1,
+     "sma150": 9.66,
      "sma200": 10.27,
      "vs_sma50_pct": -6.9,
      "vs_sma100_pct": -15.7,
+     "vs_sma150_pct": -20.6,
      "vs_sma200_pct": -25.3,
+     "volume": 5177674,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 1.99,
      "stage": "Monitoring",
@@ -7999,10 +10627,19 @@
      "close": 103.71,
      "sma50": 121.88,
      "sma100": 139.95,
+     "sma150": 150.21,
      "sma200": 165.4,
      "vs_sma50_pct": -14.9,
      "vs_sma100_pct": -25.9,
+     "vs_sma150_pct": -31.0,
      "vs_sma200_pct": -37.3,
+     "volume": 848798,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.62,
      "beta": 2.07,
      "stage": "Monitoring",
@@ -8025,10 +10662,19 @@
      "close": 18.26,
      "sma50": 27.31,
      "sma100": 24.71,
+     "sma150": 22.2,
      "sma200": 21.44,
      "vs_sma50_pct": -33.1,
      "vs_sma100_pct": -26.1,
+     "vs_sma150_pct": -17.7,
      "vs_sma200_pct": -14.8,
+     "volume": 3052883,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 1.92,
      "stage": "Monitoring",
@@ -8051,10 +10697,19 @@
      "close": 60.79,
      "sma50": 62.57,
      "sma100": 67.22,
+     "sma150": 69.88,
      "sma200": 69.43,
      "vs_sma50_pct": -2.8,
      "vs_sma100_pct": -9.6,
+     "vs_sma150_pct": -13.0,
      "vs_sma200_pct": -12.4,
+     "volume": 643698,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.74,
      "beta": 0.87,
      "stage": "Monitoring",
@@ -8077,10 +10732,19 @@
      "close": 28.84,
      "sma50": 29.09,
      "sma100": 31.38,
+     "sma150": 33.35,
      "sma200": 33.93,
      "vs_sma50_pct": -0.8,
      "vs_sma100_pct": -8.1,
+     "vs_sma150_pct": -13.5,
      "vs_sma200_pct": -15.0,
+     "volume": 1660600,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 0.64,
      "stage": "Monitoring",
@@ -8103,10 +10767,19 @@
      "close": 45.18,
      "sma50": 47.08,
      "sma100": 46.21,
+     "sma150": 48.64,
      "sma200": 51.3,
      "vs_sma50_pct": -4.0,
      "vs_sma100_pct": -2.2,
+     "vs_sma150_pct": -7.1,
      "vs_sma200_pct": -11.9,
+     "volume": 1245447,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.85,
      "beta": 0.48,
      "stage": "Monitoring",
@@ -8131,10 +10804,19 @@
      "close": 24.54,
      "sma50": 29.38,
      "sma100": 30.95,
+     "sma150": 30.59,
      "sma200": 30.38,
      "vs_sma50_pct": -16.5,
      "vs_sma100_pct": -20.7,
+     "vs_sma150_pct": -19.8,
      "vs_sma200_pct": -19.2,
+     "volume": 2162633,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 2.17,
      "stage": "Monitoring",
@@ -8157,10 +10839,19 @@
      "close": 104.75,
      "sma50": 122.7,
      "sma100": 135.1,
+     "sma150": 147.15,
      "sma200": 152.31,
      "vs_sma50_pct": -14.6,
      "vs_sma100_pct": -22.5,
+     "vs_sma150_pct": -28.8,
      "vs_sma200_pct": -31.2,
+     "volume": 480258,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.88,
      "beta": 2.75,
      "stage": "Monitoring",
@@ -8183,10 +10874,19 @@
      "close": 29.18,
      "sma50": 38.36,
      "sma100": 46.92,
+     "sma150": 56.38,
      "sma200": 61.19,
      "vs_sma50_pct": -23.9,
      "vs_sma100_pct": -37.8,
+     "vs_sma150_pct": -48.2,
      "vs_sma200_pct": -52.3,
+     "volume": 3654499,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 0.43,
      "stage": "Monitoring",
@@ -8209,10 +10909,19 @@
      "close": 136.1,
      "sma50": 161.37,
      "sma100": 174.59,
+     "sma150": 191.15,
      "sma200": 187.98,
      "vs_sma50_pct": -15.7,
      "vs_sma100_pct": -22.0,
+     "vs_sma150_pct": -28.8,
      "vs_sma200_pct": -27.6,
+     "volume": 550511,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.76,
      "beta": 1.69,
      "stage": "Monitoring",
@@ -8235,10 +10944,19 @@
      "close": 12.44,
      "sma50": 16.94,
      "sma100": 19.98,
+     "sma150": 23.07,
      "sma200": 22.8,
      "vs_sma50_pct": -26.6,
      "vs_sma100_pct": -37.7,
+     "vs_sma150_pct": -46.1,
      "vs_sma200_pct": -45.4,
+     "volume": 7877220,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.77,
      "beta": 3.57,
      "stage": "Monitoring",
@@ -8261,10 +10979,19 @@
      "close": 44.21,
      "sma50": 53.18,
      "sma100": 55.68,
+     "sma150": 56.51,
      "sma200": 58.99,
      "vs_sma50_pct": -16.9,
      "vs_sma100_pct": -20.6,
+     "vs_sma150_pct": -21.8,
      "vs_sma200_pct": -25.1,
+     "volume": 1162384,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.44,
      "beta": -0.03,
      "stage": "Monitoring",
@@ -8287,10 +11014,19 @@
      "close": 15.69,
      "sma50": 19.03,
      "sma100": 23.36,
+     "sma150": 29.26,
      "sma200": 29.04,
      "vs_sma50_pct": -17.6,
      "vs_sma100_pct": -32.8,
+     "vs_sma150_pct": -46.4,
      "vs_sma200_pct": -46.0,
+     "volume": 23466709,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 4.38,
      "stage": "Monitoring",
@@ -8313,10 +11049,19 @@
      "close": 92.91,
      "sma50": 101.04,
      "sma100": 113.32,
+     "sma150": 126.15,
      "sma200": 124.87,
      "vs_sma50_pct": -8.0,
      "vs_sma100_pct": -18.0,
+     "vs_sma150_pct": -26.4,
      "vs_sma200_pct": -25.6,
+     "volume": 808476,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.78,
      "beta": 2.31,
      "stage": "Monitoring",
@@ -8339,10 +11084,19 @@
      "close": 82.2,
      "sma50": 82.61,
      "sma100": 88.17,
+     "sma150": 91.46,
      "sma200": 92.73,
      "vs_sma50_pct": -0.5,
      "vs_sma100_pct": -6.8,
+     "vs_sma150_pct": -10.1,
      "vs_sma200_pct": -11.4,
+     "volume": 193657,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 0.53,
      "stage": "Monitoring",
@@ -8365,10 +11119,19 @@
      "close": 38.64,
      "sma50": 55.5,
      "sma100": 62.8,
+     "sma150": 68.4,
      "sma200": 65.61,
      "vs_sma50_pct": -30.4,
      "vs_sma100_pct": -38.5,
+     "vs_sma150_pct": -43.5,
      "vs_sma200_pct": -41.1,
+     "volume": 1189356,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.81,
      "beta": 1.61,
      "stage": "Monitoring",
@@ -8391,10 +11154,19 @@
      "close": 50.65,
      "sma50": 58.13,
      "sma100": 68.51,
+     "sma150": 73.59,
      "sma200": 74.17,
      "vs_sma50_pct": -12.9,
      "vs_sma100_pct": -26.1,
+     "vs_sma150_pct": -31.2,
      "vs_sma200_pct": -31.7,
+     "volume": 2033914,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 0.01,
      "stage": "Monitoring",
@@ -8417,10 +11189,19 @@
      "close": 44.02,
      "sma50": 49.12,
      "sma100": 54.65,
+     "sma150": 55.94,
      "sma200": 56.42,
      "vs_sma50_pct": -10.4,
      "vs_sma100_pct": -19.5,
+     "vs_sma150_pct": -21.3,
      "vs_sma200_pct": -22.0,
+     "volume": 852579,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.91,
      "beta": 0.5,
      "stage": "Monitoring",
@@ -8443,10 +11224,19 @@
      "close": 33.69,
      "sma50": 34.28,
      "sma100": 38.25,
+     "sma150": 35.21,
      "sma200": 31.28,
      "vs_sma50_pct": -1.7,
      "vs_sma100_pct": -11.9,
+     "vs_sma150_pct": -4.3,
      "vs_sma200_pct": 7.7,
+     "volume": 1182224,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.64,
      "beta": 1.09,
      "stage": "Monitoring",
@@ -8469,10 +11259,19 @@
      "close": 320.14,
      "sma50": 337.17,
      "sma100": 421.13,
+     "sma150": 510.59,
      "sma200": 512.88,
      "vs_sma50_pct": -5.1,
      "vs_sma100_pct": -24.0,
+     "vs_sma150_pct": -37.3,
      "vs_sma200_pct": -37.6,
+     "volume": 263266,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.86,
      "beta": 1.68,
      "stage": "Monitoring",
@@ -8495,10 +11294,19 @@
      "close": 22.68,
      "sma50": 27.84,
      "sma100": 34.73,
+     "sma150": 43.54,
      "sma200": 47.65,
      "vs_sma50_pct": -18.5,
      "vs_sma100_pct": -34.7,
+     "vs_sma150_pct": -47.9,
      "vs_sma200_pct": -52.4,
+     "volume": 5769042,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.55,
      "beta": 3.45,
      "stage": "Monitoring",
@@ -8521,10 +11329,19 @@
      "close": 48.54,
      "sma50": 69.8,
      "sma100": 70.54,
+     "sma150": 77.18,
      "sma200": 63.53,
      "vs_sma50_pct": -30.5,
      "vs_sma100_pct": -31.2,
+     "vs_sma150_pct": -37.1,
      "vs_sma200_pct": -23.6,
+     "volume": 1085597,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.4,
      "beta": 4.04,
      "stage": "Monitoring",
@@ -8547,10 +11364,19 @@
      "close": 62.8,
      "sma50": 65.46,
      "sma100": 70.43,
+     "sma150": 72.94,
      "sma200": 74.52,
      "vs_sma50_pct": -4.1,
      "vs_sma100_pct": -10.8,
+     "vs_sma150_pct": -13.9,
      "vs_sma200_pct": -15.7,
+     "volume": 634246,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.98,
      "beta": 1.2,
      "stage": "Monitoring",
@@ -8573,10 +11399,19 @@
      "close": 210.46,
      "sma50": 233.55,
      "sma100": 240.75,
+     "sma150": 238.37,
      "sma200": 217.73,
      "vs_sma50_pct": -9.9,
      "vs_sma100_pct": -12.6,
+     "vs_sma150_pct": -11.7,
      "vs_sma200_pct": -3.3,
+     "volume": 140672,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.62,
      "beta": 2.14,
      "stage": "Monitoring",
@@ -8599,10 +11434,19 @@
      "close": 12.04,
      "sma50": 14.12,
      "sma100": 17.47,
+     "sma150": 23.68,
      "sma200": 25.38,
      "vs_sma50_pct": -14.8,
      "vs_sma100_pct": -31.1,
+     "vs_sma150_pct": -49.2,
      "vs_sma200_pct": -52.6,
+     "volume": 4778901,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.68,
      "beta": 2.54,
      "stage": "Monitoring",
@@ -8625,10 +11469,19 @@
      "close": 75.59,
      "sma50": 84.07,
      "sma100": 95.02,
+     "sma150": 102.27,
      "sma200": 106.67,
      "vs_sma50_pct": -10.1,
      "vs_sma100_pct": -20.4,
+     "vs_sma150_pct": -26.1,
      "vs_sma200_pct": -29.1,
+     "volume": 412284,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.46,
      "beta": 1.99,
      "stage": "Monitoring",
@@ -8651,10 +11504,19 @@
      "close": 53.08,
      "sma50": 55.94,
      "sma100": 61.19,
+     "sma150": 62.84,
      "sma200": 62.14,
      "vs_sma50_pct": -5.1,
      "vs_sma100_pct": -13.3,
+     "vs_sma150_pct": -15.5,
      "vs_sma200_pct": -14.6,
+     "volume": 579007,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.61,
      "beta": 1.25,
      "stage": "Monitoring",
@@ -8677,10 +11539,19 @@
      "close": 18.19,
      "sma50": 20.9,
      "sma100": 21.08,
+     "sma150": 19.7,
      "sma200": 19.02,
      "vs_sma50_pct": -13.0,
      "vs_sma100_pct": -13.7,
+     "vs_sma150_pct": -7.6,
      "vs_sma200_pct": -4.4,
+     "volume": 1540463,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.6,
      "beta": 2.28,
      "stage": "Monitoring",
@@ -8703,10 +11574,19 @@
      "close": 39.17,
      "sma50": 41.51,
      "sma100": 51.31,
+     "sma150": 62.57,
      "sma200": 61.81,
      "vs_sma50_pct": -5.6,
      "vs_sma100_pct": -23.7,
+     "vs_sma150_pct": -37.4,
      "vs_sma200_pct": -36.6,
+     "volume": 1044529,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.54,
      "beta": 2.88,
      "stage": "Monitoring",
@@ -8729,10 +11609,19 @@
      "close": 4.1,
      "sma50": 4.72,
      "sma100": 5.57,
+     "sma150": 6.61,
      "sma200": 6.81,
      "vs_sma50_pct": -13.1,
      "vs_sma100_pct": -26.3,
+     "vs_sma150_pct": -38.0,
      "vs_sma200_pct": -39.8,
+     "volume": 12820537,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.72,
      "beta": 2.12,
      "stage": "Monitoring",
@@ -8755,10 +11644,19 @@
      "close": 31.64,
      "sma50": 35.04,
      "sma100": 41.25,
+     "sma150": 46.06,
      "sma200": 56.79,
      "vs_sma50_pct": -9.7,
      "vs_sma100_pct": -23.3,
+     "vs_sma150_pct": -31.3,
      "vs_sma200_pct": -44.3,
+     "volume": 2088998,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.57,
      "beta": 2.06,
      "stage": "Monitoring",
@@ -8781,10 +11679,19 @@
      "close": 12.91,
      "sma50": 14.14,
      "sma100": 16.82,
+     "sma150": 19.64,
      "sma200": 19.08,
      "vs_sma50_pct": -8.7,
      "vs_sma100_pct": -23.2,
+     "vs_sma150_pct": -34.3,
      "vs_sma200_pct": -32.3,
+     "volume": 7479351,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.4,
      "beta": 3.09,
      "stage": "Monitoring",
@@ -8807,10 +11714,19 @@
      "close": 4.85,
      "sma50": 6.3,
      "sma100": 7.41,
+     "sma150": 8.08,
      "sma200": 8.04,
      "vs_sma50_pct": -23.0,
      "vs_sma100_pct": -34.5,
+     "vs_sma150_pct": -40.0,
      "vs_sma200_pct": -39.7,
+     "volume": 6102384,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.94,
      "stage": "Monitoring",
@@ -8833,10 +11749,19 @@
      "close": 46.4,
      "sma50": 50.28,
      "sma100": 51.77,
+     "sma150": 53.98,
      "sma200": 56.45,
      "vs_sma50_pct": -7.7,
      "vs_sma100_pct": -10.4,
+     "vs_sma150_pct": -14.0,
      "vs_sma200_pct": -17.8,
+     "volume": 399117,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.46,
      "beta": -0.05,
      "stage": "Monitoring",
@@ -8859,10 +11784,19 @@
      "close": 10.15,
      "sma50": 10.9,
      "sma100": 12.35,
+     "sma150": 13.01,
      "sma200": 13.1,
      "vs_sma50_pct": -6.9,
      "vs_sma100_pct": -17.8,
+     "vs_sma150_pct": -22.0,
      "vs_sma200_pct": -22.5,
+     "volume": 8016533,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.46,
      "beta": 0.61,
      "stage": "Monitoring",
@@ -8885,10 +11819,19 @@
      "close": 10.97,
      "sma50": 12.37,
      "sma100": 14.23,
+     "sma150": 15.18,
      "sma200": 15.83,
      "vs_sma50_pct": -11.3,
      "vs_sma100_pct": -22.9,
+     "vs_sma150_pct": -27.7,
      "vs_sma200_pct": -30.7,
+     "volume": 4998921,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.67,
      "beta": 0.31,
      "stage": "Monitoring",
@@ -8911,10 +11854,19 @@
      "close": 14.62,
      "sma50": 17.69,
      "sma100": 19.25,
+     "sma150": 18.86,
      "sma200": 17.9,
      "vs_sma50_pct": -17.4,
      "vs_sma100_pct": -24.1,
+     "vs_sma150_pct": -22.5,
      "vs_sma200_pct": -18.3,
+     "volume": 435577,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.4,
      "beta": 0.68,
      "stage": "Monitoring",
@@ -8937,10 +11889,19 @@
      "close": 162.97,
      "sma50": 172.43,
      "sma100": 202.91,
+     "sma150": 198.14,
      "sma200": 185.0,
      "vs_sma50_pct": -5.5,
      "vs_sma100_pct": -19.7,
+     "vs_sma150_pct": -17.8,
      "vs_sma200_pct": -11.9,
+     "volume": 213832,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.7,
      "beta": 1.01,
      "stage": "Monitoring",
@@ -8963,10 +11924,19 @@
      "close": 21.41,
      "sma50": 22.91,
      "sma100": 25.81,
+     "sma150": 27.82,
      "sma200": 25.61,
      "vs_sma50_pct": -6.6,
      "vs_sma100_pct": -17.0,
+     "vs_sma150_pct": -23.0,
      "vs_sma200_pct": -16.4,
+     "volume": 1599903,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.48,
      "beta": 1.48,
      "stage": "Monitoring",
@@ -8989,10 +11959,19 @@
      "close": 3.88,
      "sma50": 5.04,
      "sma100": 6.14,
+     "sma150": 7.36,
      "sma200": 7.83,
      "vs_sma50_pct": -23.1,
      "vs_sma100_pct": -36.8,
+     "vs_sma150_pct": -47.3,
      "vs_sma200_pct": -50.4,
+     "volume": 25948489,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.04,
      "beta": 2.42,
      "stage": "Monitoring",
@@ -9015,10 +11994,19 @@
      "close": 13.78,
      "sma50": 15.25,
      "sma100": 14.84,
+     "sma150": 14.69,
      "sma200": 14.88,
      "vs_sma50_pct": -9.6,
      "vs_sma100_pct": -7.2,
+     "vs_sma150_pct": -6.2,
      "vs_sma200_pct": -7.4,
+     "volume": 4386125,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.94,
      "beta": 0.56,
      "stage": "Monitoring",
@@ -9041,10 +12029,19 @@
      "close": 43.0,
      "sma50": 72.67,
      "sma100": 92.5,
+     "sma150": 116.69,
      "sma200": 114.75,
      "vs_sma50_pct": -40.8,
      "vs_sma100_pct": -53.5,
+     "vs_sma150_pct": -63.2,
      "vs_sma200_pct": -62.5,
+     "volume": 9883414,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.66,
      "beta": 4.25,
      "stage": "Monitoring",
@@ -9067,10 +12064,19 @@
      "close": 25.27,
      "sma50": 28.69,
      "sma100": 31.22,
+     "sma150": 36.92,
      "sma200": 32.79,
      "vs_sma50_pct": -11.9,
      "vs_sma100_pct": -19.1,
+     "vs_sma150_pct": -31.6,
      "vs_sma200_pct": -22.9,
+     "volume": 2138172,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.65,
      "beta": 3.06,
      "stage": "Monitoring",
@@ -9093,10 +12099,19 @@
      "close": 12.3,
      "sma50": 12.43,
      "sma100": 12.92,
+     "sma150": 13.38,
      "sma200": 14.34,
      "vs_sma50_pct": -1.1,
      "vs_sma100_pct": -4.8,
+     "vs_sma150_pct": -8.1,
      "vs_sma200_pct": -14.2,
+     "volume": 1447096,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.82,
      "beta": 0.61,
      "stage": "Monitoring",
@@ -9119,10 +12134,19 @@
      "close": 13.01,
      "sma50": 13.62,
      "sma100": 13.72,
+     "sma150": 13.87,
      "sma200": 15.24,
      "vs_sma50_pct": -4.5,
      "vs_sma100_pct": -5.2,
+     "vs_sma150_pct": -6.2,
      "vs_sma200_pct": -14.6,
+     "volume": 2051787,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.71,
      "beta": -0.15,
      "stage": "Monitoring",
@@ -9145,10 +12169,19 @@
      "close": 78.22,
      "sma50": 85.88,
      "sma100": 88.73,
+     "sma150": 87.86,
      "sma200": 89.53,
      "vs_sma50_pct": -8.9,
      "vs_sma100_pct": -11.8,
+     "vs_sma150_pct": -11.0,
      "vs_sma200_pct": -12.6,
+     "volume": 1044534,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.35,
      "beta": 0.23,
      "stage": "Monitoring",
@@ -9171,10 +12204,19 @@
      "close": 70.66,
      "sma50": 70.93,
      "sma100": 75.6,
+     "sma150": 87.84,
      "sma200": 103.88,
      "vs_sma50_pct": -0.4,
      "vs_sma100_pct": -6.5,
+     "vs_sma150_pct": -19.6,
      "vs_sma200_pct": -32.0,
+     "volume": 1819234,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.21,
      "beta": 2.09,
      "stage": "Monitoring",
@@ -9197,10 +12239,19 @@
      "close": 9.38,
      "sma50": 11.72,
      "sma100": 14.99,
+     "sma150": 17.85,
      "sma200": 17.77,
      "vs_sma50_pct": -19.9,
      "vs_sma100_pct": -37.4,
+     "vs_sma150_pct": -47.5,
      "vs_sma200_pct": -47.2,
+     "volume": 21347010,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 1.14,
      "beta": 3.89,
      "stage": "Monitoring",
@@ -9223,10 +12274,19 @@
      "close": 457.75,
      "sma50": 536.94,
      "sma100": 517.86,
+     "sma150": 507.19,
      "sma200": 437.68,
      "vs_sma50_pct": -14.7,
      "vs_sma100_pct": -11.6,
+     "vs_sma150_pct": -9.7,
      "vs_sma200_pct": 4.6,
+     "volume": 23123857,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 0.5,
      "beta": 3.32,
      "stage": "Discovered",
@@ -9249,10 +12309,19 @@
      "close": 49.2,
      "sma50": 52.61,
      "sma100": 56.6,
+     "sma150": 58.45,
      "sma200": 59.29,
      "vs_sma50_pct": -6.5,
      "vs_sma100_pct": -13.1,
+     "vs_sma150_pct": -15.8,
      "vs_sma200_pct": -17.0,
+     "volume": 5921300,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 0.63,
      "beta": 0.76,
      "stage": "Discovered",
@@ -9275,10 +12344,19 @@
      "close": 167.55,
      "sma50": 198.66,
      "sma100": 192.08,
+     "sma150": 176.99,
      "sma200": 158.25,
      "vs_sma50_pct": -15.7,
      "vs_sma100_pct": -12.8,
+     "vs_sma150_pct": -5.3,
      "vs_sma200_pct": 5.9,
+     "volume": 3784808,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.79,
      "beta": 1.63,
      "stage": "Discovered",
@@ -9303,10 +12381,19 @@
      "close": 192.01,
      "sma50": 240.61,
      "sma100": 236.56,
+     "sma150": 226.1,
      "sma200": 217.35,
      "vs_sma50_pct": -20.2,
      "vs_sma100_pct": -18.8,
+     "vs_sma150_pct": -15.1,
      "vs_sma200_pct": -11.7,
+     "volume": 2186229,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.49,
      "beta": 1.17,
      "stage": "Discovered",
@@ -9329,10 +12416,19 @@
      "close": 270.88,
      "sma50": 347.45,
      "sma100": 364.19,
+     "sma150": 352.11,
      "sma200": 331.37,
      "vs_sma50_pct": -22.0,
      "vs_sma100_pct": -25.6,
+     "vs_sma150_pct": -23.1,
      "vs_sma200_pct": -18.3,
+     "volume": 8148648,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 5.03,
      "beta": 1.91,
      "stage": "Discovered",
@@ -9358,10 +12454,19 @@
      "close": 276.26,
      "sma50": 302.82,
      "sma100": 326.01,
+     "sma150": 315.53,
      "sma200": 313.98,
      "vs_sma50_pct": -8.8,
      "vs_sma100_pct": -15.3,
+     "vs_sma150_pct": -12.4,
      "vs_sma200_pct": -12.0,
+     "volume": 823502,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.0,
      "beta": 0.8,
      "stage": "Discovered",
@@ -9384,10 +12489,19 @@
      "close": 5714.29,
      "sma50": 5955.59,
      "sma100": 6137.64,
+     "sma150": 6175.65,
      "sma200": 6336.88,
      "vs_sma50_pct": -4.1,
      "vs_sma100_pct": -6.9,
+     "vs_sma150_pct": -7.5,
      "vs_sma200_pct": -9.8,
+     "volume": 36714,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 0.86,
      "beta": 0.41,
      "stage": "Discovered",
@@ -9410,10 +12524,19 @@
      "close": 40.15,
      "sma50": 44.04,
      "sma100": 47.56,
+     "sma150": 48.11,
      "sma200": 48.18,
      "vs_sma50_pct": -8.8,
      "vs_sma100_pct": -15.6,
+     "vs_sma150_pct": -16.5,
      "vs_sma200_pct": -16.7,
+     "volume": 7033651,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 3.2,
      "beta": 0.75,
      "stage": "Discovered",
@@ -9438,10 +12561,19 @@
      "close": 58.63,
      "sma50": 62.68,
      "sma100": 65.64,
+     "sma150": 67.35,
      "sma200": 67.15,
      "vs_sma50_pct": -6.5,
      "vs_sma100_pct": -10.7,
+     "vs_sma150_pct": -12.9,
      "vs_sma200_pct": -12.7,
+     "volume": 961356,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 0.92,
      "beta": 1.32,
      "stage": "Discovered",
@@ -9464,10 +12596,19 @@
      "close": 272.82,
      "sma50": 285.99,
      "sma100": 300.37,
+     "sma150": 309.6,
      "sma200": 298.3,
      "vs_sma50_pct": -4.6,
      "vs_sma100_pct": -9.2,
+     "vs_sma150_pct": -11.9,
      "vs_sma200_pct": -8.5,
+     "volume": 205923,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 0.93,
      "beta": 1.73,
      "stage": "Discovered",
@@ -9490,10 +12631,19 @@
      "close": 159.42,
      "sma50": 158.97,
      "sma100": 171.63,
+     "sma150": 181.46,
      "sma200": 176.34,
      "vs_sma50_pct": 0.3,
      "vs_sma100_pct": -7.1,
+     "vs_sma150_pct": -12.1,
      "vs_sma200_pct": -9.6,
+     "volume": 420811,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.08,
      "beta": 0.66,
      "stage": "Discovered",
@@ -9516,10 +12666,19 @@
      "close": 102.57,
      "sma50": 114.55,
      "sma100": 122.19,
+     "sma150": 127.39,
      "sma200": 126.39,
      "vs_sma50_pct": -10.5,
      "vs_sma100_pct": -16.1,
+     "vs_sma150_pct": -19.5,
      "vs_sma200_pct": -18.8,
+     "volume": 795817,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.41,
      "beta": 0.88,
      "stage": "Discovered",
@@ -9542,10 +12701,19 @@
      "close": 8.47,
      "sma50": 8.87,
      "sma100": 9.35,
+     "sma150": 9.34,
      "sma200": 9.45,
      "vs_sma50_pct": -4.6,
      "vs_sma100_pct": -9.4,
+     "vs_sma150_pct": -9.3,
      "vs_sma200_pct": -10.4,
+     "volume": 9093738,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.35,
      "beta": 0.61,
      "stage": "Discovered",
@@ -9568,10 +12736,19 @@
      "close": 84.15,
      "sma50": 87.46,
      "sma100": 89.71,
+     "sma150": 95.01,
      "sma200": 90.21,
      "vs_sma50_pct": -3.8,
      "vs_sma100_pct": -6.2,
+     "vs_sma150_pct": -11.4,
      "vs_sma200_pct": -6.7,
+     "volume": 611360,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
      "relvol20": 1.06,
      "beta": 2.74,
      "stage": "Discovered",
@@ -9615,13 +12792,22 @@
      "theme": "Transportation",
      "drawdown_pct": -43.6,
      "from_52w_high_pct": -43.6,
-     "close": 41.94,
+     "close": 41.9,
      "sma50": 40.6,
      "sma100": 44.58,
+     "sma150": 47.56,
      "sma200": 48.93,
-     "vs_sma50_pct": 3.3,
-     "vs_sma100_pct": -5.9,
-     "vs_sma200_pct": -14.3,
+     "vs_sma50_pct": 3.2,
+     "vs_sma100_pct": -6.0,
+     "vs_sma150_pct": -11.9,
+     "vs_sma200_pct": -14.4,
+     "volume": 167728,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
      "relvol20": 0.83,
      "beta": 1.18,
      "stage": "Recovery Evidence",
@@ -9639,16 +12825,25 @@
      "mcap_pct": 74.0,
      "sector": "Finance",
      "theme": "Finance",
-     "drawdown_pct": -33.9,
-     "from_52w_high_pct": -33.9,
-     "close": 18.65,
+     "drawdown_pct": -34.0,
+     "from_52w_high_pct": -34.0,
+     "close": 18.61,
      "sma50": 18.06,
      "sma100": 19.54,
+     "sma150": 20.09,
      "sma200": 20.6,
-     "vs_sma50_pct": 3.3,
-     "vs_sma100_pct": -4.5,
-     "vs_sma200_pct": -9.5,
-     "relvol20": 0.56,
+     "vs_sma50_pct": 3.1,
+     "vs_sma100_pct": -4.7,
+     "vs_sma150_pct": -7.4,
+     "vs_sma200_pct": -9.7,
+     "volume": 308113,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
+     "relvol20": 0.59,
      "beta": 1.27,
      "stage": "Recovery Evidence",
      "stage_ar": "أدلة تعافٍ",
@@ -9670,11 +12865,20 @@
      "close": 52.1,
      "sma50": 50.95,
      "sma100": 55.0,
+     "sma150": 59.2,
      "sma200": 60.6,
      "vs_sma50_pct": 2.3,
      "vs_sma100_pct": -5.3,
+     "vs_sma150_pct": -12.0,
      "vs_sma200_pct": -14.0,
-     "relvol20": 0.26,
+     "volume": 240349,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
+     "relvol20": 0.27,
      "beta": 1.65,
      "stage": "Recovery Evidence",
      "stage_ar": "أدلة تعافٍ",
@@ -9691,16 +12895,25 @@
      "mcap_pct": 71.0,
      "sector": "Utilities",
      "theme": "Utilities",
-     "drawdown_pct": -34.8,
-     "from_52w_high_pct": -34.8,
-     "close": 62.45,
+     "drawdown_pct": -34.9,
+     "from_52w_high_pct": -34.9,
+     "close": 62.35,
      "sma50": 59.23,
      "sma100": 61.06,
+     "sma150": 65.87,
      "sma200": 69.97,
-     "vs_sma50_pct": 5.4,
-     "vs_sma100_pct": 2.3,
-     "vs_sma200_pct": -10.7,
-     "relvol20": 0.31,
+     "vs_sma50_pct": 5.3,
+     "vs_sma100_pct": 2.1,
+     "vs_sma150_pct": -5.3,
+     "vs_sma200_pct": -10.9,
+     "volume": 72060,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Recovery Evidence"
+      }
+     ],
+     "relvol20": 0.36,
      "beta": 1.08,
      "stage": "Recovery Evidence",
      "stage_ar": "أدلة تعافٍ",
@@ -9717,15 +12930,24 @@
      "mcap_pct": 86.0,
      "sector": "Finance",
      "theme": "Finance",
-     "drawdown_pct": -34.1,
-     "from_52w_high_pct": -34.1,
-     "close": 111.4,
-     "sma50": 112.59,
+     "drawdown_pct": -34.0,
+     "from_52w_high_pct": -34.0,
+     "close": 111.5,
+     "sma50": 112.6,
      "sma100": 118.22,
+     "sma150": 123.82,
      "sma200": 128.32,
-     "vs_sma50_pct": -1.1,
-     "vs_sma100_pct": -5.8,
-     "vs_sma200_pct": -13.2,
+     "vs_sma50_pct": -1.0,
+     "vs_sma100_pct": -5.7,
+     "vs_sma150_pct": -10.0,
+     "vs_sma200_pct": -13.1,
+     "volume": 41058,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
      "relvol20": 0.27,
      "beta": 1.51,
      "stage": "Base Formation",
@@ -9748,11 +12970,20 @@
      "close": 10.52,
      "sma50": 11.52,
      "sma100": 13.27,
+     "sma150": 14.13,
      "sma200": 14.66,
      "vs_sma50_pct": -8.7,
      "vs_sma100_pct": -20.7,
+     "vs_sma150_pct": -25.5,
      "vs_sma200_pct": -28.3,
-     "relvol20": 0.58,
+     "volume": 3343223,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
+     "relvol20": 0.59,
      "beta": 1.33,
      "stage": "Base Formation",
      "stage_ar": "بناء قاعدة",
@@ -9769,16 +13000,25 @@
      "mcap_pct": 79.0,
      "sector": "Health Services",
      "theme": "Health Services",
-     "drawdown_pct": -49.9,
-     "from_52w_high_pct": -49.9,
-     "close": 58.75,
+     "drawdown_pct": -50.0,
+     "from_52w_high_pct": -50.0,
+     "close": 58.6,
      "sma50": 65.17,
      "sma100": 74.67,
+     "sma150": 80.76,
      "sma200": 85.52,
-     "vs_sma50_pct": -9.9,
-     "vs_sma100_pct": -21.3,
-     "vs_sma200_pct": -31.3,
-     "relvol20": 0.13,
+     "vs_sma50_pct": -10.1,
+     "vs_sma100_pct": -21.5,
+     "vs_sma150_pct": -27.4,
+     "vs_sma200_pct": -31.5,
+     "volume": 22886,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
+     "relvol20": 0.15,
      "beta": 1.25,
      "stage": "Base Formation",
      "stage_ar": "بناء قاعدة",
@@ -9795,16 +13035,25 @@
      "mcap_pct": 76.0,
      "sector": "Non-Energy Minerals",
      "theme": "Non-Energy Minerals",
-     "drawdown_pct": -46.9,
-     "from_52w_high_pct": -46.9,
-     "close": 62.4,
+     "drawdown_pct": -47.0,
+     "from_52w_high_pct": -47.0,
+     "close": 62.3,
      "sma50": 63.32,
      "sma100": 71.58,
+     "sma150": 72.64,
      "sma200": 77.3,
-     "vs_sma50_pct": -1.5,
-     "vs_sma100_pct": -12.8,
-     "vs_sma200_pct": -19.3,
-     "relvol20": 0.46,
+     "vs_sma50_pct": -1.6,
+     "vs_sma100_pct": -13.0,
+     "vs_sma150_pct": -14.2,
+     "vs_sma200_pct": -19.4,
+     "volume": 113298,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
+     "relvol20": 0.47,
      "beta": 1.1,
      "stage": "Base Formation",
      "stage_ar": "بناء قاعدة",
@@ -9823,14 +13072,23 @@
      "theme": "Health Services",
      "drawdown_pct": -40.5,
      "from_52w_high_pct": -40.5,
-     "close": 108.2,
+     "close": 108.1,
      "sma50": 109.07,
      "sma100": 113.48,
+     "sma150": 116.15,
      "sma200": 122.24,
-     "vs_sma50_pct": -0.8,
+     "vs_sma50_pct": -0.9,
      "vs_sma100_pct": -4.7,
-     "vs_sma200_pct": -11.5,
-     "relvol20": 1.39,
+     "vs_sma150_pct": -6.9,
+     "vs_sma200_pct": -11.6,
+     "volume": 33430,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Base Formation"
+      }
+     ],
+     "relvol20": 1.41,
      "beta": 1.14,
      "stage": "Base Formation",
      "stage_ar": "بناء قاعدة",
@@ -9849,16 +13107,25 @@
      "mcap_pct": 78.0,
      "sector": "Finance",
      "theme": "Finance",
-     "drawdown_pct": -32.2,
-     "from_52w_high_pct": -32.2,
-     "close": 12.61,
+     "drawdown_pct": -32.3,
+     "from_52w_high_pct": -32.3,
+     "close": 12.6,
      "sma50": 13.08,
      "sma100": 13.95,
+     "sma150": 14.56,
      "sma200": 14.96,
      "vs_sma50_pct": -3.6,
-     "vs_sma100_pct": -9.6,
-     "vs_sma200_pct": -15.7,
-     "relvol20": 0.47,
+     "vs_sma100_pct": -9.7,
+     "vs_sma150_pct": -13.4,
+     "vs_sma200_pct": -15.8,
+     "volume": 439180,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
+     "relvol20": 0.48,
      "beta": 0.97,
      "stage": "Monitoring",
      "stage_ar": "مراقبة",
@@ -9877,13 +13144,22 @@
      "theme": "Finance",
      "drawdown_pct": -40.4,
      "from_52w_high_pct": -40.4,
-     "close": 7.26,
+     "close": 7.27,
      "sma50": 8.23,
      "sma100": 8.97,
+     "sma150": 9.46,
      "sma200": 9.52,
-     "vs_sma50_pct": -11.8,
-     "vs_sma100_pct": -19.1,
-     "vs_sma200_pct": -23.7,
+     "vs_sma50_pct": -11.7,
+     "vs_sma100_pct": -19.0,
+     "vs_sma150_pct": -23.1,
+     "vs_sma200_pct": -23.6,
+     "volume": 45438,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.18,
      "beta": 1.12,
      "stage": "Monitoring",
@@ -9906,11 +13182,20 @@
      "close": 16.34,
      "sma50": 17.45,
      "sma100": 18.84,
+     "sma150": 20.58,
      "sma200": 22.39,
      "vs_sma50_pct": -6.3,
      "vs_sma100_pct": -13.3,
+     "vs_sma150_pct": -20.6,
      "vs_sma200_pct": -27.0,
-     "relvol20": 0.71,
+     "volume": 84020,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
+     "relvol20": 0.72,
      "beta": 1.16,
      "stage": "Monitoring",
      "stage_ar": "مراقبة",
@@ -9932,10 +13217,19 @@
      "close": 7.24,
      "sma50": 7.42,
      "sma100": 8.2,
+     "sma150": 8.68,
      "sma200": 8.84,
      "vs_sma50_pct": -2.4,
      "vs_sma100_pct": -11.7,
+     "vs_sma150_pct": -16.6,
      "vs_sma200_pct": -18.1,
+     "volume": 173853,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
      "relvol20": 0.21,
      "beta": 1.13,
      "stage": "Monitoring",
@@ -9958,11 +13252,20 @@
      "close": 53.95,
      "sma50": 56.92,
      "sma100": 63.87,
+     "sma150": 67.48,
      "sma200": 68.63,
      "vs_sma50_pct": -5.2,
      "vs_sma100_pct": -15.5,
+     "vs_sma150_pct": -20.1,
      "vs_sma200_pct": -21.4,
-     "relvol20": 0.61,
+     "volume": 88983,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Monitoring"
+      }
+     ],
+     "relvol20": 0.63,
      "beta": 0.94,
      "stage": "Monitoring",
      "stage_ar": "مراقبة",
@@ -9979,17 +13282,26 @@
      "mcap_pct": 86.0,
      "sector": "Finance",
      "theme": "Finance",
-     "drawdown_pct": -30.1,
-     "from_52w_high_pct": -30.1,
-     "close": 66.15,
+     "drawdown_pct": -30.3,
+     "from_52w_high_pct": -30.3,
+     "close": 65.95,
      "sma50": 69.39,
      "sma100": 75.03,
+     "sma150": 78.32,
      "sma200": 79.71,
-     "vs_sma50_pct": -4.7,
-     "vs_sma100_pct": -11.8,
-     "vs_sma200_pct": -17.0,
-     "relvol20": 0.15,
-     "beta": 0.93,
+     "vs_sma50_pct": -5.0,
+     "vs_sma100_pct": -12.1,
+     "vs_sma150_pct": -15.8,
+     "vs_sma200_pct": -17.3,
+     "volume": 98206,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "stage": "Discovered"
+      }
+     ],
+     "relvol20": 0.16,
+     "beta": 0.92,
      "stage": "Discovered",
      "stage_ar": "اكتُشف",
      "date_added": "2026-12-03",
