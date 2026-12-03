@@ -74,7 +74,7 @@ for m, c in MK.items():
     secs = {}
     for x in rows:
         if x.get("sector") and x.get("Perf.W") is not None: secs.setdefault(x["sector"], []).append(x["Perf.W"])
-    sec_perf = {k: statistics.median(v) for k, v in secs.items() if len(v) >= 5}
+    sec_perf = {k: statistics.median(v) for k, v in secs.items()}  # بلا حد أدنى لعدد الأسهم (حُذف رقم 5 بقرار المستخدم 2026-12-03 "لا تضع شي من عندك")
     top_secs = [k for k, _ in sorted(sec_perf.items(), key=lambda kv: -kv[1])[:1]]  # "أفضل قطاع في الأسبوع" (S24-01)؛ كان أعلى 3 (رقم المساعد)، عُدّل 2026-12-02
     for p in picks:
         p["sector_strong"] = p["sector"] in top_secs
