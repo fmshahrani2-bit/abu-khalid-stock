@@ -69,8 +69,14 @@ if "sector" in EXTRA:   # القطاع الأقوى خلال الأسبوع (S16
     sec = pd.Series({s: META.get(s, {}).get("sector") for s in D})
     med = r5.T.groupby(sec).median().T
     TOPSEC = {dt_: set(row.dropna().sort_values(ascending=False).index[:max(1, len(row.dropna()) // 3)]) for dt_, row in med.iterrows()}
+if "beta" in EXTRA:   # بيتا ≥ 1 (S31 07:46): 250 جلسة مقابل المؤشر، بيانات حتى اليوم فقط (طلب المستخدم 2026-12-03، المسار A)
+    _ti = T.close.pct_change()
+    for _s, _d in D.items():
+        _r = _d.close.pct_change(); _t = _ti.reindex(_d.index)
+        _d["beta"] = _r.rolling(250).cov(_t) / _t.rolling(250).var()
 def extra_ok(s, d, i):
     day = d.index[i]; m = META.get(s, {})
+    if "beta" in EXTRA and not (d["beta"].iloc[i] >= 1): return False
     if "sector" in EXTRA and m.get("sector") not in TOPSEC.get(day, set()): return False
     if "mcap" in EXTRA:     # ميد 2–10 مليار (S16 12:20)، القيمة يوم الإشارة ≈ القيمة الحالية × السعر يومها ÷ السعر الحالي
         if not m.get("mcap") or not m.get("close"): return False
