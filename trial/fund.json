@@ -1,0 +1,24 @@
+{
+ "computed": "2026-12-03 19:13 UTC",
+ "bars_last_date": {
+  "NASDAQ:ANET": "2026-12-03",
+  "TADAWUL:6015": "2026-12-03",
+  "SP:SPX": "2026-12-03",
+  "TADAWUL:TASI": "2026-12-03",
+  "TVC:VIX": "2026-12-03"
+ },
+ "fund": {
+  "NYSE:ANET": {
+   "name": "ANET",
+   "sector": "Electronic Technology",
+   "industry": "Computer Peripherals",
+   "beta_1_year": 1.7561604,
+   "market_cap_basic": 256432780006.804,
+   "total_revenue_yoy_growth_fq": 58.454273707923576,
+   "earnings_release_next_date": "2027-02-15",
+   "total_debt_fq": 0,
+   "cash_n_short_term_invest_fq": 14359000000,
+   "close": 202.97
+  }
+ }
+}
