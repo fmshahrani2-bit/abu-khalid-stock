@@ -1,0 +1,37 @@
+name: bt-theory
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {shard: [0, 1, 2, 3, 4, 5, 6]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas websocket-client requests && pip install git+https://github.com/rongardF/tvdatafeed
+      - run: |
+          if [ "${{ matrix.shard }}" = "6" ]; then python scripts/bt_fetch.py; else SHARD=${{ matrix.shard }} NSHARDS=6 python scripts/bt_fetch_us.py; fi
+      - uses: actions/upload-artifact@v4
+        with: {name: "hist-${{ matrix.shard }}", path: bt}
+  test:
+    needs: fetch
+    runs-on: ubuntu-latest
+    concurrency: {group: repo-writes, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas numpy
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          for d in art/*; do cp $d/hist_us/*.csv bt/hist_us/ 2>/dev/null; cp $d/hist/*.csv bt/hist/ 2>/dev/null; done
+          tail -1 bt/hist_us/SPX.csv; tail -1 bt/hist/TASI.csv
+          python scripts/bt_theory.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bt/result_theory.json bt/hist bt/hist_us && git commit -qm "bt: theory test $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
