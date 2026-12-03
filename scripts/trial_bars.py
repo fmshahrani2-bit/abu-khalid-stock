@@ -1,6 +1,6 @@
 """بيانات تجربة منهج أبو خالد (methodology/Trial_Protocol_v1.0.md) — قراءة فقط، بطلب المستخدم 2026-12-03.
 المدخل: SYMBOLS = "NASDAQ:ANET,TADAWUL:6015,..." (يُضاف دائماً SP:SPX وTADAWUL:TASI وTVC:VIX).
-المخرج: trial/bars/<EXCH>_<SYM>.csv (آخر 300 شمعة يومية مع المتوسطات اليومية ومتوسطي 10 و30 أسبوعاً ومتوسطات الحجم)،
+المخرج: trial/bars/<EXCH>_<SYM>.csv (الأمريكي: US_<SYM>.csv أياً كانت بورصته) (آخر 300 شمعة يومية مع المتوسطات اليومية ومتوسطي 10 و30 أسبوعاً ومتوسطات الحجم)،
 و trial/fund.json للأسهم الأمريكية (القطاع والصناعة والبيتا والمبيعات وموعد النتائج وبيانات الفحص الشرعي الاحتياطي)."""
 import json, os, time, datetime as dt, requests
 import tvDatafeed as tvd
@@ -17,11 +17,16 @@ def hist(s, e, iv=tvd.Interval.in_daily, n=600):
             if d is not None and len(d) > 20: return d
         except Exception: pass
         time.sleep(1.5)
-done = {}
+done, found = {}, {}
+USX = ("NASDAQ", "NYSE", "AMEX")
 for full in syms:
     ex, s = full.split(":", 1)
     d = hist(s, ex)
+    if d is None and ex in USX:   # الرمز قد يكون في بورصة أمريكية أخرى
+        for alt in USX:
+            if alt != ex and (d := hist(s, alt)) is not None: ex = alt; break
     if d is None: done[full] = "no data"; continue
+    if ex in USX: found[s] = ex
     d.index = d.index.normalize()
     c, v = d["close"], d["volume"]
     for k in (9, 20, 21, 50, 150, 200): d[f"sma{k}"] = c.rolling(k).mean()
@@ -30,9 +35,9 @@ for full in syms:
     for k in (10, 30):
         d[f"sma{k}w"] = w.rolling(k).mean().reindex(d.index, method="ffill")
     d = d.drop(columns=[x for x in ("symbol",) if x in d.columns]).tail(300).round(4)
-    d.to_csv(os.path.join(OUT, f"{ex}_{s}.csv"), index_label="date"); done[full] = str(d.index[-1].date())
+    d.to_csv(os.path.join(OUT, f"{'US' if ex in USX else ex}_{s}.csv"), index_label="date"); done[full] = str(d.index[-1].date())
     time.sleep(0.3)
-us = [x for x in syms if x.split(":")[0] in ("NASDAQ", "NYSE", "AMEX")]
+us = [f"{ex}:{s}" for s, ex in found.items()]
 fund = {}
 if us:
     FC = ["name", "sector", "industry", "beta_1_year", "market_cap_basic", "total_revenue_yoy_growth_fq", "earnings_release_next_date",
