@@ -97,45 +97,19 @@ def breadth(rows):
             "upYear": sum(gt(r["Perf.Y"], 0) for r in m), "yr20": sum(gt(r["Perf.Y"], 20) for r in m)}
 
 
-def swings(bars):
-    """قاع = أدنى من الشمعة قبله وبعده؛ قمة كذلك. المتتاليان من نفس النوع: يبقى الأشد.
-    المقابل يُحسب فقط إذا جاء بعد أكثر من 5 شموع من السابق. يعيد [(نوع, فهرس, قيمة)]."""
-    out = []
-    for i in range(1, len(bars) - 1):
-        for kind, key, better in (("L", "low", lambda a, b: a < b), ("H", "high", lambda a, b: a > b)):
-            v = bars[i][key]
-            if not (better(v, bars[i - 1][key]) and better(v, bars[i + 1][key])):
-                continue
-            if out and out[-1][0] == kind:
-                if better(v, out[-1][2]):
-                    out[-1] = (kind, i, v)
-            elif not out or i - out[-1][1] > 5:
-                out.append((kind, i, v))
-    return out
-
-
-def structure_label(last_low, prev_low, last_high, close):
-    if gt(last_low, prev_low) and gt(close, last_high):
-        return "قيعان صاعدة وتجاوز آخر قمة (تحسّن)"
-    if gt(last_low, prev_low):
-        return "قيعان صاعدة بلا تأكيد"
-    return "قيعان هابطة (لا تحسّن)"
+# قرار المستخدم 2026-12-03: حُذف حساب الهيكل الآلي (قاعدة "أكثر من 5 شموع" رقم من المساعد).
+# أبو خالد يحكم على البنية بالنظر: "هل تحسّنت البنية… راقب التغيرات المستمرة، ولا تركز فقط على ارتفاع قوي ومفاجئ واحد…
+# إشارة قوية: تصحيح الأسعار يتم إصلاحه، وتبدأ القيعان بالارتفاع تدريجياً… إشارة ضعيفة: ارتدّ السعر قليلاً ثم عاد للهبوط
+# مرة أخرى، والقيعان تستمر في الانخفاض تدريجياً" (صورته). المهمة اليومية تقرأ الهيكل من الشارت بالعين.
 
 
 def tasi_row(tasi, rows, bars):
-    sw = swings(bars)
-    lows = [v for k, _, v in sw if k == "L"]
-    highs = [v for k, _, v in sw if k == "H"]
-    last_low = round(lows[-1]) if lows else None
-    prev_low = round(lows[-2]) if len(lows) > 1 else None
-    last_high = round(highs[-1]) if highs else None
     c = tasi["close"]
     return {"sym": "TASI", "name": "تاسي", "group": "السوق", "close": c, "chg": r1(tasi["change"]),
             "sma20": tasi["SMA20"], "sma50": tasi["SMA50"], "sma200": tasi["SMA200"],
             "perf1m": r1(tasi["Perf.1M"]), "perf3m": r1(tasi["Perf.3M"]), "perfY": r1(tasi["Perf.Y"]),
             **breadth(rows),  # above50/above200 في صف تاسي = عدد الأسهم فوق المتوسط (اتساع السوق)
-            "structure": structure_label(last_low, prev_low, last_high, c),
-            "lastLow": last_low, "prevLow": prev_low, "lastHigh": last_high,
+            "structure": "بالنظر", "lastLow": None, "prevLow": None, "lastHigh": None,  # تقرؤها المهمة اليومية من الشارت
             "above_10630": gt(c, TASI_LEVEL), "cond_market": "نعم" if gt(c, tasi["SMA50"]) else "لا",
             "status": None, "next": None}
 
