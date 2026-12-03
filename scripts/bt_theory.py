@@ -48,6 +48,7 @@ for mk, (hd, idx, meta) in CFG.items():
         for n in (9, 20, 21, 50, 150, 200): d[f"m{n}"] = c.rolling(n).mean()
         d["ok"] = ((c / c.shift(250) - 1 > .20) & (c > d.m150) & (c > d.m200) & (c > d.m20)
                    & (c / c.shift(21) - t / t.shift(21) > 0) & (c / c.shift(63) - t / t.shift(63) > 0))
+        d["rs_ok"] = (c / c.shift(21) - t / t.shift(21) > 0) & (c / c.shift(63) - t / t.shift(63) > 0)
         d["rs3"] = (c / c.shift(63) - t / t.shift(63)) * 100
         d["w"] = (c / c.shift(5) - 1) * 100
         d["yr"] = c / c.shift(250) - 1
@@ -61,7 +62,7 @@ for mk, (hd, idx, meta) in CFG.items():
         d["sec"] = (M.get(s) or {}).get("sector")
         D[s] = d
     days = [x for i, x in enumerate(T.index) if i >= 300 and i % 5 == 0 and i < len(T) - 5]
-    rows = {k: [] for k in ("all", "v1", "v2_core", "v2_top")}
+    rows = {k: [] for k in ("all", "v1", "v2_core", "v2_top", "v2b_core")}
     per_date = []
     for day in days:
         snap = pd.DataFrame({s: d.loc[day] for s, d in D.items() if day in d.index}).T
@@ -77,8 +78,10 @@ for mk, (hd, idx, meta) in CFG.items():
         v1 = f.sort_values(["near", "sb", "kiss", "rs3"], ascending=[False, False, False, False]).head(15)
         core = f[(f.ft == True) & f.near]
         v2 = f[f.near].sort_values(["ft", "sb", "f52"], ascending=[False, False, False]).head(15)
+        # v2b: بلا شرط المرحلة الثانية ("حتى وإن كانت ليست في المرحلة 2"، 18752)، مع القوة النسبية واللمس الأول وعدم الامتداد
+        v2b = snap[(snap.rs_ok == True) & (snap.ft == True) & (snap.ext < 7)]
         mkt_up = bool(T.close[day] > T.sma50[day])
-        for k, g in (("all", f), ("v1", v1), ("v2_core", core), ("v2_top", v2)):
+        for k, g in (("all", f), ("v1", v1), ("v2_core", core), ("v2_top", v2), ("v2b_core", v2b)):
             for s, r in g.iterrows():
                 rows[k].append({"date": str(day.date()), "sym": s, "mkt_up": mkt_up, **{f"r{h}": r[f"r{h}"] for h in H}, **{f"x{h}": r[f"x{h}"] for h in H}})
         per_date.append({"date": str(day.date()), "mkt_up": mkt_up, "passed": len(f), "core": len(core), "best_sector": best})
@@ -116,6 +119,8 @@ for mk, (hd, idx, meta) in CFG.items():
         if pd.notna(r.x20) or pd.notna(r.x5):
             rows.setdefault("lecturer", []).append({"date": m["date"], "sym": s, "mkt_up": bool(T.close.asof(t) > T.sma50.asof(t)),
                                                     **{f"r{h}": r[f"r{h}"] for h in H}, **{f"x{h}": r[f"x{h}"] for h in H}})
+        hit["in_v2b_core"] = hit.get("in_v2b_core", 0) + int(bool(r.rs_ok) and bool(r.ft) and r.ext < 7)
+        hit["rs_ok"] = hit.get("rs_ok", 0) + int(bool(r.rs_ok))
         if r.ok == True:
             hit["in_filter"] += 1
             hit["in_v2_core"] += int(bool(r.ft) and r.ext < 7)
