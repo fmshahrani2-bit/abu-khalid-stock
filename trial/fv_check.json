@@ -1,0 +1,13 @@
+{
+ "last_check": "2026-12-05",
+ "card_date": "2026-12-03",
+ "card_session": "2026-12-02",
+ "latest_us_session": "2026-12-04",
+ "filled": 0,
+ "total": 121,
+ "spx_fv_best_sector": null,
+ "spx_fv_best_industry": null,
+ "ok": false,
+ "reason": "stale card: newest project card us_card_2026-12-03 covers the 2026-12-02 session; no card for 2026-12-03 or 2026-12-04 sessions; no fv_ fields in any row",
+ "reported_ok_once": false
+}
