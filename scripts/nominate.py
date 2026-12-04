@@ -72,7 +72,7 @@ for m, c in MK.items():
                               "ev_ebitda_fwd": r1(x["enterprise_value_ebitda_fwd"]), "ps_fwd": r1(x["price_sales_fwd"]), "debt_fy": x["total_debt_estimate_fy"]},
                       "why": "، ".join(why)})
     # ترتيب القطاع بوسيط TradingView أُلغي (قرار 2026-12-04): طريقته صفحة FINVIZ، وتأتي من البطاقة الأمريكية وdata/sa_sectors.json.
-    picks.sort(key=lambda p: -(p["from52h"] if p["from52h"] is not None else -999))   # الأقرب لقمة السنة أولاً (مستند الترتيب المعتمد 2026-11-22)
+    picks.sort(key=lambda p: p["sym"])   # بلا ترتيب من المساعد (قرار 2026-12-04 "ثبت كلام ابو خالد فقط"): ترتيبه هو أفضل قطاع ثم صناعة من FINVIZ ثم الأقل تصحيحاً (S36)، ولا يتوفر هنا
     result["markets"][m] = {"index": {"close": idx["close"], "above50": idx["close"] > idx["SMA50"]},
                             "passed": len(picks), "top": picks}   # كل المجتازين بلا حد عددي
 
@@ -121,7 +121,6 @@ try:
         for p in result["markets"][m]["top"]:
             ch = p["eye"].get("checks", {})
             p["state"] = "قريب من متوسطاته" if ch.get("غير ممتد عن متوسط 9 (< 7%)") else "قوي لكن ممتد — ينتظر قاعدة جديدة"  # حد الامتداد من S34
-        result["markets"][m]["top"].sort(key=lambda p: (p["state"] != "قريب من متوسطاته", -(p["from52h"] if p["from52h"] is not None else -999)))
 except Exception as ex:
     print("eye err", ex)
 
