@@ -19,10 +19,12 @@ jobs:
       - run: python scripts/picks_features.py
       - run: python scripts/nominate.py
         continue-on-error: true
+      - run: python scripts/nominate_v1.py   # النسخة القديمة للمقارنة فقط (شرط المستخدم 2026-12-04)
+        continue-on-error: true
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add picks nominate
+          git add picks nominate nominate_v1
           git diff --cached --quiet && exit 0
           git commit -m "picks: $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
