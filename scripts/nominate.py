@@ -76,6 +76,37 @@ for m, c in MK.items():
     result["markets"][m] = {"index": {"close": idx["close"], "above50": idx["close"] > idx["SMA50"]},
                             "passed": len(picks), "top": picks}   # كل المجتازين بلا حد عددي
 
+# --- النسخة 2 (المرحلتان 2–4 من مقترح 2026-12-04، "اعمل على ماتفقنا عليه"): القطاع ثم الصناعة من FINVIZ كما يفعل هو (S16 41:38، S24 03:38).
+# المصدر: us/card.json (حقول FINVIZ تقرؤها مهمة الجهاز في المتصفح، وتنسخها مهمة التجربة إلى المستودع). لا جدول مقابلة ولا حساب من المساعد.
+# لكل سهم حالة: متاح / القطاع فقط / غير متاح، ولا يُستبعد سهم لنقص البيانات.
+try:
+    CARD = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
+except Exception:
+    CARD = {"date": None, "rows": []}
+FV = {r["sym"]: r for r in CARD.get("rows", []) if r.get("fv_sector") or r.get("fv_industry")}
+for m in result["markets"]:
+    for p in result["markets"][m]["top"]:
+        f = FV.get(p["sym"]) if m == "us" else None
+        if f and f.get("fv_industry"):
+            p["fv_status"] = "متاح"
+        elif f and f.get("fv_sector"):
+            p["fv_status"] = "القطاع فقط"
+        else:
+            p["fv_status"] = "غير متاح" if m == "us" else "غير متاح (قطاع تداول الرسمي لا يُقرأ هنا)"
+        for k in ("fv_sector", "fv_sector_rank", "fv_industry", "fv_industry_rank"):
+            p[k] = f.get(k) if f else None
+us_top = result["markets"]["us"]["top"]
+# أفضل قطاع هذا الأسبوع ثم أفضل صناعة فيه أولاً (تسلسله)، والباقي كما هو (أبجدي) بلا ترتيب من المساعد
+best = [p for p in us_top if p.get("fv_sector_rank") == 1]
+best.sort(key=lambda p: (p.get("fv_industry_rank") is None, p.get("fv_industry_rank") or 0, p["sym"]))
+rest = [p for p in us_top if p.get("fv_sector_rank") != 1]
+result["markets"]["us"]["top"] = best + rest
+result["markets"]["us"]["finviz"] = {"card_date": CARD.get("date"), "best_sector": best[0]["fv_sector"] if best else None,
+                                     "in_best_sector": len(best),
+                                     "status_counts": {s: sum(p["fv_status"] == s for p in us_top) for s in ("متاح", "القطاع فقط", "غير متاح")}}
+result["version"] = 2
+result["measure_start"] = "2026-12-05"   # بدء قياس التقاط الأذكار الجديدة بالنسخة 2؛ النسخة 1 في nominate_v1/ للمقارنة
+
 # --- فحص العين (S80، بطلب المستخدم 2026-11-18 "ابغى انت تتعود"): تقريب رقمي لنظرات الكورس على الشارت اليومي.
 # كل بند مأخوذ من نص في الدروس؛ الحدود الرقمية هنا اختيار آلي للتقريب (الكورس يقول "بالنظر") ومعلنة.
 def eye(sym_full, idx_df):
