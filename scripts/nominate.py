@@ -16,7 +16,7 @@ OUT = os.path.join(ROOT, "nominate")
 os.makedirs(OUT, exist_ok=True)
 COLS = ["name", "description", "close", "low", "Perf.W", "Perf.1M", "Perf.3M", "Perf.Y", "SMA20", "SMA50", "SMA200", "SMA30|1W",
         "price_52_week_high", "volume", "average_volume_30d_calc", "total_revenue_yoy_growth_fq",
-        "earnings_per_share_diluted_yoy_growth_fq", "gross_margin_fq", "sector", "earnings_release_next_date", "market_cap_basic",
+        "earnings_per_share_diluted_yoy_growth_fq", "gross_margin_ttm", "sector", "earnings_release_next_date", "market_cap_basic",
         # أعمدة جدول أبو خالد (صور القناة 2905–2906، استُخرجت بالمطابقة، S78): توقعات المحللين
         "earnings_per_share_forecast_next_fy", "revenue_forecast_next_fy", "net_income_estimate_ntm", "free_cash_flow_estimate_ntm",
         "price_earnings_fwd", "enterprise_value_ebitda_fwd", "price_sales_fwd", "total_debt_estimate_fy", "total_revenue_ttm"]
@@ -56,7 +56,7 @@ for m, c in MK.items():
         if k50: why.append("قبلة متوسط 50 (معلومة)")
         elif k20: why.append("قبلة متوسط 20 (معلومة)")
         why.append(f"أقوى من المؤشر (+{rs1:.0f} شهر، +{rs3:.0f} ثلاثة أشهر)")
-        sg, eg, gm = x["total_revenue_yoy_growth_fq"], x["earnings_per_share_diluted_yoy_growth_fq"], x["gross_margin_fq"]
+        sg, eg, gm = x["total_revenue_yoy_growth_fq"], x["earnings_per_share_diluted_yoy_growth_fq"], x["gross_margin_ttm"]
         # شروطه الثلاثة (S16 14:52–15:53): تُعرض كما هي بلا تصنيف من المساعد
         fin = "، ".join([("المبيعات ≥ 25% ✓" if (sg is not None and sg >= 25) else ("المبيعات < 25%" if sg is not None else "المبيعات غير متوفرة")),
                          ("الربحية ≥ 25% ✓" if (eg is not None and eg >= 25) else ("الربحية < 25%" if eg is not None else "الربحية غير متوفرة")),
