@@ -1006,5 +1006,61 @@
   "date": "2026-12-02",
   "words": "للمتابعة",
   "source": "القروب 19116 (S92)"
+ },
+ {
+  "sym": "IBB",
+  "market": "us",
+  "date": "2026-12-02",
+  "words": "IBB اختراق ممتاز",
+  "source": "القروب 19118 (S94)"
+ },
+ {
+  "sym": "OKTA",
+  "market": "us",
+  "date": "2026-12-02",
+  "words": "شيك اوت رائع",
+  "source": "القروب 19121 (S94)"
+ },
+ {
+  "sym": "NVDA",
+  "market": "us",
+  "date": "2026-12-02",
+  "words": "للمتابعة ع استحياء",
+  "source": "القروب 19125 (S94)؛ و19134: رئيس الشركة أمام الكونجرس غداً"
+ },
+ {
+  "sym": "ETON",
+  "market": "us",
+  "date": "2026-12-03",
+  "words": "$ETON $CBLL $ALRM $GILD $ALKS للمتابعة",
+  "source": "القروب 19142 (S94)"
+ },
+ {
+  "sym": "CBLL",
+  "market": "us",
+  "date": "2026-12-03",
+  "words": "$ETON $CBLL $ALRM $GILD $ALKS للمتابعة",
+  "source": "القروب 19142 (S94)"
+ },
+ {
+  "sym": "ALRM",
+  "market": "us",
+  "date": "2026-12-03",
+  "words": "$ETON $CBLL $ALRM $GILD $ALKS للمتابعة",
+  "source": "القروب 19142 (S94)"
+ },
+ {
+  "sym": "GILD",
+  "market": "us",
+  "date": "2026-12-03",
+  "words": "$ETON $CBLL $ALRM $GILD $ALKS للمتابعة",
+  "source": "القروب 19142 (S94)"
+ },
+ {
+  "sym": "ALKS",
+  "market": "us",
+  "date": "2026-12-03",
+  "words": "$ETON $CBLL $ALRM $GILD $ALKS للمتابعة",
+  "source": "القروب 19142 (S94)"
  }
 ]
