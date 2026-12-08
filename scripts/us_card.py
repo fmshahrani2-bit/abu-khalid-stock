@@ -16,7 +16,7 @@
 - "اقتراب": الإغلاق تحت نقطة الدخول بفارق 2% أو أقل (الرقم الإرشادي "2% from trigger" في نص المهمة السعودية، قرار المستخدم 2026-11-14).
 - "لا شكل" لسهم جديد: قمة النطاق = أعلى قمة في آخر 20 جلسة + 0.01، والوقف = آخر قاع محوري تحت الإغلاق − 0.01.
 - المستبعد (سعر شبه متجمد/استحواذ) لا يُحدَّد آلياً: يبقى قرار العين في مراجعة Claude.
-الصفوف القريبة من الدخول (اقتراب / تحقق شرط الدخول) تُعلَّم needs_eye=true لتراجعها مهمة Claude بالعين قبل أي اعتماد.
+تُعلَّم needs_eye=true لتراجعها مهمة Claude بالعين قبل أي اعتماد: الصفوف القريبة من الدخول (اقتراب / تحقق / ضمن 2% تحته أو 3% فوقه)، وكل صف رأت فيه العين السابقة VCP أو شيك أوت ولم يره الكاشف.
 
 المخرج: cards_us/<التاريخ>.json (التاريخ = يوم التشغيل بتوقيت الرياض، كتسمية بطاقة اللابتوب) وcards_us/<التاريخ>_meta.json.
 الاستعمال: python scripts/us_card.py [YYYY-MM-DD]
@@ -177,7 +177,12 @@ def build_row(r, grp, prev, d1, wk, mo, spx_ok, today, mention=None):
                cond_trigger="نعم" if cond_trigger else "لا", cond_rr="نعم" if cond_rr else "لا",
                status=status, shape=shape, levels_src=src, prevHigh=prev_high,
                next=head + "؛ " + "؛ ".join(miss),
-               needs_eye=status in ("اقتراب", "تحقق شرط الدخول"))
+               needs_eye=bool(status in ("اقتراب", "تحقق شرط الدخول")
+                              or (prev and prev.get("shape") in ("VCP", "شيك أوت") and shape not in ("VCP", "شيك أوت"))
+                              or (trig and trig * (1 - NEAR) <= c <= trig * 1.03)),
+               eye_reason="؛ ".join(x for x in (
+                   "قريب من الدخول أو محقق له" if status in ("اقتراب", "تحقق شرط الدخول") or (trig and trig * (1 - NEAR) <= c <= trig * 1.03) else "",
+                   f"العين السابقة رأت {prev.get('shape')} والكاشف لم يره" if (prev and prev.get("shape") in ("VCP", "شيك أوت") and shape not in ("VCP", "شيك أوت")) else "") if x))
     return row
 
 
