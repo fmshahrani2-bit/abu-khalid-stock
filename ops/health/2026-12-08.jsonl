@@ -1,2 +1,4 @@
 {"at": "2026-12-08T16:45:00Z", "task": "dispatcher", "branch": "C", "step": "test-C", "ok": true, "detail": "intraday_us_loop run 48109465352 already in_progress (created 16:43Z); no dispatch to avoid duplicate"}
 {"at": "2026-12-08T16:47:46Z", "task": "dispatcher", "branch": "B", "step": "test-B check_fresh", "ok": true, "detail": "fresh (no dispatch): check_fresh.py 2026-12-08 exit 0, 8/8 checks ok"}
+{"at": "2026-12-08T16:51:04Z", "task": "dispatcher", "branch": "A", "step": "test-A-A1-sync", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-08 equals repo sa/card.json date 2026-12-08 (laptop source)"}
+{"at": "2026-12-08T16:51:04Z", "task": "dispatcher", "branch": "A", "step": "test-A-A2-dispatch", "ok": true, "detail": "no intraday_loop run in progress today; dispatched once, run 48110848873 in_progress"}
