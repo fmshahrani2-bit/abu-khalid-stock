@@ -12,7 +12,9 @@ a = next((i for i in S["items"] if i["sym"] == "6015"), None)
 if a:
     c = a["close"]
     if c <= 2.46: lines.append("⚠️ أمريكانا عند الوقف 2.46 أو تحته")
-    elif c > 2.80: lines.append("أمريكانا أغلقت فوق 2.80: موعد رفع الوقف إلى 2.60 حسب الخطة")
+    elif c > 3.13: lines.append("أمريكانا أغلقت فوق 3.13: حسب الخطة يُرفع الوقف تحت آخر قاع يومي أعلى (قرار 2026-11-18)")
+    elif c >= 2.88: lines.append("أمريكانا أغلقت عند 2.88 أو فوقها (2R): حسب الخطة يُرفع الوقف إلى التعادل 2.60 (قرار 2026-12-02، بدل خطوة 2.80 الملغاة)")
     elif c > 2.67: lines.append("أمريكانا أغلقت فوق 2.67 (بداية اختراق)")
 if S["errors"]: lines.append("أخطاء: " + "; ".join(S["errors"])[:300])
-requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat, "text": "\n".join(lines)}, timeout=30)
+r = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat, "text": "\n".join(lines)}, timeout=30)
+print("telegram:", r.status_code, r.json().get("result", {}).get("message_id") if r.ok else r.text[:200])
