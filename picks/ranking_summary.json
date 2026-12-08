@@ -1,61 +1,50 @@
 {
- "date": "2026-12-03",
- "note": "تشغيل مهمة اختيارات المحاضر (الخميس)؛ القطاع احتياطي من حساب المستودع (FINVIZ وتداول لم تُفتحا)",
+ "date": "2026-12-08",
+ "note": "تشغيل مهمة اختيارات المحاضر؛ القطاع احتياطي من حساب المستودع (FINVIZ لم تُفتح)، والسعودي [تقريب] من مؤشرات تداول",
  "data": {
-  "us_close": "2026-12-03 أثناء الجلسة (نحو 09:53 نيويورك)",
-  "sa_close": "2026-12-03",
-  "computed": "2026-12-03 14:53 UTC"
+  "us_close": "2026-12-08 أثناء الجلسة (نحو 09:52 نيويورك)",
+  "sa_close": "2026-12-08",
+  "computed": "2026-12-08 14:52 UTC"
  },
  "sa": {
   "passing": [
    "8200",
    "6015"
   ],
-  "partial": [
-   "2381"
-  ]
+  "partial": []
  },
  "us": {
   "passing": [
-   "ANET",
    "NTSK",
    "FROG",
-   "CRWD",
    "U",
+   "CRWD",
    "PLTR",
-   "FIGS"
+   "SEZL",
+   "RBRK",
+   "CDNA",
+   "FIGS",
+   "FRO",
+   "ANET"
   ],
   "partial": [
-   "ACHC",
-   "AMGN",
-   "BAH",
+   "APP",
    "BTSG",
-   "CRVL",
+   "CBLL",
    "CVLT",
-   "DIS",
-   "DOCU",
-   "DUK",
-   "GEO",
-   "GILD",
+   "EVER",
    "GTLB",
    "KNSA",
    "KYMR",
-   "MHK",
+   "MOD",
    "MRNA",
    "NET",
+   "NTRA",
    "OKTA",
    "PANW",
    "RYTM",
-   "SAIC",
-   "SEZL",
-   "SG",
-   "SIRI",
    "TENB",
-   "TGTX",
-   "TLN",
-   "TSLA",
-   "XMTR",
-   "XNCR"
+   "TLN"
   ]
  }
 }
