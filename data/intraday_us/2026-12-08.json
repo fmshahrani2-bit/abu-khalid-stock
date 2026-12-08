@@ -3,7 +3,8 @@
   "ARXS|stop": "17:30",
   "PURR|stop": "17:30",
   "CVLT|trigger": "19:43",
-  "PNR|stop": "19:43"
+  "PNR|stop": "19:43",
+  "NX|stop": "20:30"
  },
  "runs": [
   "17:30",
@@ -11,7 +12,8 @@
   "19:43",
   "19:45",
   "20:00",
-  "20:15"
+  "20:15",
+  "20:30"
  ],
  "issue": 8,
  "guard": {
@@ -20,5 +22,19 @@
    "fresh": false,
    "last_session": "2026-12-07"
   }
- }
+ },
+ "delivery": [
+  {
+   "at": "2026-12-08T17:30:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7525304270"
+  },
+  {
+   "at": "2026-12-08T17:30:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 45"
+  }
+ ]
 }
