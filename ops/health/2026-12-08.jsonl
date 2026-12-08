@@ -1,0 +1,1 @@
+{"at": "2026-12-08T16:45:00Z", "task": "dispatcher", "branch": "C", "step": "test-C", "ok": true, "detail": "intraday_us_loop run 48109465352 already in_progress (created 16:43Z); no dispatch to avoid duplicate"}
