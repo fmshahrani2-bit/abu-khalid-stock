@@ -1,11 +1,14 @@
 {
  "sent": {
   "ARXS|stop": "17:30",
-  "PURR|stop": "17:30"
+  "PURR|stop": "17:30",
+  "CVLT|trigger": "19:43",
+  "PNR|stop": "19:43"
  },
  "runs": [
   "17:30",
-  "17:45"
+  "17:45",
+  "19:43"
  ],
  "issue": 8
 }
