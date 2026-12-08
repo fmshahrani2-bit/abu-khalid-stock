@@ -16,7 +16,7 @@ day = ny.strftime("%Y-%m-%d")
 SD = os.path.join(ROOT, "data", "intraday_us"); os.makedirs(SD, exist_ok=True)
 SF = os.path.join(SD, f"{day}.json")
 state = json.load(open(SF, encoding="utf-8")) if os.path.exists(SF) else {"sent": {}, "runs": []}
-if TEST: state = {"sent": {}, "runs": [], "issue": state.get("issue")}; SF = os.devnull   # تجربة: تعرض كل التنبيهات الحالية ولا تحفظ
+if TEST: state = {"sent": {}, "runs": [], "issue": state.get("issue")}; SF = os.path.join(SD, f"{day}_test.json")   # تجربة: رسالة اختبار واحدة، ويُحفظ سجل تسليمها في ملف منفصل
 
 SCAN = "https://scanner.tradingview.com/america/scan"
 def post(body):
@@ -33,6 +33,14 @@ spx = dict(zip(["close", "SMA50", "Perf.1M", "Perf.3M"], post({"symbols": {"tick
 
 CJ = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
 card = {r["sym"]: r for r in CJ["rows"]}
+# حارس التنبيهات (2026-12-08): حداثة البطاقة، وصحة كل مستوى، وسجل التسليم
+import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import alert_guard as G
+FR = G.card_freshness(CJ.get("date"), "us", ny.date())
+_wl, _wd = G.last_written(os.path.join(ROOT, "us", "card_history.jsonl"))
+WRITTEN = _wl if _wd == CJ.get("date") else G.written_levels_from(CJ)
+state.setdefault("guard", {})["card"] = {k: FR.get(k) for k in ("card_date", "fresh", "last_session")}
+print("بطاقة المستويات:", FR)
 # أسعار أسهم البطاقة التي قد لا تمر بفلتر الماسح (مثل أسهم ذكرها المحاضر وعائد سنتها أقل)
 miss = [s for s in card if s not in {r["name"] for r in rows}]
 if miss:
@@ -74,16 +82,20 @@ for r in rows:
     rv = r.get("relative_volume_intraday|5")
     pc = c / (1 + (r["change"] or 0) / 100)          # إغلاق أمس
     cr = card.get(s)
+    ok_lv, why = G.validate(s, cr, c, WRITTEN) if (cr and cr.get("trigger")) else (True, "")
+    if cr and cr.get("trigger") and not ok_lv:
+        alert(s, "badlevel", "bad", line(s, round(c, 2), extra=why)); cr = None
     if cr and cr.get("group") in ("ذكره المحاضر", "مرشح") and cr.get("trigger"):
         nm = f"{s} ⭐" if cr["group"] == "ذكره المحاضر" or s in LECT else s
         t, st = cr["trigger"], cr.get("stop")
+        old = "" if FR["fresh"] else f"مستوى قديم من {FR['card_date']}"
         shape = cr.get("shape") or shapes.get(s, {}).get("shape")   # من مهمة الأمريكي اليومية، وإلا الكشف السحابي
         has_shape = shape in ("VCP", "شيك أوت")
         if c > t >= pc and has_shape:                  # عبر الدخول اليوم فقط، وفي سهم له شكل من الكورس
             tag = shape
-            alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r)) if x)))
+            alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r), old) if x)))
         if st and c < st <= pc and cr.get("status") != "أُبطلت الفرضية":
-            alert(s, "stop", "stop", line(nm, round(c, 2), stop=st))
+            alert(s, "stop", "stop", line(nm, round(c, 2), stop=st, extra=old))
     sh = shapes.get(s)
     if sh and sh.get("pivot") and not (cr and cr.get("trigger") and cr.get("shape")):
         pv, st = sh["pivot"], sh["stop"]
@@ -92,14 +104,19 @@ for r in rows:
                          line(f"{s} ⭐" if (cr and cr.get("group") == "ذكره المحاضر") or s in LECT else s, round(c, 2), round(pv, 2), round(st, 2), rv,
                               " — ".join(x for x in (f"{sh['shape']}: {sh['note']}", earn(r)) if x))))
 for rv, s, sec, t in sorted(hits, reverse=True)[:12]: alert(s, "vcp", sec, t)
-if TEST: msgs.append(("plan", "✅ رسالة تجربة: فحص السوق الأمريكي يعمل"))
+if TEST:   # رسالة اختبار واحدة فقط (لا تكرار لتنبيهات اليوم)، فيها حالة حارس المستويات
+    nbad = sum(1 for k, _ in msgs if k == "bad")
+    msgs = [("plan", f"✅ رسالة تجربة: فحص السوق الأمريكي يعمل. بطاقة المستويات {FR['card_date']} " + ("حديثة" if FR["fresh"] else "ليست محدثة") + f"، والمستويات المرفوضة {nbad}.")]
 
 state["runs"].append(ry.strftime("%H:%M"))
 json.dump(state, open(SF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{ry:%H:%M} الرياض ({ny:%H:%M} نيويورك) | {len(rows)} سهماً | SPX {spx['close']} | تنبيهات جديدة: {len(msgs)}")
 if not msgs: raise SystemExit(0)
-text = build(f"🇺🇸 تنبيهات السوق الأمريكي — {ry:%H:%M} الرياض", msgs, serve, "S&P 500") + "\n\u200f⭐ = سهم ذكره أبو خالد للمتابعة."
+_lvl_used = any(k in ("ready", "chase", "stop") for k, _ in msgs)
+text = build(f"🇺🇸 تنبيهات السوق الأمريكي — {ry:%H:%M} الرياض", msgs, serve, "S&P 500",
+             warn=FR["label"] if _lvl_used else "") + "\n\u200f⭐ = سهم ذكره أبو خالد للمتابعة."
 print(text)
+_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 gh_tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
 if gh_tok and repo:
@@ -111,11 +128,27 @@ if gh_tok and repo:
         num = ex[0]["number"] if ex else requests.post(f"{api}/issues", headers=H, json={"title": title, "labels": ["alerts-us"], "assignees": [repo.split("/")[0]],
               "body": "تنبيهات آلية من فحص السوق الأمريكي أثناء الجلسة. إشارات أولية، ليست توصية ولا حكم العين."}, timeout=30).json()["number"]
         state["issue"] = num; json.dump(state, open(SF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("github comment:", requests.post(f"{api}/issues/{num}/comments", headers=H, json={"body": text}, timeout=30).status_code)
+    try:
+        gr = requests.post(f"{api}/issues/{num}/comments", headers=H, json={"body": text}, timeout=30)
+        G.record_delivery(state, "github", gr.status_code == 201, f"HTTP {gr.status_code} comment {gr.json().get('id') if gr.ok else gr.text[:120]}", _at)
+        print("github comment:", gr.status_code)
+    except Exception as e:
+        G.record_delivery(state, "github", False, f"error {e}", _at)
+else:
+    G.record_delivery(state, "github", False, "غير مهيأ (لا GITHUB_TOKEN)", _at)
 
 tok, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
 if tok and chat:
     tok = re.sub(r"\s+", "", tok); tok = tok[3:] if tok.lower().startswith("bot") else tok
     for i in range(0, len(text), 3800):
-        tr = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat.strip(), "text": text[i:i+3800]}, timeout=30)
-        print("telegram:", tr.status_code, tr.json().get("description", "ok"))
+        try:
+            tr = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat.strip(), "text": text[i:i+3800]}, timeout=30)
+            j = tr.json()
+            G.record_delivery(state, "telegram", tr.status_code == 200 and j.get("ok"),
+                              f"HTTP {tr.status_code} message_id {j.get('result', {}).get('message_id')}" if j.get("ok") else f"HTTP {tr.status_code} {j.get('description')}", _at)
+            print("telegram:", tr.status_code, j.get("description", "ok"))
+        except Exception as e:
+            G.record_delivery(state, "telegram", False, f"error {e}", _at)
+else:
+    G.record_delivery(state, "telegram", False, "غير مهيأ (TELEGRAM_TOKEN أو TELEGRAM_CHAT_ID غير موجود في أسرار المستودع)", _at)
+json.dump(state, open(SF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

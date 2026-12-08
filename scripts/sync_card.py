@@ -101,6 +101,8 @@ def sync(market, card, date, source, kind, root=ROOT, now=None):
         "prev": {"date": (old or {}).get("date"), "source_kind": (old or {}).get("source_kind") or (infer_kind((old or {}).get("source", "")) if old else None)},
         "changes": diff_rows((old or {}).get("rows"), new["rows"]) if write else [],
     }
+    if write:   # لقطة المستويات المكتوبة: يتحقق منها حارس التنبيهات (سلسلة الحفظ)
+        entry["levels"] = {str(r.get("sym")): [r.get("trigger"), r.get("stop")] for r in new["rows"] if r.get("trigger")}
     os.makedirs(os.path.join(root, market), exist_ok=True)
     if write:
         tmp = dst + ".tmp"

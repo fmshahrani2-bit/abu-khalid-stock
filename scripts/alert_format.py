@@ -8,6 +8,7 @@ SECTIONS = [
     ("stop",  "⚠️ نزل تحت الوقف — إن كنت داخلاً فاخرج"),
     ("vcp",   "🎯 اخترق قمة آخر انكماش (VCP / شيك أوت) — افحص الشارت الآن"),
     ("new",   "➕ دخل الفلترة اليوم — للمراقبة"),
+    ("bad",   "🚫 مستويات مرفوضة من حارس البيانات — لم يُبنَ عليها تنبيه"),
 ]
 
 MARKET = {"m": "us"}   # الكورس: حجم الاختراق 1.5× المتوسط، وفي تاسي "أحياناً" 1.25× (S18-11)
@@ -27,9 +28,9 @@ def line(name, price, trigger=None, stop=None, rv=None, extra=""):
     if extra: parts.append(extra)
     return RLM + "• " + " — ".join(parts)
 
-def build(title, items, market_ok, market_name):
-    """items: list of (section_key, text)."""
-    out = [RLM + title]
+def build(title, items, market_ok, market_name, warn=""):
+    """items: list of (section_key, text). warn: سطر تحذير يظهر أول الرسالة (مثل: المستويات ليست محدثة)."""
+    out = [RLM + title] + ([RLM + warn] if warn else [])
     for key, head in SECTIONS:
         ls = [t for k, t in items if k == key]
         if ls: out += ["", RLM + head] + ls
