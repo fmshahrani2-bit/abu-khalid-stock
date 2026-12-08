@@ -4,46 +4,46 @@
  "markets": {
   "sa": {
    "index": {
-    "close": 10203.12,
+    "close": 10182.37,
     "above50": true
    },
    "sectors_week": {
-    "Distribution Services": 9.83,
-    "Consumer Non-Durables": 8.4,
-    "Utilities": 7.45,
+    "Distribution Services": 12.96,
+    "Utilities": 6.49,
+    "Consumer Non-Durables": 6.36,
     "Commercial Services": 5.63,
-    "Transportation": 4.33,
-    "Producer Manufacturing": 3.83
+    "Transportation": 4.44,
+    "Non-Energy Minerals": 3.42
    },
-   "passed": 10,
+   "passed": 12,
    "top": [
     {
-     "sym": "4280",
-     "name": "Kingdom Holding Co.",
-     "sector": "Finance",
-     "close": 13.1,
-     "rs1m": 6.6,
-     "rs3m": 2.0,
-     "from52h": -17.8,
+     "sym": "2283",
+     "name": "First Milling Co.",
+     "sector": "Process Industries",
+     "close": 60,
+     "rs1m": 3.3,
+     "rs3m": 24.6,
+     "from52h": -2.8,
      "kiss": true,
-     "salesG": 13.3,
-     "epsG": -16.6,
-     "gm": 49.6,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
-     "next_results": "2027-03-31",
+     "salesG": 22.5,
+     "epsG": 13.5,
+     "gm": 42.7,
+     "fin": "مالية تدعمه",
+     "next_results": "2027-03-15",
      "fwd": {
-      "mcap": 49621765594,
-      "eps_fy_next": 0.3,
-      "rev_fy_next": 2465000000,
-      "rev_fwd_growth": -22.9,
+      "mcap": 3321674915,
+      "eps_fy_next": 5.5,
+      "rev_fy_next": 1332000000,
+      "rev_fwd_growth": 1.0,
       "ni_ntm": null,
       "fcf_ntm": null,
       "pe_fwd": null,
       "ev_ebitda_fwd": null,
       "ps_fwd": null,
-      "debt_fy": null
+      "debt_fy": 1355000000
      },
-     "why": "قبلة متوسط 50، أقوى من المؤشر (+7 شهر، +2 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+3 شهر، +25 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -52,8 +52,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 2.4,
-      "ext_9": -1.1,
+      "gap_9_50": 8.0,
+      "ext_9": 0.6,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -66,21 +66,117 @@
      "state": "قريب من متوسطاته"
     },
     {
-     "sym": "1325",
-     "name": "Watani Iron Steel Co",
-     "sector": "Non-Energy Minerals",
-     "close": 3.09,
-     "rs1m": 1.8,
-     "rs3m": 67.6,
-     "from52h": -20.4,
-     "kiss": false,
-     "salesG": 5.6,
-     "epsG": null,
-     "gm": 9.7,
+     "sym": "6015",
+     "name": "Americana Restaurants International PLC",
+     "sector": "Consumer Services",
+     "close": 2.72,
+     "rs1m": 1.2,
+     "rs3m": 17.9,
+     "from52h": -1.1,
+     "kiss": true,
+     "salesG": 13.1,
+     "epsG": 70.3,
+     "gm": 56.0,
      "fin": "مالية متوسطة",
+     "next_results": "2027-02-17",
+     "fwd": {
+      "mcap": 22743808995,
+      "eps_fy_next": 0.1,
+      "rev_fy_next": 10567923210.257181,
+      "rev_fwd_growth": 2.6,
+      "ni_ntm": 1202564520.130822,
+      "fcf_ntm": null,
+      "pe_fwd": 28.7,
+      "ev_ebitda_fwd": 10.6,
+      "ps_fwd": 2.3,
+      "debt_fy": 2629600390.9627457
+     },
+     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+1 شهر، +18 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 5.3,
+      "ext_9": 1.6,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "4280",
+     "name": "Kingdom Holding Co.",
+     "sector": "Finance",
+     "close": 12.95,
+     "rs1m": 5.5,
+     "rs3m": 1.1,
+     "from52h": -18.8,
+     "kiss": true,
+     "salesG": 13.3,
+     "epsG": -16.6,
+     "gm": 49.6,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": "2027-03-31",
+     "fwd": {
+      "mcap": 48547059861,
+      "eps_fy_next": 0.3,
+      "rev_fy_next": 2465000000,
+      "rev_fwd_growth": -22.9,
+      "ni_ntm": null,
+      "fcf_ntm": null,
+      "pe_fwd": null,
+      "ev_ebitda_fwd": null,
+      "ps_fwd": null,
+      "debt_fy": null
+     },
+     "why": "قبلة متوسط 50، أقوى من المؤشر (+6 شهر، +1 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 2.3,
+      "ext_9": -2.1,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "2110",
+     "name": "Saudi Cable Co.",
+     "sector": "Producer Manufacturing",
+     "close": 211,
+     "rs1m": 32.5,
+     "rs3m": 20.6,
+     "from52h": -5.0,
+     "kiss": false,
+     "salesG": -12.9,
+     "epsG": 34.6,
+     "gm": -27.8,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": null,
      "fwd": {
-      "mcap": 561298466,
+      "mcap": 1434674773,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -91,7 +187,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+2 شهر، +68 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+33 شهر، +21 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -100,8 +196,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 3.7,
-      "ext_9": 6.5,
+      "gap_9_50": 11.7,
+      "ext_9": 4.4,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -117,10 +213,10 @@
      "sym": "2083",
      "name": "Power and Water Utility Company for Jubail and Yanbu (Marafiq)",
      "sector": "Utilities",
-     "close": 49.64,
-     "rs1m": 17.4,
-     "rs3m": 17.4,
-     "from52h": 0.0,
+     "close": 49.2,
+     "rs1m": 16.6,
+     "rs3m": 16.6,
+     "from52h": -1.2,
      "kiss": false,
      "salesG": 7.8,
      "epsG": 136.2,
@@ -128,7 +224,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-03",
      "fwd": {
-      "mcap": 12345000267,
+      "mcap": 12284999847,
       "eps_fy_next": 2.5,
       "rev_fy_next": 7587912586,
       "rev_fwd_growth": 3.2,
@@ -148,8 +244,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 9.2,
-      "ext_9": 3.6,
+      "gap_9_50": 9.1,
+      "ext_9": 3.0,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -162,21 +258,21 @@
      "state": "قريب من متوسطاته"
     },
     {
-     "sym": "4144",
-     "name": "Raoom trading Company",
-     "sector": "Process Industries",
-     "close": 80.9,
-     "rs1m": 19.6,
-     "rs3m": 11.3,
-     "from52h": -11.6,
+     "sym": "8300",
+     "name": "Wataniya Insurance Co.",
+     "sector": "Finance",
+     "close": 15.78,
+     "rs1m": 16.7,
+     "rs3m": 12.7,
+     "from52h": -0.4,
      "kiss": false,
-     "salesG": -5.7,
-     "epsG": -313.0,
-     "gm": 23.1,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "salesG": 40.3,
+     "epsG": 14.8,
+     "gm": null,
+     "fin": "مالية تدعمه",
      "next_results": null,
      "fwd": {
-      "mcap": 1128750038,
+      "mcap": 616399994,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -187,7 +283,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+20 شهر، +11 ثلاثة أشهر)",
+     "why": "قرب قمة السنة، أقوى من المؤشر (+17 شهر، +13 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -197,7 +293,7 @@
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
       "gap_9_50": 10.7,
-      "ext_9": -6.3,
+      "ext_9": 6.7,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -213,10 +309,10 @@
      "sym": "4300",
      "name": "Dar Al Arkan Real Estate Development Co.",
      "sector": "Finance",
-     "close": 20.08,
-     "rs1m": 10.4,
-     "rs3m": 10.3,
-     "from52h": -6.2,
+     "close": 20.2,
+     "rs1m": 11.2,
+     "rs3m": 11.1,
+     "from52h": -5.6,
      "kiss": false,
      "salesG": 19.7,
      "epsG": 17.4,
@@ -224,7 +320,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-24",
      "fwd": {
-      "mcap": 21060000000,
+      "mcap": 21686399918,
       "eps_fy_next": 1.0,
       "rev_fy_next": 4760139147,
       "rev_fwd_growth": 4.2,
@@ -235,7 +331,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+10 شهر، +10 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+11 شهر، +11 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -244,8 +340,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 4.4,
-      "ext_9": 2.9,
+      "gap_9_50": 4.5,
+      "ext_9": 3.3,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -261,10 +357,10 @@
      "sym": "4030",
      "name": "National Shipping Co. of Saudi Arabia",
      "sector": "Transportation",
-     "close": 36.62,
-     "rs1m": 3.7,
-     "rs3m": 8.8,
-     "from52h": -7.2,
+     "close": 36.66,
+     "rs1m": 4.0,
+     "rs3m": 9.1,
+     "from52h": -7.1,
      "kiss": false,
      "salesG": 215.7,
      "epsG": 468.5,
@@ -272,7 +368,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-17",
      "fwd": {
-      "mcap": 33111915048.000004,
+      "mcap": 33684082031,
       "eps_fy_next": 17.3,
       "rev_fy_next": 41655666667,
       "rev_fwd_growth": 41.9,
@@ -293,7 +389,55 @@
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
       "gap_9_50": 1.2,
-      "ext_9": 2.6,
+      "ext_9": 2.7,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "4144",
+     "name": "Raoom trading Company",
+     "sector": "Process Industries",
+     "close": 77.65,
+     "rs1m": 14.9,
+     "rs3m": 7.3,
+     "from52h": -15.1,
+     "kiss": false,
+     "salesG": -5.7,
+     "epsG": -313.0,
+     "gm": 23.1,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": null,
+     "fwd": {
+      "mcap": 1003125000,
+      "eps_fy_next": null,
+      "rev_fy_next": null,
+      "rev_fwd_growth": null,
+      "ni_ntm": null,
+      "fcf_ntm": null,
+      "pe_fwd": null,
+      "ev_ebitda_fwd": null,
+      "ps_fwd": null,
+      "debt_fy": null
+     },
+     "why": "أقوى من المؤشر (+15 شهر، +7 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 10.3,
+      "ext_9": -9.4,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -309,10 +453,10 @@
      "sym": "8280",
      "name": "LIVA Insurance Company",
      "sector": "Finance",
-     "close": 14.08,
-     "rs1m": 9.8,
-     "rs3m": 2.5,
-     "from52h": -14.1,
+     "close": 14.02,
+     "rs1m": 9.5,
+     "rs3m": 2.3,
+     "from52h": -14.5,
      "kiss": false,
      "salesG": 60.8,
      "epsG": 56.5,
@@ -320,7 +464,7 @@
      "fin": "مالية تدعمه",
      "next_results": null,
      "fwd": {
-      "mcap": 527599982.99999994,
+      "mcap": 558800011,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -331,7 +475,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+10 شهر، +3 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+10 شهر، +2 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -340,8 +484,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 6.5,
-      "ext_9": 5.6,
+      "gap_9_50": 6.4,
+      "ext_9": 5.0,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -357,10 +501,10 @@
      "sym": "7211",
      "name": "Saudi Azm for Communication and Information Technology Co.",
      "sector": "Technology Services",
-     "close": 32.78,
-     "rs1m": 10.4,
-     "rs3m": 23.4,
-     "from52h": -6.4,
+     "close": 32.12,
+     "rs1m": 8.4,
+     "rs3m": 21.2,
+     "from52h": -8.3,
      "kiss": false,
      "salesG": 30.3,
      "epsG": 31.1,
@@ -368,18 +512,18 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-02",
      "fwd": {
-      "mcap": 1868263358,
+      "mcap": 1895356770,
       "eps_fy_next": 1.2,
       "rev_fy_next": 382900000,
       "rev_fwd_growth": 12.0,
       "ni_ntm": null,
       "fcf_ntm": null,
-      "pe_fwd": 26.2,
+      "pe_fwd": 25.7,
       "ev_ebitda_fwd": null,
-      "ps_fwd": 4.9,
+      "ps_fwd": 5.0,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+10 شهر، +23 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+8 شهر، +21 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -388,8 +532,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 5.3,
-      "ext_9": -1.3,
+      "gap_9_50": 5.2,
+      "ext_9": -2.3,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -405,10 +549,10 @@
      "sym": "8250",
      "name": "Gulf Insurance Group - GIG",
      "sector": "Finance",
-     "close": 30.92,
-     "rs1m": 21.9,
-     "rs3m": 6.3,
-     "from52h": -11.0,
+     "close": 31.64,
+     "rs1m": 25.0,
+     "rs3m": 8.8,
+     "from52h": -8.9,
      "kiss": false,
      "salesG": 26.1,
      "epsG": -5.4,
@@ -416,7 +560,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-03-02",
      "fwd": {
-      "mcap": 1593900032,
+      "mcap": 1611750040,
       "eps_fy_next": 2.0,
       "rev_fy_next": 1678000000,
       "rev_fwd_growth": -15.9,
@@ -427,7 +571,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+22 شهر، +6 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+25 شهر، +9 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -436,8 +580,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 6.2,
-      "ext_9": 2.3,
+      "gap_9_50": 6.5,
+      "ext_9": 4.4,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -448,79 +592,31 @@
       "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
      },
      "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "2110",
-     "name": "Saudi Cable Co.",
-     "sector": "Producer Manufacturing",
-     "close": 218.4,
-     "rs1m": 37.0,
-     "rs3m": 24.3,
-     "from52h": 0.0,
-     "kiss": false,
-     "salesG": -12.9,
-     "epsG": 34.6,
-     "gm": -27.8,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
-     "next_results": null,
-     "fwd": {
-      "mcap": 1348594328,
-      "eps_fy_next": null,
-      "rev_fy_next": null,
-      "rev_fwd_growth": null,
-      "ni_ntm": null,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": null,
-      "ps_fwd": null,
-      "debt_fy": null
-     },
-     "why": "قرب قمة السنة، أقوى من المؤشر (+37 شهر، +24 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 1,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": false
-      },
-      "gap_9_50": 12.1,
-      "ext_9": 8.2,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قوي لكن ممتد — ينتظر قاعدة جديدة"
     }
    ]
   },
   "us": {
    "index": {
-    "close": 7222.54,
+    "close": 7252.27,
     "above50": false
    },
    "sectors_week": {
     "Miscellaneous": 6.88,
-    "Non-Energy Minerals": 5.36,
-    "Communications": 4.24,
-    "Utilities": 3.59,
-    "Technology Services": 3.27,
-    "Transportation": 2.53
+    "Technology Services": 5.11,
+    "Non-Energy Minerals": 3.02,
+    "Commercial Services": 2.98,
+    "Health Services": 2.29,
+    "Communications": 2.22
    },
-   "passed": 434,
+   "passed": 427,
    "top": [
     {
      "sym": "CKX",
      "name": "CKX Lands, Inc.",
      "sector": "Miscellaneous",
      "close": 14.6,
-     "rs1m": 42.8,
-     "rs3m": 40.3,
+     "rs1m": 42.4,
+     "rs3m": 39.2,
      "from52h": -41.0,
      "kiss": true,
      "salesG": -13.7,
@@ -529,7 +625,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": null,
      "fwd": {
-      "mcap": 29975682.03890006,
+      "mcap": 29975684,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -540,7 +636,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+43 شهر، +40 ثلاثة أشهر)، أفضل قطاع هذا الأسبوع",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+42 شهر، +39 ثلاثة أشهر)، أفضل قطاع هذا الأسبوع",
      "sector_strong": true,
      "eye": {
       "score": 1,
@@ -563,13 +659,61 @@
      "state": "قريب من متوسطاته"
     },
     {
+     "sym": "BRZE",
+     "name": "Braze, Inc. Class A",
+     "sector": "Technology Services",
+     "close": 46.655,
+     "rs1m": 3.5,
+     "rs3m": 83.5,
+     "from52h": -0.3,
+     "kiss": true,
+     "salesG": 27.4,
+     "epsG": 0.8,
+     "gm": 66.0,
+     "fin": "مالية تدعمه",
+     "next_results": "2026-12-08",
+     "fwd": {
+      "mcap": 5352224463.220709,
+      "eps_fy_next": 0.6,
+      "rev_fy_next": 912386299,
+      "rev_fwd_growth": 9.4,
+      "ni_ntm": 93256315,
+      "fcf_ntm": 108188728,
+      "pe_fwd": 58.2,
+      "ev_ebitda_fwd": 48.0,
+      "ps_fwd": 5.4,
+      "debt_fy": null
+     },
+     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+4 شهر، +84 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 14.6,
+      "ext_9": 0.2,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
      "sym": "FIGS",
      "name": "FIGS, Inc. Class A",
      "sector": "Consumer Non-Durables",
-     "close": 22,
-     "rs1m": 7.6,
-     "rs3m": 62.0,
-     "from52h": -9.3,
+     "close": 22.02,
+     "rs1m": 7.3,
+     "rs3m": 67.8,
+     "from52h": -9.2,
      "kiss": true,
      "salesG": 28.9,
      "epsG": 277.3,
@@ -577,18 +721,18 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-04",
      "fwd": {
-      "mcap": 3646975910.921348,
+      "mcap": 3650291343.6463633,
       "eps_fy_next": 0.4,
       "rev_fy_next": 778270635,
       "rev_fwd_growth": 3.9,
       "ni_ntm": 80780857,
       "fcf_ntm": 22750000,
       "pe_fwd": 53.9,
-      "ev_ebitda_fwd": 25.6,
-      "ps_fwd": 4.3,
+      "ev_ebitda_fwd": 25.7,
+      "ps_fwd": 4.4,
       "debt_fy": 0
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +62 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+7 شهر، +68 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -598,103 +742,7 @@
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
       "gap_9_50": 12.3,
-      "ext_9": 0.1,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "KIDS",
-     "name": "OrthoPediatrics Corp.",
-     "sector": "Health Technology",
-     "close": 33.11,
-     "rs1m": 7.0,
-     "rs3m": 56.5,
-     "from52h": -5.0,
-     "kiss": true,
-     "salesG": 16.1,
-     "epsG": 27.2,
-     "gm": 65.1,
-     "fin": "مالية تدعمه",
-     "next_results": "2027-03-10",
-     "fwd": {
-      "mcap": 864517947.2313324,
-      "eps_fy_next": -1.2,
-      "rev_fy_next": 271603175,
-      "rev_fwd_growth": 2.8,
-      "ni_ntm": -21418999,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": 29.4,
-      "ps_fwd": 2.9,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+7 شهر، +57 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 19.0,
-      "ext_9": -1.6,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "SRZN",
-     "name": "Surrozen Inc",
-     "sector": "Health Technology",
-     "close": 33.78,
-     "rs1m": 18.5,
-     "rs3m": 56.1,
-     "from52h": -10.7,
-     "kiss": true,
-     "salesG": 192.1,
-     "epsG": -115.0,
-     "gm": 98.0,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
-     "next_results": "2027-03-25",
-     "fwd": {
-      "mcap": 643902959.4997044,
-      "eps_fy_next": -15.6,
-      "rev_fy_next": 10200000,
-      "rev_fwd_growth": -3.1,
-      "ni_ntm": -81247733,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": null,
-      "ps_fwd": 515.1,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+19 شهر، +56 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 11.5,
-      "ext_9": 2.8,
+      "ext_9": -0.2,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -710,10 +758,10 @@
      "sym": "XNCR",
      "name": "Xencor, Inc.",
      "sector": "Health Technology",
-     "close": 38.7,
-     "rs1m": 15.2,
-     "rs3m": 54.7,
-     "from52h": -10.6,
+     "close": 38.16,
+     "rs1m": 13.2,
+     "rs3m": 57.2,
+     "from52h": -11.9,
      "kiss": true,
      "salesG": 33.5,
      "epsG": 10.7,
@@ -721,7 +769,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-24",
      "fwd": {
-      "mcap": 2904035889,
+      "mcap": 2863514554.623256,
       "eps_fy_next": -2.3,
       "rev_fy_next": 196361106,
       "rev_fwd_growth": -2.1,
@@ -729,10 +777,10 @@
       "fcf_ntm": null,
       "pe_fwd": null,
       "ev_ebitda_fwd": null,
-      "ps_fwd": 28.4,
+      "ps_fwd": 28.0,
       "debt_fy": 48400000
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+15 شهر، +55 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+13 شهر، +57 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -741,152 +789,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 27.7,
-      "ext_9": -3.1,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "BRZE",
-     "name": "Braze, Inc. Class A",
-     "sector": "Technology Services",
-     "close": 46.6,
-     "rs1m": 3.8,
-     "rs3m": 54.0,
-     "from52h": -0.4,
-     "kiss": true,
-     "salesG": 27.4,
-     "epsG": 0.8,
-     "gm": 66.0,
-     "fin": "مالية تدعمه",
-     "next_results": "2026-12-08",
-     "fwd": {
-      "mcap": 5345915099.081348,
-      "eps_fy_next": 0.6,
-      "rev_fy_next": 912386299,
-      "rev_fwd_growth": 9.4,
-      "ni_ntm": 93256315,
-      "fcf_ntm": 108188728,
-      "pe_fwd": 58.2,
-      "ev_ebitda_fwd": 47.9,
-      "ps_fwd": 5.4,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+4 شهر، +54 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 15.9,
-      "ext_9": 0.1,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "RGR",
-     "name": "Sturm, Ruger & Company, Inc.",
-     "sector": "Consumer Durables",
-     "close": 51.88,
-     "rs1m": 6.9,
-     "rs3m": 42.4,
-     "from52h": -4.8,
-     "kiss": true,
-     "salesG": 10.6,
-     "epsG": 675.2,
-     "gm": 19.9,
-     "fin": "مالية متوسطة",
-     "next_results": "2027-02-24",
-     "fwd": {
-      "mcap": 828951923.3498338,
-      "eps_fy_next": 1.5,
-      "rev_fy_next": 596026000,
-      "rev_fwd_growth": -0.3,
-      "ni_ntm": 31871000,
-      "fcf_ntm": null,
-      "pe_fwd": 26.5,
-      "ev_ebitda_fwd": 12.1,
-      "ps_fwd": 1.4,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+7 شهر، +42 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 8.5,
-      "ext_9": 0.2,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "SIBN",
-     "name": "SI-BONE, Inc.",
-     "sector": "Health Technology",
-     "close": 24.69,
-     "rs1m": 6.4,
-     "rs3m": 41.7,
-     "from52h": -7.1,
-     "kiss": true,
-     "salesG": 14.0,
-     "epsG": 39.5,
-     "gm": 79.4,
-     "fin": "مالية متوسطة",
-     "next_results": "2027-03-01",
-     "fwd": {
-      "mcap": 1113842111.0784466,
-      "eps_fy_next": -0.3,
-      "rev_fy_next": 232137378,
-      "rev_fwd_growth": 5.2,
-      "ni_ntm": -14926132,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": 50.8,
-      "ps_fwd": 4.3,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+6 شهر، +42 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 13.7,
-      "ext_9": -2.3,
+      "gap_9_50": 26.6,
+      "ext_9": -4.8,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -902,10 +806,10 @@
      "sym": "CBRL",
      "name": "Cracker Barrel Old Country Store, Inc.",
      "sector": "Consumer Services",
-     "close": 73.7,
-     "rs1m": 10.6,
-     "rs3m": 41.1,
-     "from52h": -4.6,
+     "close": 72.245,
+     "rs1m": 8.1,
+     "rs3m": 42.9,
+     "from52h": -6.5,
      "kiss": true,
      "salesG": -2.5,
      "epsG": 307.1,
@@ -913,18 +817,18 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-02-23",
      "fwd": {
-      "mcap": 1653139211.9605494,
+      "mcap": 1620502569.0183175,
       "eps_fy_next": 2.8,
       "rev_fy_next": 3405469714,
       "rev_fwd_growth": 1.7,
       "ni_ntm": 64900718.99999999,
       "fcf_ntm": 139000000,
-      "pe_fwd": 26.7,
-      "ev_ebitda_fwd": 13.2,
+      "pe_fwd": 26.1,
+      "ev_ebitda_fwd": 13.0,
       "ps_fwd": 0.5,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+11 شهر، +41 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +43 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -933,8 +837,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 12.8,
-      "ext_9": -1.9,
+      "gap_9_50": 11.9,
+      "ext_9": -1.7,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -947,32 +851,176 @@
      "state": "قريب من متوسطاته"
     },
     {
-     "sym": "SEZL",
-     "name": "Sezzle Inc.",
-     "sector": "Technology Services",
-     "close": 159.27,
-     "rs1m": 4.7,
-     "rs3m": 38.9,
-     "from52h": -18.6,
+     "sym": "RGR",
+     "name": "Sturm, Ruger & Company, Inc.",
+     "sector": "Consumer Durables",
+     "close": 51.7002,
+     "rs1m": 6.2,
+     "rs3m": 41.5,
+     "from52h": -5.2,
      "kiss": true,
-     "salesG": 38.9,
-     "epsG": 62.0,
-     "gm": 76.2,
-     "fin": "مالية تدعمه",
+     "salesG": 10.6,
+     "epsG": 675.2,
+     "gm": 19.9,
+     "fin": "مالية متوسطة",
+     "next_results": "2027-02-24",
+     "fwd": {
+      "mcap": 826079059.4716654,
+      "eps_fy_next": 1.5,
+      "rev_fy_next": 596026000,
+      "rev_fwd_growth": -0.3,
+      "ni_ntm": 31871000,
+      "fcf_ntm": null,
+      "pe_fwd": 26.4,
+      "ev_ebitda_fwd": 12.0,
+      "ps_fwd": 1.4,
+      "debt_fy": null
+     },
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+6 شهر، +42 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 8.3,
+      "ext_9": 0.6,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "PVH",
+     "name": "PVH Corp.",
+     "sector": "Consumer Non-Durables",
+     "close": 95.415,
+     "rs1m": 8.2,
+     "rs3m": 40.0,
+     "from52h": -5.3,
+     "kiss": true,
+     "salesG": 0.9,
+     "epsG": -136.9,
+     "gm": 58.2,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": "2027-03-30",
+     "fwd": {
+      "mcap": 4169638214.297508,
+      "eps_fy_next": 12.1,
+      "rev_fy_next": 8835837803,
+      "rev_fwd_growth": -0.7,
+      "ni_ntm": 493079871,
+      "fcf_ntm": null,
+      "pe_fwd": 8.5,
+      "ev_ebitda_fwd": 7.8,
+      "ps_fwd": 0.5,
+      "debt_fy": 2240700000
+     },
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +40 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 9.5,
+      "ext_9": -1.0,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "STGW",
+     "name": "Stagwell, Inc. Class A",
+     "sector": "Commercial Services",
+     "close": 11.4973,
+     "rs1m": 7.9,
+     "rs3m": 38.2,
+     "from52h": -6.2,
+     "kiss": true,
+     "salesG": 7.7,
+     "epsG": -52.7,
+     "gm": 30.1,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": "2027-03-04",
+     "fwd": {
+      "mcap": 2851023451.133702,
+      "eps_fy_next": 1.1,
+      "rev_fy_next": 3232795143,
+      "rev_fwd_growth": 4.1,
+      "ni_ntm": 81942833,
+      "fcf_ntm": 379969099.99999994,
+      "pe_fwd": 9.4,
+      "ev_ebitda_fwd": 8.2,
+      "ps_fwd": 0.9,
+      "debt_fy": 1383505000
+     },
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +38 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 14.4,
+      "ext_9": 0.5,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "SIBN",
+     "name": "SI-BONE, Inc.",
+     "sector": "Health Technology",
+     "close": 24.66,
+     "rs1m": 5.9,
+     "rs3m": 36.4,
+     "from52h": -7.3,
+     "kiss": true,
+     "salesG": 14.0,
+     "epsG": 39.5,
+     "gm": 79.4,
+     "fin": "مالية متوسطة",
      "next_results": "2027-03-01",
      "fwd": {
-      "mcap": 5380682181.340625,
-      "eps_fy_next": 5.5,
-      "rev_fy_next": 640967067,
-      "rev_fwd_growth": 10.2,
-      "ni_ntm": 230153444,
-      "fcf_ntm": 405299999.99999994,
-      "pe_fwd": 23.8,
-      "ev_ebitda_fwd": 16.3,
-      "ps_fwd": 7.0,
+      "mcap": 1112488742.3693802,
+      "eps_fy_next": -0.3,
+      "rev_fy_next": 232137378,
+      "rev_fwd_growth": 5.2,
+      "ni_ntm": -14926132,
+      "fcf_ntm": null,
+      "pe_fwd": null,
+      "ev_ebitda_fwd": 50.8,
+      "ps_fwd": 4.3,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+5 شهر، +39 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+6 شهر، +36 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -981,8 +1029,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 11.1,
-      "ext_9": 5.4,
+      "gap_9_50": 13.0,
+      "ext_9": -2.3,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -995,42 +1043,138 @@
      "state": "قريب من متوسطاته"
     },
     {
-     "sym": "ULBI",
-     "name": "Ultralife Corporation",
-     "sector": "Producer Manufacturing",
-     "close": 15.67,
-     "rs1m": 2.4,
-     "rs3m": 165.0,
-     "from52h": -1.0,
+     "sym": "FROG",
+     "name": "JFrog Ltd.",
+     "sector": "Technology Services",
+     "close": 112.58,
+     "rs1m": 20.2,
+     "rs3m": 36.4,
+     "from52h": -8.2,
      "kiss": true,
-     "salesG": 3.0,
-     "epsG": -273.8,
-     "gm": 25.1,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
-     "next_results": "2027-02-04",
+     "salesG": 27.8,
+     "epsG": 74.2,
+     "gm": 78.2,
+     "fin": "مالية تدعمه",
+     "next_results": "2027-02-11",
      "fwd": {
-      "mcap": 261188322.5401274,
-      "eps_fy_next": 0.9,
-      "rev_fy_next": 224900000,
-      "rev_fwd_growth": 17.1,
-      "ni_ntm": null,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": null,
-      "ps_fwd": null,
+      "mcap": 14030002184.801544,
+      "eps_fy_next": 1.2,
+      "rev_fy_next": 681555307,
+      "rev_fwd_growth": 6.1,
+      "ni_ntm": 166630244,
+      "fcf_ntm": 208712875,
+      "pe_fwd": 89.3,
+      "ev_ebitda_fwd": 77.0,
+      "ps_fwd": 18.0,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+2 شهر، +165 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+20 شهر، +36 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
-      "score": 1,
+      "score": 2,
       "of": 2,
       "checks": {
-       "ترتيب 9>21>50>200": false,
+       "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 35.7,
-      "ext_9": 0.2,
+      "gap_9_50": 12.9,
+      "ext_9": 2.8,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "MAR",
+     "name": "Marriott International, Inc. Class A",
+     "sector": "Consumer Services",
+     "close": 425.285,
+     "rs1m": 5.3,
+     "rs3m": 35.7,
+     "from52h": -1.8,
+     "kiss": true,
+     "salesG": 5.8,
+     "epsG": 5.8,
+     "gm": 19.2,
+     "fin": "مالية متوسطة",
+     "next_results": "2027-02-16",
+     "fwd": {
+      "mcap": 109512758311.5566,
+      "eps_fy_next": 12.1,
+      "rev_fy_next": 28009792564,
+      "rev_fwd_growth": 2.2,
+      "ni_ntm": 3349557482,
+      "fcf_ntm": 1422639667,
+      "pe_fwd": 32.4,
+      "ev_ebitda_fwd": 19.7,
+      "ps_fwd": 3.7,
+      "debt_fy": 17309072489
+     },
+     "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+5 شهر، +36 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 5.7,
+      "ext_9": 0.6,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "PRCH",
+     "name": "Porch Group, Inc.",
+     "sector": "Finance",
+     "close": 21.67,
+     "rs1m": 8.9,
+     "rs3m": 34.9,
+     "from52h": -4.4,
+     "kiss": true,
+     "salesG": 19.8,
+     "epsG": -73.2,
+     "gm": 61.9,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": "2027-03-02",
+     "fwd": {
+      "mcap": 2477571897.519816,
+      "eps_fy_next": 0.1,
+      "rev_fy_next": 522744249.99999994,
+      "rev_fwd_growth": -1.4,
+      "ni_ntm": 42734308.99999999,
+      "fcf_ntm": 110456000,
+      "pe_fwd": 66.8,
+      "ev_ebitda_fwd": 17.4,
+      "ps_fwd": 3.9,
+      "debt_fy": 405283000
+     },
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+9 شهر، +35 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 2,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": true,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 12.0,
+      "ext_9": 0.0,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -1046,10 +1190,10 @@
      "sym": "ARDT",
      "name": "Ardent Health, Inc.",
      "sector": "Health Services",
-     "close": 16.75,
-     "rs1m": 7.8,
-     "rs3m": 60.3,
-     "from52h": -9.8,
+     "close": 16.86,
+     "rs1m": 8.1,
+     "rs3m": 63.9,
+     "from52h": -9.2,
      "kiss": true,
      "salesG": 2.0,
      "epsG": -28.7,
@@ -1057,7 +1201,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-03-03",
      "fwd": {
-      "mcap": 2360684586.1161246,
+      "mcap": 2376187469.4698505,
       "eps_fy_next": 1.1,
       "rev_fy_next": 6491267491,
       "rev_fwd_growth": 0.6,
@@ -1068,7 +1212,7 @@
       "ps_fwd": 0.4,
       "debt_fy": 1098583667
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +60 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+8 شهر، +64 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -1077,56 +1221,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 17.7,
-      "ext_9": 3.7,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "IBTA",
-     "name": "Ibotta, Inc. Class A",
-     "sector": "Technology Services",
-     "close": 57.03,
-     "rs1m": 1.7,
-     "rs3m": 55.8,
-     "from52h": -14.1,
-     "kiss": true,
-     "salesG": 1.6,
-     "epsG": -127.6,
-     "gm": 76.5,
-     "fin": "مالية ضعيفة: الاختيار بالسعر",
-     "next_results": "2027-03-03",
-     "fwd": {
-      "mcap": 1338051375.9999998,
-      "eps_fy_next": -0.7,
-      "rev_fy_next": 365097219,
-      "rev_fwd_growth": 2.1,
-      "ni_ntm": -4075710,
-      "fcf_ntm": 55362700,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": 17.9,
-      "ps_fwd": 3.5,
-      "debt_fy": null
-     },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+2 شهر، +56 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 1,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": false,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 11.3,
-      "ext_9": 0.3,
+      "gap_9_50": 17.3,
+      "ext_9": 1.8,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -1142,10 +1238,10 @@
      "sym": "ACHC",
      "name": "Acadia Healthcare Company, Inc.",
      "sector": "Health Services",
-     "close": 37.02,
-     "rs1m": 7.3,
-     "rs3m": 40.0,
-     "from52h": -6.8,
+     "close": 36.81,
+     "rs1m": 6.3,
+     "rs3m": 39.6,
+     "from52h": -7.3,
      "kiss": true,
      "salesG": 4.5,
      "epsG": -1158.6,
@@ -1153,18 +1249,18 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-03-01",
      "fwd": {
-      "mcap": 3441626715.371668,
+      "mcap": 3422103903.843598,
       "eps_fy_next": 1.7,
       "rev_fy_next": 3451938632,
       "rev_fwd_growth": 1.2,
       "ni_ntm": 188356158,
       "fcf_ntm": 186427333,
-      "pe_fwd": 18.3,
-      "ev_ebitda_fwd": 9.2,
-      "ps_fwd": 1.0,
+      "pe_fwd": 18.2,
+      "ev_ebitda_fwd": 9.1,
+      "ps_fwd": 0.9,
       "debt_fy": 2350000000
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+7 شهر، +40 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+6 شهر، +40 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -1173,8 +1269,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 10.0,
-      "ext_9": 2.5,
+      "gap_9_50": 9.6,
+      "ext_9": -0.1,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -1190,10 +1286,10 @@
      "sym": "MANE",
      "name": "Veradermics, Incorporated",
      "sector": "Health Technology",
-     "close": 131.75,
-     "rs1m": 2.7,
-     "rs3m": 39.5,
-     "from52h": -15.9,
+     "close": 131.9,
+     "rs1m": 2.4,
+     "rs3m": 33.1,
+     "from52h": -15.8,
      "kiss": true,
      "salesG": null,
      "epsG": -57.6,
@@ -1201,7 +1297,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-04-05",
      "fwd": {
-      "mcap": 5559253354.439547,
+      "mcap": 5565582851.90816,
       "eps_fy_next": -2.7,
       "rev_fy_next": 0,
       "rev_fwd_growth": null,
@@ -1212,7 +1308,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 50، أقوى من المؤشر (+3 شهر، +39 ثلاثة أشهر)",
+     "why": "قبلة متوسط 50، أقوى من المؤشر (+2 شهر، +33 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -1221,8 +1317,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 2.9,
-      "ext_9": -0.9,
+      "gap_9_50": 2.4,
+      "ext_9": -1.6,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -1239,6 +1335,13 @@
  },
  "catalysts": [
   {
+   "sym": "ORCL",
+   "name": "Oracle Corporation",
+   "date": "2026-12-14",
+   "sector": "Technology Services",
+   "moves": "QQQ / XLK"
+  },
+  {
    "sym": "AVGO",
    "name": "Broadcom Inc.",
    "date": "2026-12-09",
@@ -1251,13 +1354,6 @@
    "date": "2026-12-10",
    "sector": "Retail Trade",
    "moves": "XRT"
-  },
-  {
-   "sym": "ORCL/PD",
-   "name": "Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D-",
-   "date": "2026-12-14",
-   "sector": "Technology Services",
-   "moves": "QQQ / XLK"
   }
  ]
 }
