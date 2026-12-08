@@ -1,0 +1,31 @@
+{
+ "sent": {
+  "CVLT|trigger": "19:58",
+  "PNR|stop": "19:58"
+ },
+ "runs": [
+  "19:58"
+ ],
+ "issue": 8,
+ "guard": {
+  "card": {
+   "card_date": "2026-12-03",
+   "fresh": false,
+   "last_session": "2026-12-07"
+  }
+ },
+ "delivery": [
+  {
+   "at": "2026-12-08T16:58:59Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7524361540"
+  },
+  {
+   "at": "2026-12-08T16:58:59Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 43"
+  }
+ ]
+}
