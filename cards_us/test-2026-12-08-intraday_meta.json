@@ -1,0 +1,22 @@
+{
+ "date": "test-2026-12-08-intraday",
+ "computed_utc": "2026-12-08T17:06:46Z",
+ "screened": 749,
+ "passing": 92,
+ "lecturer_rows": 40,
+ "rows": 124,
+ "missing_symbols": [
+  "VAL"
+ ],
+ "status": {
+  "تحت المراقبة": 121,
+  "أُبطلت الفرضية": 3
+ },
+ "shape": {
+  "لا شكل": 123,
+  "VCP": 1
+ },
+ "needs_eye": [],
+ "spx_serves": false,
+ "prev_card_date": "2026-12-03"
+}
