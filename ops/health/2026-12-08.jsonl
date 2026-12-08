@@ -1,1 +1,2 @@
 {"at": "2026-12-08T16:45:00Z", "task": "dispatcher", "branch": "C", "step": "test-C", "ok": true, "detail": "intraday_us_loop run 48109465352 already in_progress (created 16:43Z); no dispatch to avoid duplicate"}
+{"at": "2026-12-08T16:47:46Z", "task": "dispatcher", "branch": "B", "step": "test-B check_fresh", "ok": true, "detail": "fresh (no dispatch): check_fresh.py 2026-12-08 exit 0, 8/8 checks ok"}
