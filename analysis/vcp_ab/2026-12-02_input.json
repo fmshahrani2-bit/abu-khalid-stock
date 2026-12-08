@@ -1,0 +1,803 @@
+[
+ {
+  "market": "us",
+  "sym": "IBB",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "VAL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BTSG",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "KYMR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ALAB",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ARM",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PAYS",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ESTC",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FRO",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FROG",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PURR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "KNSA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "NTRA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "MANE",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "NX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "XMTR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "NTSK",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SCCO",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "GTLB",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "NE",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "RELL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TENB",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "MHK",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PNR",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "BAH",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CRVL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SKHY",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TGTX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SMCI",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TSM",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CVLT",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "EVR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "HII",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BMNR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "RRC",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SPCX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "MRNA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SOFI",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "EVER",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "DOCN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ANET",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PWR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "VIA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "NAVN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "RSKD",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "YOU",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ATI",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PRG",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "OMC",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "QNST",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "RXO",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ARXS",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "SWBI",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "SEI",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FLOC",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FTK",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ITT",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "WKC",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "LNG",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "KNTK",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TRGP",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "CMBT",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "MPWR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CMCO",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CLMB",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CKX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "EXPD",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "XNCR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ROIV",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ASND",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "VCEL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "REGN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FENC",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BBIO",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BMRN",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "PTGX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "MIRM",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TREX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "LCLN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "AIN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ZIM",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "MSGE",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "LION",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PTRN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SEZL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CXW",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "HUM",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CARL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "HNGE",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "WAT",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "CDNA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ATEX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ELF",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FIGS",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "APPN",
+  "end": "2026-12-02",
+  "laptop_shape": "VCP"
+ },
+ {
+  "market": "us",
+  "sym": "GCT",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "FLYW",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ZETA",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PANW",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "GPN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "NET",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BB",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "XERS",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ETON",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CBLL",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "AXGN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "SGHT",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "GKOS",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "RCEL",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "DCTH",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ALMR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "CPA",
+  "end": "2026-12-02",
+  "laptop_shape": "شيك أوت"
+ },
+ {
+  "market": "us",
+  "sym": "ALGT",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "LLY",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "PLMR",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "AII",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ALSN",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "TBBB",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "BRZE",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "us",
+  "sym": "ARX",
+  "end": "2026-12-02",
+  "laptop_shape": "لا شكل"
+ },
+ {
+  "market": "sa",
+  "sym": "2083",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "4144",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "8250",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "4280",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "2110",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "1050",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "4300",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "2283",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "4310",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "2130",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "6015",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "1325",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "7200",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "7211",
+  "end": "2026-12-03"
+ },
+ {
+  "market": "sa",
+  "sym": "4030",
+  "end": "2026-12-03"
+ }
+]
