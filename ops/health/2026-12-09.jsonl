@@ -11,3 +11,4 @@
 {"at": "2026-12-09T13:21:11Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch-us-loop", "ok": true, "detail": "no US loop run in progress today; dispatched intraday_us_loop.yml, run 48311251191 in_progress"}
 {"at": "2026-12-09T13:45:52Z", "task": "cloud-card", "pass": "16", "mode": "stale", "ok": false, "detail": "check_fresh failed: screen_course from 2026-12-08 (course screen step failed in daily_data); laptop card missing; no card built"}
 {"at": "2026-12-09T18:46:22Z", "task": "cloud-card", "pass": "21", "mode": "stale", "ok": false, "detail": "check_fresh still fails at 21:45 Riyadh: screen_course from 2026-12-08; no cloud card built; laptop card daily_card_2026-12-09 arrived 17:54Z (no sync from this run, sa/card.json still 2026-12-08)"}
+{"at": "2026-12-09T18:46:50Z", "task": "health-report", "ok": true, "detail": "telegram HTTP 200 message_id 52"}
