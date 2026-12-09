@@ -93,7 +93,12 @@ for r in rows:
         has_shape = shape in ("VCP", "شيك أوت")
         if c > t >= pc and has_shape:                  # عبر الدخول اليوم فقط، وفي سهم له شكل من الكورس
             tag = shape
-            alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r), old) if x)))
+            ok_entry, why_blocked = G.entry_allowed(FR)   # فرع تجريبي: لا تنبيه دخول من بطاقة قديمة
+            if ok_entry:
+                alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r), old) if x)))
+            else:
+                sup = state.setdefault("guard", {}).setdefault("suppressed_entries", {})
+                sup.setdefault(s, {"at": ry.strftime("%H:%M"), "price": round(c, 2), "trigger": t, "stop": st, "reason": why_blocked})
         if st and c < st <= pc and cr.get("status") != "أُبطلت الفرضية":
             alert(s, "stop", "stop", line(nm, round(c, 2), stop=st, extra=old))
     sh = shapes.get(s)

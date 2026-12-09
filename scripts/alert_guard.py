@@ -81,5 +81,16 @@ def written_levels_from(card_json):
     return {str(r.get("sym")): (r.get("trigger"), r.get("stop")) for r in card_json.get("rows", []) if r.get("trigger")}
 
 
+def entry_allowed(freshness):
+    """فرع تجريبي (exp/us-stale-entry-guard، 2026-12-09)، غير معتمد في الإنتاج:
+    طلب المستخدم "لا تسمح باستخدام بطاقة قديمة لإصدار تنبيهات دخول جديدة".
+    تنبيه الدخول من مستويات البطاقة يُحجب إذا كانت البطاقة ليست محدثة. تنبيه الوقف لا يُحجب
+    (يبقى بوسم "مستوى قديم")، لأن الوقف لا يُنزَّل أبداً وتحذيره حماية لا فتح مركز.
+    لا يغيّر أي قاعدة تداول ولا أي مستوى. يعيد (مسموح؟، السبب)."""
+    if freshness.get("fresh"):
+        return True, ""
+    return False, f"حُجب تنبيه الدخول: بطاقة المستويات {freshness.get('card_date')} ليست محدثة (آخر جلسة مكتملة {freshness.get('last_session')})"
+
+
 def record_delivery(state, channel, ok, detail, at):
     state.setdefault("delivery", []).append({"at": at, "channel": channel, "ok": bool(ok), "detail": str(detail)[:200]})
