@@ -1,0 +1,32 @@
+{
+ "sent": {
+  "TASI|above50": "10:00",
+  "8250|trigger": "10:00"
+ },
+ "runs": [
+  "10:00"
+ ],
+ "guard": {
+  "card": {
+   "source": "بطاقة اللابتوب 2026-12-08",
+   "card_date": "2026-12-08",
+   "fresh": true,
+   "last_session": "2026-12-08"
+  }
+ },
+ "issue": 9,
+ "delivery": [
+  {
+   "at": "2026-12-09T07:00:14Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7543143224"
+  },
+  {
+   "at": "2026-12-09T07:00:14Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 48"
+  }
+ ]
+}
