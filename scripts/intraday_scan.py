@@ -82,18 +82,14 @@ if serve: alert("TASI", "above50", "market", line("تاسي", round(T["close"]),
 
 for r in rows:
     s = str(r["name"]); nm = f"{names.get(s) or (r['description'] or s)[:20]} ({s})" + (" ⭐" if str(r["name"]) in LECT else ""); c = r["close"]; rv = rvol(r)
-    # 1) خطة مركز أمريكانا
-    if s == "6015":
-        if c <= 2.46: alert(s, "stop", "plan", line("أمريكانا", c, extra="عند الوقف 2.46 أو تحته: الخطة الخروج، والوقف لا يُنزل"))
-        elif c >= 2.88: alert(s, "raise", "plan", line("أمريكانا", c, extra="عند 2.88 أو فوقها (2R): إن أغلقت هنا ارفع الوقف إلى التعادل 2.60 (قرار 2026-12-02)"))
     # 2) مستويات المرشحين في البطاقة (عند العبور اليوم فقط)
     pc = c / (1 + (r["change"] or 0) / 100)          # إغلاق أمس
     cr = card.get(s)
-    if cr and cr.get("group") == "مرشح" and s != "6015" and cr.get("trigger"):
+    if cr and cr.get("group") == "مرشح" and cr.get("trigger"):
         ok_lv, why = G.validate(s, cr, c, WRITTEN)
         if not ok_lv:
             alert(s, "badlevel", "bad", line(nm, c, extra=why)); cr = None
-    if cr and cr.get("group") == "مرشح" and s != "6015":
+    if cr and cr.get("group") == "مرشح":
         t, st = cr.get("trigger"), cr.get("stop")
         old = "" if FR["fresh"] else f"مستوى قديم من {FR['card_date']}"
         if t and c > t >= pc:
