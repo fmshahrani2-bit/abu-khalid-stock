@@ -1,0 +1,39 @@
+{
+ "sent": {
+  "PNR|stop": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-03",
+   "fresh": false,
+   "last_session": "2026-12-08"
+  },
+  "suppressed_entries": {
+   "CVLT": {
+    "at": "17:30",
+    "price": 179.65,
+    "trigger": 174.95,
+    "stop": 135.05,
+    "reason": "حُجب تنبيه الدخول: بطاقة المستويات 2026-12-03 ليست محدثة (آخر جلسة مكتملة 2026-12-08)"
+   }
+  }
+ },
+ "issue": 10,
+ "delivery": [
+  {
+   "at": "2026-12-09T14:32:18Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7554385742"
+  },
+  {
+   "at": "2026-12-09T14:32:18Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 51"
+  }
+ ]
+}
