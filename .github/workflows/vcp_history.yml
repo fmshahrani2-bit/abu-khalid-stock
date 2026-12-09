@@ -1,0 +1,28 @@
+name: vcp-history-test
+# اختبار تاريخي موسّع للكاشف v1 مقابل v2 المرشّح مقابل قراءة اللابتوب (قراءة فقط، طلب المستخدم 2026-12-09).
+# تشغيل يدوي فقط. لا يكتب إلا analysis/vcp_ab/. لا يمس الإنتاج ولا مستويات التنبيه.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests pandas websocket-client
+      - run: python scripts/vcp_history_test.py
+        env: {PYTHONDONTWRITEBYTECODE: "1"}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis/vcp_ab
+          git diff --cached --quiet && exit 0
+          git commit -m "vcp history test"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
