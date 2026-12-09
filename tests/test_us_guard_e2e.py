@@ -4,8 +4,11 @@
 1 بطاقة حديثة تسمح بالدخول؛ 2 بطاقة قديمة تمنعه؛ 3 تنبيه الوقف يستمر مع بطاقة قديمة؛ 4 غياب البطاقة يمنع الدخول؛
 5 فشل قراءة التاريخ (أو تلف الملف) يمنع الدخول؛ 6 لا تنبيه مكرر. وأن تنبيه الكاشف اليومي المستقل عن البطاقة لا يُحجب.
 البيانات وهمية للاختبار فقط، وليست أسعاراً حقيقية."""
-import io, json, os, runpy, shutil, sys, types, contextlib
-import pytest
+import io, json, os, runpy, shutil, sys, types, contextlib, unittest
+try:
+    import pytest
+except ImportError:  # سير daily_data يشغّل unittest بلا pytest: يُتخطى الاختبار ولا يوقف الفلترة (إصلاح 2026-12-09)
+    raise unittest.SkipTest("pytest غير مثبت في هذا التشغيل")
 import requests
 
 freezegun = pytest.importorskip("freezegun")
