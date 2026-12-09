@@ -29,7 +29,7 @@
   "max_up60": 8.67,
   "max_dn60": -5.81,
   "sessions_after": 33,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -41,7 +41,7 @@
    "next_results": null,
    "sector": "Miscellaneous",
    "industry": "Investment Trusts/Mutual Funds",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -83,7 +83,7 @@
   "max_up60": 5.34,
   "max_dn60": -11.39,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 26.37,
    "salesG_ttm": 22.86,
@@ -95,7 +95,7 @@
    "next_results": "2027-02-26",
    "sector": "Health Services",
    "industry": "Medical/Nursing Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -129,7 +129,7 @@
   "max_up60": 33.77,
   "max_dn60": -16.04,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -100.0,
    "salesG_ttm": 133.77,
@@ -141,7 +141,7 @@
    "next_results": "2027-02-25",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -175,7 +175,7 @@
   "max_up60": 10.87,
   "max_dn60": -53.87,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 153.67,
    "salesG_ttm": 115.24,
@@ -187,7 +187,7 @@
    "next_results": "2027-02-16",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -221,7 +221,7 @@
   "max_up60": -0.65,
   "max_dn60": -52.55,
   "sessions_after": 44,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 27.14,
    "salesG_ttm": 23.84,
@@ -233,7 +233,7 @@
    "next_results": "2027-02-03",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -267,7 +267,7 @@
   "max_up60": 4.96,
   "max_dn60": -39.52,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 42.62,
    "salesG_ttm": 46.7,
@@ -279,7 +279,7 @@
    "next_results": "2027-03-23",
    "sector": "Commercial Services",
    "industry": "Miscellaneous Commercial Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -313,7 +313,7 @@
   "max_up60": 13.24,
   "max_dn60": -23.61,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 17.11,
    "salesG_ttm": 16.49,
@@ -325,7 +325,7 @@
    "next_results": "2027-03-04",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -356,10 +356,10 @@
   "index_above50": false,
   "ret5": -6.06,
   "ret20": -3.26,
-  "max_up60": 4.08,
+  "max_up60": 6.62,
   "max_dn60": -12.97,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 112.93,
    "salesG_ttm": 81.36,
@@ -371,7 +371,7 @@
    "next_results": "2027-02-26",
    "sector": "Transportation",
    "industry": "Marine Shipping",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -405,7 +405,7 @@
   "max_up60": 21.91,
   "max_dn60": -26.48,
   "sessions_after": 31,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 30.87,
    "salesG_ttm": 27.78,
@@ -417,7 +417,7 @@
    "next_results": "2027-02-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -449,9 +449,9 @@
   "ret5": -19.5,
   "ret20": -24.85,
   "max_up60": 0.31,
-  "max_dn60": -46.59,
+  "max_dn60": -46.98,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -463,7 +463,7 @@
    "next_results": "2027-02-17",
    "sector": "Finance",
    "industry": "Financial Conglomerates",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -497,7 +497,7 @@
   "max_up60": 15.87,
   "max_dn60": -9.18,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 58.12,
    "salesG_ttm": 58.19,
@@ -509,7 +509,7 @@
    "next_results": "2027-03-02",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -543,7 +543,7 @@
   "max_up60": 5.52,
   "max_dn60": -34.24,
   "sessions_after": 33,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 34.08,
    "salesG_ttm": 37.43,
@@ -555,7 +555,7 @@
    "next_results": "2027-03-04",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -589,7 +589,7 @@
   "max_up60": 20.92,
   "max_dn60": -8.14,
   "sessions_after": 25,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -601,7 +601,7 @@
    "next_results": "2027-04-05",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -633,9 +633,9 @@
   "ret5": -7.04,
   "ret20": -18.2,
   "max_up60": 1.15,
-  "max_dn60": -22.81,
+  "max_dn60": -23.87,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 1.33,
    "salesG_ttm": 1.26,
@@ -647,7 +647,7 @@
    "next_results": "2026-12-10",
    "sector": "Producer Manufacturing",
    "industry": "Building Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -681,7 +681,7 @@
   "max_up60": 14.56,
   "max_dn60": -13.49,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.69,
    "salesG_ttm": 36.79,
@@ -693,7 +693,7 @@
    "next_results": "2027-03-02",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -727,7 +727,7 @@
   "max_up60": 65.57,
   "max_dn60": -11.5,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 26.7,
    "salesG_ttm": 28.84,
@@ -739,7 +739,7 @@
    "next_results": "2027-03-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -773,7 +773,7 @@
   "max_up60": 2.48,
   "max_dn60": -35.86,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.06,
    "salesG_ttm": 38.69,
@@ -785,7 +785,7 @@
    "next_results": "2027-02-02",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -819,7 +819,7 @@
   "max_up60": 11.72,
   "max_dn60": -19.92,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 20.16,
    "salesG_ttm": 21.87,
@@ -831,7 +831,7 @@
    "next_results": "2027-03-08",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -865,7 +865,7 @@
   "max_up60": 6.46,
   "max_dn60": -11.94,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -8.68,
    "salesG_ttm": -13.05,
@@ -877,7 +877,7 @@
    "next_results": "2027-02-17",
    "sector": "Industrial Services",
    "industry": "Contract Drilling",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -911,7 +911,7 @@
   "max_up60": 0.44,
   "max_dn60": -32.85,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 18.89,
    "salesG_ttm": 13.87,
@@ -923,7 +923,7 @@
    "next_results": "2027-01-13",
    "sector": "Electronic Technology",
    "industry": "Electronic Production Equipment",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -954,10 +954,10 @@
   "index_above50": true,
   "ret5": 5.87,
   "ret20": 23.21,
-  "max_up60": 49.18,
+  "max_up60": 51.73,
   "max_dn60": -5.25,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 9.49,
    "salesG_ttm": 9.53,
@@ -969,7 +969,7 @@
    "next_results": "2027-02-09",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1003,7 +1003,7 @@
   "max_up60": 3.55,
   "max_dn60": -8.51,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 1.02,
    "salesG_ttm": 4.5,
@@ -1015,7 +1015,7 @@
    "next_results": "2027-02-11",
    "sector": "Producer Manufacturing",
    "industry": "Building Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1049,7 +1049,7 @@
   "max_up60": 2.93,
   "max_dn60": -8.65,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -4.46,
    "salesG_ttm": -3.93,
@@ -1061,7 +1061,7 @@
    "next_results": "2027-02-02",
    "sector": "Producer Manufacturing",
    "industry": "Industrial Machinery",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1092,10 +1092,10 @@
   "index_above50": false,
   "ret5": -1.6,
   "ret20": 11.05,
-  "max_up60": 23.13,
+  "max_up60": 27.51,
   "max_dn60": -8.63,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -3.88,
    "salesG_ttm": -6.19,
@@ -1107,7 +1107,7 @@
    "next_results": "2027-01-22",
    "sector": "Commercial Services",
    "industry": "Miscellaneous Commercial Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1141,7 +1141,7 @@
   "max_up60": 8.77,
   "max_dn60": -6.35,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 11.47,
    "salesG_ttm": 8.29,
@@ -1153,7 +1153,7 @@
    "next_results": null,
    "sector": "Finance",
    "industry": "Insurance Brokers/Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1187,7 +1187,7 @@
   "max_up60": -1.63,
   "max_dn60": -47.74,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 317.29,
    "salesG_ttm": 209.28,
@@ -1199,7 +1199,7 @@
    "next_results": "2027-01-28",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1233,7 +1233,7 @@
   "max_up60": 18.04,
   "max_dn60": -10.12,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 60.74,
    "salesG_ttm": 68.78,
@@ -1245,7 +1245,7 @@
    "next_results": "2027-03-02",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1277,9 +1277,9 @@
   "ret5": -7.43,
   "ret20": -29.52,
   "max_up60": 5.97,
-  "max_dn60": -51.33,
+  "max_dn60": -51.92,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 297.5,
    "salesG_ttm": 156.46,
@@ -1291,7 +1291,7 @@
    "next_results": "2027-02-02",
    "sector": "Electronic Technology",
    "industry": "Computer Processing Hardware",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1325,7 +1325,7 @@
   "max_up60": 0.04,
   "max_dn60": -34.44,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 41.11,
    "salesG_ttm": 35.21,
@@ -1337,7 +1337,7 @@
    "next_results": "2027-01-21",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1371,7 +1371,7 @@
   "max_up60": 14.29,
   "max_dn60": -16.11,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 13.11,
    "salesG_ttm": 14.25,
@@ -1383,7 +1383,7 @@
    "next_results": "2027-02-02",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1417,7 +1417,7 @@
   "max_up60": 1.28,
   "max_dn60": -12.97,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 12.18,
    "salesG_ttm": 36.68,
@@ -1429,7 +1429,7 @@
    "next_results": "2027-02-03",
    "sector": "Finance",
    "industry": "Investment Banks/Brokers",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1463,7 +1463,7 @@
   "max_up60": 4.41,
   "max_dn60": -7.96,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 10.81,
    "salesG_ttm": 12.64,
@@ -1475,7 +1475,7 @@
    "next_results": "2027-02-11",
    "sector": "Electronic Technology",
    "industry": "Aerospace & Defense",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1507,9 +1507,9 @@
   "ret5": -11.05,
   "ret20": -27.06,
   "max_up60": 1.33,
-  "max_dn60": -56.64,
+  "max_dn60": -58.83,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 4801.69,
    "salesG_ttm": 1947.76,
@@ -1521,7 +1521,7 @@
    "next_results": "2027-02-03",
    "sector": "Finance",
    "industry": "Financial Conglomerates",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1555,7 +1555,7 @@
   "max_up60": 1.86,
   "max_dn60": -8.93,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 19.69,
    "salesG_ttm": 17.76,
@@ -1567,7 +1567,7 @@
    "next_results": "2027-03-02",
    "sector": "Energy Minerals",
    "industry": "Oil & Gas Production",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1601,7 +1601,7 @@
   "max_up60": 2.62,
   "max_dn60": -23.43,
   "sessions_after": 31,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 258.02,
    "salesG_ttm": null,
@@ -1613,7 +1613,7 @@
    "next_results": "2027-02-25",
    "sector": "Communications",
    "industry": "Specialty Telecommunications",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1647,7 +1647,7 @@
   "max_up60": 82.29,
   "max_dn60": 3.26,
   "sessions_after": 56,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 29.23,
    "salesG_ttm": 13.13,
@@ -1659,7 +1659,7 @@
    "next_results": "2027-02-25",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1693,7 +1693,7 @@
   "max_up60": 7.18,
   "max_dn60": -8.06,
   "sessions_after": 24,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 25.37,
    "salesG_ttm": 23.99,
@@ -1705,7 +1705,7 @@
    "next_results": "2027-03-01",
    "sector": "Technology Services",
    "industry": "Internet Software/Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1739,7 +1739,7 @@
   "max_up60": 4.45,
   "max_dn60": -52.4,
   "sessions_after": 45,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.87,
    "salesG_ttm": 27.63,
@@ -1751,7 +1751,7 @@
    "next_results": "2027-02-25",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1784,7 +1784,7 @@
   "max_up60": 4.91,
   "max_dn60": -6.69,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 8.1,
    "salesG_ttm": 8.6,
@@ -1796,7 +1796,7 @@
    "next_results": "2027-02-09",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1829,7 +1829,7 @@
   "max_up60": 15.58,
   "max_dn60": -8.18,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 9.6,
    "salesG_ttm": 8.89,
@@ -1841,7 +1841,7 @@
    "next_results": "2027-03-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1874,7 +1874,7 @@
   "max_up60": 17.53,
   "max_dn60": -6.29,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 3.54,
    "salesG_ttm": 1.61,
@@ -1886,7 +1886,7 @@
    "next_results": "2027-03-22",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1919,7 +1919,7 @@
   "max_up60": 5.31,
   "max_dn60": -9.81,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 16.47,
    "salesG_ttm": 16.78,
@@ -1931,7 +1931,7 @@
    "next_results": "2027-03-25",
    "sector": "Communications",
    "industry": "Wireless Telecommunications",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -1964,7 +1964,7 @@
   "max_up60": 6.9,
   "max_dn60": -1.95,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 6.68,
    "salesG_ttm": 6.92,
@@ -1976,7 +1976,7 @@
    "next_results": "2027-02-04",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2009,7 +2009,7 @@
   "max_up60": 15.62,
   "max_dn60": -3.79,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 58.12,
    "salesG_ttm": 58.19,
@@ -2021,7 +2021,7 @@
    "next_results": "2027-03-02",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2054,7 +2054,7 @@
   "max_up60": 24.39,
   "max_dn60": -14.62,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -2066,7 +2066,7 @@
    "next_results": "2027-02-02",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2099,7 +2099,7 @@
   "max_up60": 7.59,
   "max_dn60": -11.9,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 11.54,
    "salesG_ttm": 14.82,
@@ -2111,7 +2111,7 @@
    "next_results": "2027-02-18",
    "sector": "Commercial Services",
    "industry": "Miscellaneous Commercial Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2144,7 +2144,7 @@
   "max_up60": 4.8,
   "max_dn60": -10.65,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -2156,7 +2156,7 @@
    "next_results": "2027-03-04",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2189,7 +2189,7 @@
   "max_up60": 11.16,
   "max_dn60": -4.67,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 60.74,
    "salesG_ttm": 68.78,
@@ -2201,7 +2201,7 @@
    "next_results": "2027-03-02",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2234,7 +2234,7 @@
   "max_up60": 4.79,
   "max_dn60": -19.51,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.69,
    "salesG_ttm": 36.79,
@@ -2246,7 +2246,7 @@
    "next_results": "2027-03-02",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2279,7 +2279,7 @@
   "max_up60": 16.72,
   "max_dn60": -10.7,
   "sessions_after": 16,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 454.88,
    "salesG_ttm": 33.55,
@@ -2291,7 +2291,7 @@
    "next_results": "2027-02-24",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2324,7 +2324,7 @@
   "max_up60": 16.72,
   "max_dn60": -9.0,
   "sessions_after": 14,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 30.87,
    "salesG_ttm": 27.78,
@@ -2336,7 +2336,7 @@
    "next_results": "2027-02-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2369,7 +2369,7 @@
   "max_up60": 22.93,
   "max_dn60": -2.34,
   "sessions_after": 14,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 9.6,
    "salesG_ttm": 8.89,
@@ -2381,7 +2381,7 @@
    "next_results": "2027-03-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2414,7 +2414,7 @@
   "max_up60": 14.86,
   "max_dn60": -49.86,
   "sessions_after": 14,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -2426,7 +2426,7 @@
    "next_results": null,
    "sector": "Miscellaneous",
    "industry": "Investment Trusts/Mutual Funds",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2459,7 +2459,7 @@
   "max_up60": 9.84,
   "max_dn60": -13.23,
   "sessions_after": 14,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 55.5,
    "salesG_ttm": 37.83,
@@ -2471,7 +2471,7 @@
    "next_results": "2027-02-17",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2501,10 +2501,10 @@
   "kiss20": false,
   "index_above50": false,
   "ret5": 9.95,
-  "max_up60": 25.85,
+  "max_up60": 26.46,
   "max_dn60": -8.13,
   "sessions_after": 14,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 29.23,
    "salesG_ttm": 13.13,
@@ -2516,7 +2516,7 @@
    "next_results": "2027-02-25",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2550,7 +2550,7 @@
   "max_up60": 5.77,
   "max_dn60": -2.31,
   "sessions_after": 23,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 14.5,
    "salesG_ttm": 13.07,
@@ -2562,7 +2562,7 @@
    "next_results": "2027-02-17",
    "sector": "Consumer Services",
    "industry": "Restaurants",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2596,7 +2596,7 @@
   "max_up60": 0.09,
   "max_dn60": -11.28,
   "sessions_after": 43,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 18.43,
    "salesG_ttm": 16.07,
@@ -2608,7 +2608,7 @@
    "next_results": "2027-02-15",
    "sector": "Health Services",
    "industry": "Hospital/Nursing Management",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2642,7 +2642,7 @@
   "max_up60": 5.79,
   "max_dn60": -19.67,
   "sessions_after": 43,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 72.91,
    "salesG_ttm": 70.47,
@@ -2654,7 +2654,7 @@
    "next_results": "2027-03-22",
    "sector": "Finance",
    "industry": "Multi-Line Insurance",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2688,7 +2688,7 @@
   "max_up60": 7.39,
   "max_dn60": -14.31,
   "sessions_after": 43,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -2.96,
    "salesG_ttm": -6.86,
@@ -2700,7 +2700,7 @@
    "next_results": "2027-03-16",
    "sector": "Industrial Services",
    "industry": "Contract Drilling",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2733,7 +2733,7 @@
   "max_up60": 10.95,
   "max_dn60": -14.4,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 2.1,
    "salesG_ttm": 0.03,
@@ -2745,7 +2745,7 @@
    "next_results": "2027-03-04",
    "sector": "Consumer Services",
    "industry": "Restaurants",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2775,10 +2775,10 @@
   "kiss20": true,
   "index_above50": false,
   "ret5": 2.65,
-  "max_up60": 9.15,
+  "max_up60": 9.32,
   "max_dn60": -4.0,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 15.52,
    "salesG_ttm": 8.97,
@@ -2790,7 +2790,7 @@
    "next_results": "2027-02-10",
    "sector": "Consumer Services",
    "industry": "Movies/Entertainment",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2823,7 +2823,7 @@
   "max_up60": 13.36,
   "max_dn60": -9.35,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 25.73,
    "salesG_ttm": 28.93,
@@ -2835,7 +2835,7 @@
    "next_results": "2027-03-04",
    "sector": "Consumer Non-Durables",
    "industry": "Apparel/Footwear",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2868,7 +2868,7 @@
   "max_up60": 17.44,
   "max_dn60": -17.86,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 28.29,
    "salesG_ttm": 25.85,
@@ -2880,7 +2880,7 @@
    "next_results": "2027-03-09",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2913,7 +2913,7 @@
   "max_up60": 2.13,
   "max_dn60": -10.08,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 5.14,
    "salesG_ttm": 4.47,
@@ -2925,7 +2925,7 @@
    "next_results": "2027-03-01",
    "sector": "Health Services",
    "industry": "Medical/Nursing Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -2958,7 +2958,7 @@
   "max_up60": 18.51,
   "max_dn60": -6.96,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.29,
    "salesG_ttm": 38.94,
@@ -2970,7 +2970,7 @@
    "next_results": "2027-03-03",
    "sector": "Health Technology",
    "industry": "Medical Specialties",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3003,7 +3003,7 @@
   "max_up60": 25.24,
   "max_dn60": -5.64,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 12.4,
    "salesG_ttm": 11.44,
@@ -3015,7 +3015,7 @@
    "next_results": "2027-03-03",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3045,10 +3045,10 @@
   "kiss20": false,
   "index_above50": false,
   "ret5": -4.58,
-  "max_up60": 5.46,
+  "max_up60": 6.41,
   "max_dn60": -8.93,
   "sessions_after": 13,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 4.34,
    "salesG_ttm": 6.0,
@@ -3060,7 +3060,7 @@
    "next_results": "2027-02-11",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3093,7 +3093,7 @@
   "max_up60": 25.82,
   "max_dn60": 1.93,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 55.5,
    "salesG_ttm": 37.83,
@@ -3105,7 +3105,7 @@
    "next_results": "2027-02-17",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3135,10 +3135,10 @@
   "kiss20": false,
   "index_above50": false,
   "ret5": 25.03,
-  "max_up60": 33.47,
+  "max_up60": 34.11,
   "max_dn60": 3.74,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 29.23,
    "salesG_ttm": 13.13,
@@ -3150,7 +3150,7 @@
    "next_results": "2027-02-25",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3183,7 +3183,7 @@
   "max_up60": 57.61,
   "max_dn60": -20.32,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -3195,7 +3195,7 @@
    "next_results": null,
    "sector": "Miscellaneous",
    "industry": "Investment Trusts/Mutual Funds",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3228,7 +3228,7 @@
   "max_up60": 21.33,
   "max_dn60": -15.14,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 28.29,
    "salesG_ttm": 25.85,
@@ -3240,7 +3240,7 @@
    "next_results": "2027-03-09",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3270,10 +3270,10 @@
   "kiss20": false,
   "index_above50": false,
   "ret5": 10.46,
-  "max_up60": 14.86,
+  "max_up60": 15.9,
   "max_dn60": -0.15,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 4.34,
    "salesG_ttm": 6.0,
@@ -3285,7 +3285,7 @@
    "next_results": "2027-02-11",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3318,7 +3318,7 @@
   "max_up60": 16.11,
   "max_dn60": -12.72,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 44.68,
    "salesG_ttm": 41.87,
@@ -3330,7 +3330,7 @@
    "next_results": "2027-02-02",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3363,7 +3363,7 @@
   "max_up60": 24.49,
   "max_dn60": 1.77,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -0.17,
    "salesG_ttm": 8.3,
@@ -3375,7 +3375,7 @@
    "next_results": "2027-02-03",
    "sector": "Consumer Durables",
    "industry": "Motor Vehicles",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3408,7 +3408,7 @@
   "max_up60": 21.23,
   "max_dn60": 0.61,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 41.11,
    "salesG_ttm": 35.21,
@@ -3420,7 +3420,7 @@
    "next_results": "2027-01-21",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3453,7 +3453,7 @@
   "max_up60": 13.72,
   "max_dn60": -0.96,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 24.21,
    "salesG_ttm": 22.21,
@@ -3465,7 +3465,7 @@
    "next_results": "2027-02-02",
    "sector": "Technology Services",
    "industry": "Internet Software/Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3498,7 +3498,7 @@
   "max_up60": 28.89,
   "max_dn60": -7.32,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 153.67,
    "salesG_ttm": 115.24,
@@ -3510,7 +3510,7 @@
    "next_results": "2027-02-16",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3543,7 +3543,7 @@
   "max_up60": 10.91,
   "max_dn60": -7.08,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 13.36,
    "salesG_ttm": 12.38,
@@ -3555,7 +3555,7 @@
    "next_results": "2027-03-03",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3588,7 +3588,7 @@
   "max_up60": 36.62,
   "max_dn60": 0.8,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 103.21,
    "salesG_ttm": 93.33,
@@ -3600,7 +3600,7 @@
    "next_results": "2027-02-24",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3630,10 +3630,10 @@
   "kiss20": false,
   "index_above50": false,
   "ret5": 17.35,
-  "max_up60": 28.85,
+  "max_up60": 30.34,
   "max_dn60": 5.59,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 95.87,
    "salesG_ttm": 87.06,
@@ -3645,7 +3645,7 @@
    "next_results": "2027-02-17",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3678,7 +3678,7 @@
   "max_up60": 11.02,
   "max_dn60": -11.63,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 258.02,
    "salesG_ttm": null,
@@ -3690,7 +3690,7 @@
    "next_results": "2027-02-25",
    "sector": "Communications",
    "industry": "Specialty Telecommunications",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3721,9 +3721,9 @@
   "index_above50": false,
   "ret5": 20.6,
   "max_up60": 27.68,
-  "max_dn60": -9.25,
+  "max_dn60": -11.05,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 101.54,
    "salesG_ttm": 134.03,
@@ -3735,7 +3735,7 @@
    "next_results": "2027-03-09",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3757,7 +3757,7 @@
    "next_results": "2027-02-24",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3790,7 +3790,7 @@
   "max_up60": 23.98,
   "max_dn60": -7.31,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 23.14,
    "salesG_ttm": 36.56,
@@ -3802,7 +3802,7 @@
    "next_results": "2027-03-02",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3835,7 +3835,7 @@
   "max_up60": 13.68,
   "max_dn60": -8.68,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 85.5,
    "salesG_ttm": 48.69,
@@ -3847,7 +3847,7 @@
    "next_results": "2026-12-09",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3880,7 +3880,7 @@
   "max_up60": 22.07,
   "max_dn60": -7.84,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 58.45,
    "salesG_ttm": 40.74,
@@ -3892,7 +3892,7 @@
    "next_results": "2027-02-15",
    "sector": "Electronic Technology",
    "industry": "Computer Peripherals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3925,7 +3925,7 @@
   "max_up60": 27.51,
   "max_dn60": -3.74,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 61.18,
    "salesG_ttm": 35.27,
@@ -3937,7 +3937,7 @@
    "next_results": "2027-02-24",
    "sector": "Electronic Technology",
    "industry": "Electronic Production Equipment",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -3970,7 +3970,7 @@
   "max_up60": 16.58,
   "max_dn60": -3.18,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 28.03,
    "salesG_ttm": 20.09,
@@ -3982,7 +3982,7 @@
    "next_results": "2027-01-29",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4015,7 +4015,7 @@
   "max_up60": 24.39,
   "max_dn60": -3.94,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 26.87,
    "salesG_ttm": 16.82,
@@ -4027,7 +4027,7 @@
    "next_results": "2027-01-27",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4060,7 +4060,7 @@
   "max_up60": 25.45,
   "max_dn60": -3.47,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 57.44,
    "salesG_ttm": 37.13,
@@ -4072,7 +4072,7 @@
    "next_results": "2027-02-25",
    "sector": "Industrial Services",
    "industry": "Engineering & Construction",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4105,7 +4105,7 @@
   "max_up60": 47.82,
   "max_dn60": -6.55,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 49.89,
    "salesG_ttm": 30.84,
@@ -4117,7 +4117,7 @@
    "next_results": "2027-02-10",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4150,7 +4150,7 @@
   "max_up60": 30.33,
   "max_dn60": -7.8,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 379.27,
    "salesG_ttm": 256.33,
@@ -4162,7 +4162,7 @@
    "next_results": "2026-12-17",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4195,7 +4195,7 @@
   "max_up60": 19.19,
   "max_dn60": -15.92,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 81.49,
    "salesG_ttm": 57.05,
@@ -4207,7 +4207,7 @@
    "next_results": "2027-01-27",
    "sector": "Electronic Technology",
    "industry": "Electronic Components",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4240,7 +4240,7 @@
   "max_up60": 64.37,
   "max_dn60": -3.91,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 138.1,
    "salesG_ttm": 110.59,
@@ -4252,7 +4252,7 @@
    "next_results": "2027-02-11",
    "sector": "Electronic Technology",
    "industry": "Electronic Production Equipment",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4285,7 +4285,7 @@
   "max_up60": 16.61,
   "max_dn60": -4.35,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 53.07,
    "salesG_ttm": 21.43,
@@ -4297,7 +4297,7 @@
    "next_results": "2027-02-18",
    "sector": "Producer Manufacturing",
    "industry": "Industrial Machinery",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4330,7 +4330,7 @@
   "max_up60": 43.81,
   "max_dn60": -7.02,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 571.32,
    "salesG_ttm": 535.83,
@@ -4342,7 +4342,7 @@
    "next_results": "2027-02-16",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4375,7 +4375,7 @@
   "max_up60": 44.09,
   "max_dn60": -5.34,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 168.27,
    "salesG_ttm": 129.56,
@@ -4387,7 +4387,7 @@
    "next_results": "2027-03-04",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4420,7 +4420,7 @@
   "max_up60": 35.56,
   "max_dn60": -3.67,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 52.09,
    "salesG_ttm": 35.13,
@@ -4432,7 +4432,7 @@
    "next_results": "2027-03-11",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4465,7 +4465,7 @@
   "max_up60": 68.05,
   "max_dn60": -1.57,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 34.58,
    "salesG_ttm": 35.08,
@@ -4477,7 +4477,7 @@
    "next_results": "2027-02-03",
    "sector": "Producer Manufacturing",
    "industry": "Industrial Machinery",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4510,7 +4510,7 @@
   "max_up60": 22.5,
   "max_dn60": -2.16,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 53.67,
    "salesG_ttm": 50.7,
@@ -4522,7 +4522,7 @@
    "next_results": "2027-02-25",
    "sector": "Industrial Services",
    "industry": "Engineering & Construction",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4555,7 +4555,7 @@
   "max_up60": 39.37,
   "max_dn60": -4.68,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 103.13,
    "salesG_ttm": 71.88,
@@ -4567,7 +4567,7 @@
    "next_results": "2027-03-04",
    "sector": "Electronic Technology",
    "industry": "Computer Processing Hardware",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4600,7 +4600,7 @@
   "max_up60": 11.73,
   "max_dn60": -2.46,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 52.76,
    "salesG_ttm": 28.99,
@@ -4612,7 +4612,7 @@
    "next_results": "2027-01-27",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4643,9 +4643,9 @@
   "index_above50": false,
   "ret5": 9.84,
   "max_up60": 23.51,
-  "max_dn60": -2.91,
+  "max_dn60": -4.09,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 297.5,
    "salesG_ttm": 156.46,
@@ -4657,7 +4657,7 @@
    "next_results": "2027-02-02",
    "sector": "Electronic Technology",
    "industry": "Computer Processing Hardware",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4690,7 +4690,7 @@
   "max_up60": 34.35,
   "max_dn60": -5.46,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 61.01,
    "salesG_ttm": 44.37,
@@ -4702,7 +4702,7 @@
    "next_results": "2027-01-27",
    "sector": "Electronic Technology",
    "industry": "Computer Peripherals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4735,7 +4735,7 @@
   "max_up60": 32.05,
   "max_dn60": -6.26,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 55.46,
    "salesG_ttm": 20.66,
@@ -4747,7 +4747,7 @@
    "next_results": "2027-02-03",
    "sector": "Electronic Technology",
    "industry": "Computer Peripherals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4780,7 +4780,7 @@
   "max_up60": 17.3,
   "max_dn60": -8.82,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 29.61,
    "salesG_ttm": 21.62,
@@ -4792,7 +4792,7 @@
    "next_results": "2026-12-14",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4825,7 +4825,7 @@
   "max_up60": 13.46,
   "max_dn60": -2.9,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 38.42,
    "salesG_ttm": 25.07,
@@ -4837,7 +4837,7 @@
    "next_results": "2027-02-25",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4870,7 +4870,7 @@
   "max_up60": 22.12,
   "max_dn60": -5.68,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 27.14,
    "salesG_ttm": 23.84,
@@ -4882,7 +4882,7 @@
    "next_results": "2027-02-03",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4915,7 +4915,7 @@
   "max_up60": 39.57,
   "max_dn60": -1.0,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 127.49,
    "salesG_ttm": 77.19,
@@ -4927,7 +4927,7 @@
    "next_results": "2027-02-25",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -4960,7 +4960,7 @@
   "max_up60": 18.8,
   "max_dn60": 0.23,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 24.89,
    "salesG_ttm": 17.48,
@@ -4972,7 +4972,7 @@
    "next_results": "2027-03-03",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5005,7 +5005,7 @@
   "max_up60": 20.36,
   "max_dn60": -1.12,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 13.36,
    "salesG_ttm": 20.33,
@@ -5017,7 +5017,7 @@
    "next_results": "2027-03-04",
    "sector": "Utilities",
    "industry": "Alternative Power Generation",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5050,7 +5050,7 @@
   "max_up60": 6.04,
   "max_dn60": -0.71,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 15.79,
    "salesG_ttm": 13.47,
@@ -5062,7 +5062,7 @@
    "next_results": "2027-01-26",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5095,7 +5095,7 @@
   "max_up60": 5.12,
   "max_dn60": 0.23,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 13.16,
    "salesG_ttm": 9.75,
@@ -5107,7 +5107,7 @@
    "next_results": "2027-02-25",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5140,7 +5140,7 @@
   "max_up60": 2.57,
   "max_dn60": -1.43,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 6.58,
    "salesG_ttm": 6.8,
@@ -5152,7 +5152,7 @@
    "next_results": "2027-02-11",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5185,7 +5185,7 @@
   "max_up60": 4.18,
   "max_dn60": -1.17,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 13.04,
    "salesG_ttm": 7.91,
@@ -5197,7 +5197,7 @@
    "next_results": "2027-02-18",
    "sector": "Utilities",
    "industry": "Electric Utilities",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5230,7 +5230,7 @@
   "max_up60": 18.94,
   "max_dn60": -12.95,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -5242,7 +5242,7 @@
    "next_results": "2027-03-29",
    "sector": "Producer Manufacturing",
    "industry": "Industrial Machinery",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5275,7 +5275,7 @@
   "max_up60": 19.94,
   "max_dn60": -11.61,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -96.59,
    "salesG_ttm": -95.73,
@@ -5287,7 +5287,7 @@
    "next_results": "2027-03-18",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5320,7 +5320,7 @@
   "max_up60": 22.77,
   "max_dn60": -0.16,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 9.99,
    "salesG_ttm": 17.74,
@@ -5332,7 +5332,7 @@
    "next_results": "2027-03-01",
    "sector": "Electronic Technology",
    "industry": "Aerospace & Defense",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5363,9 +5363,9 @@
   "index_above50": false,
   "ret5": 11.76,
   "max_up60": 17.25,
-  "max_dn60": -17.25,
+  "max_dn60": -21.32,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -5377,7 +5377,7 @@
    "next_results": "2027-02-18",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5410,7 +5410,7 @@
   "max_up60": 18.65,
   "max_dn60": -2.14,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -1.47,
    "salesG_ttm": -1.76,
@@ -5422,7 +5422,7 @@
    "next_results": "2027-02-12",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5453,9 +5453,9 @@
   "index_above50": false,
   "ret5": 8.47,
   "max_up60": 15.63,
-  "max_dn60": -10.78,
+  "max_dn60": -12.47,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -25.9,
    "salesG_ttm": 0.09,
@@ -5467,7 +5467,7 @@
    "next_results": "2027-02-11",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5500,7 +5500,7 @@
   "max_up60": 24.34,
   "max_dn60": -2.61,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": -44.27,
@@ -5512,7 +5512,7 @@
    "next_results": "2026-12-10",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5545,7 +5545,7 @@
   "max_up60": 27.37,
   "max_dn60": -3.46,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 33.13,
    "salesG_ttm": 13.76,
@@ -5557,7 +5557,7 @@
    "next_results": "2027-02-02",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5590,7 +5590,7 @@
   "max_up60": 13.16,
   "max_dn60": 0.78,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 24.63,
    "salesG_ttm": 15.96,
@@ -5602,7 +5602,7 @@
    "next_results": "2027-02-02",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5635,7 +5635,7 @@
   "max_up60": 18.52,
   "max_dn60": -4.83,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 43.73,
    "salesG_ttm": 47.96,
@@ -5647,7 +5647,7 @@
    "next_results": "2027-02-09",
    "sector": "Electronic Technology",
    "industry": "Electronic Components",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5680,7 +5680,7 @@
   "max_up60": 23.17,
   "max_dn60": -2.52,
   "sessions_after": 11,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 16.19,
    "salesG_ttm": 6.13,
@@ -5692,7 +5692,7 @@
    "next_results": "2027-02-17",
    "sector": "Producer Manufacturing",
    "industry": "Electrical Products",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5722,10 +5722,10 @@
   "kiss20": true,
   "index_above50": false,
   "ret5": 12.67,
-  "max_up60": 17.83,
+  "max_up60": 19.13,
   "max_dn60": -4.34,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.25,
    "salesG_ttm": 30.29,
@@ -5737,7 +5737,7 @@
    "next_results": "2027-02-23",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5770,7 +5770,7 @@
   "max_up60": 13.32,
   "max_dn60": -12.12,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 12.4,
    "salesG_ttm": 11.44,
@@ -5782,7 +5782,7 @@
    "next_results": "2027-03-03",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5815,7 +5815,7 @@
   "max_up60": 17.26,
   "max_dn60": -3.33,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.23,
    "salesG_ttm": 35.73,
@@ -5827,7 +5827,7 @@
    "next_results": "2027-02-11",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5860,7 +5860,7 @@
   "max_up60": 27.79,
   "max_dn60": 0.41,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -5872,7 +5872,7 @@
    "next_results": "2027-03-25",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5904,7 +5904,7 @@
   "max_up60": null,
   "max_dn60": null,
   "sessions_after": 0,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": -5.9,
@@ -5916,7 +5916,7 @@
    "next_results": null,
    "sector": "Electronic Technology",
    "industry": "Electronic Equipment/Instruments",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5949,7 +5949,7 @@
   "max_up60": 5.15,
   "max_dn60": -5.48,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 32.19,
    "salesG_ttm": 20.86,
@@ -5961,7 +5961,7 @@
    "next_results": "2027-02-04",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -5994,7 +5994,7 @@
   "max_up60": 4.05,
   "max_dn60": -14.94,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -0.17,
    "salesG_ttm": 8.3,
@@ -6006,7 +6006,7 @@
    "next_results": "2027-02-03",
    "sector": "Consumer Durables",
    "industry": "Motor Vehicles",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6039,7 +6039,7 @@
   "max_up60": 7.17,
   "max_dn60": -7.56,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 55.5,
    "salesG_ttm": 37.83,
@@ -6051,7 +6051,7 @@
    "next_results": "2027-02-17",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6084,7 +6084,7 @@
   "max_up60": 5.07,
   "max_dn60": -16.95,
   "sessions_after": 6,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 31.8,
    "salesG_ttm": 38.18,
@@ -6096,7 +6096,7 @@
    "next_results": "2027-03-18",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6125,11 +6125,11 @@
   "kiss50": false,
   "kiss20": true,
   "index_above50": false,
-  "ret5": -0.09,
+  "ret5": -2.18,
   "max_up60": 4.35,
-  "max_dn60": -1.42,
+  "max_dn60": -2.27,
   "sessions_after": 5,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": -0.28,
    "salesG_ttm": 0.51,
@@ -6141,7 +6141,7 @@
    "next_results": "2027-02-04",
    "sector": "Consumer Services",
    "industry": "Broadcasting",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6170,11 +6170,11 @@
   "kiss50": false,
   "kiss20": false,
   "index_above50": false,
-  "ret5": 4.86,
-  "max_up60": 6.3,
+  "ret5": 3.36,
+  "max_up60": 7.26,
   "max_dn60": -2.15,
   "sessions_after": 5,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 4.34,
    "salesG_ttm": 6.0,
@@ -6186,7 +6186,7 @@
    "next_results": "2027-02-11",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6218,7 +6218,7 @@
   "max_up60": 7.69,
   "max_dn60": -9.71,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 52.09,
    "salesG_ttm": 35.13,
@@ -6230,7 +6230,7 @@
    "next_results": "2027-03-11",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6262,7 +6262,7 @@
   "max_up60": 15.61,
   "max_dn60": -24.94,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -6274,7 +6274,7 @@
    "next_results": null,
    "sector": "Miscellaneous",
    "industry": "Investment Trusts/Mutual Funds",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6303,10 +6303,10 @@
   "kiss50": false,
   "kiss20": false,
   "index_above50": false,
-  "max_up60": 17.65,
+  "max_up60": 18.95,
   "max_dn60": 9.97,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 39.25,
    "salesG_ttm": 30.29,
@@ -6318,7 +6318,7 @@
    "next_results": "2027-02-23",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6350,7 +6350,7 @@
   "max_up60": 33.12,
   "max_dn60": 11.26,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 26.7,
    "salesG_ttm": 28.84,
@@ -6362,7 +6362,7 @@
    "next_results": "2027-03-11",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6392,9 +6392,9 @@
   "kiss20": true,
   "index_above50": false,
   "max_up60": 3.08,
-  "max_dn60": -2.56,
+  "max_dn60": -2.64,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 79.59,
    "salesG_ttm": 61.04,
@@ -6406,7 +6406,7 @@
    "next_results": "2027-03-03",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6438,7 +6438,7 @@
   "max_up60": 5.19,
   "max_dn60": -8.53,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 42.56,
    "salesG_ttm": 38.93,
@@ -6450,7 +6450,7 @@
    "next_results": "2027-03-01",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6480,9 +6480,9 @@
   "kiss20": true,
   "index_above50": false,
   "max_up60": 1.57,
-  "max_dn60": -1.33,
+  "max_dn60": -1.34,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": null,
    "salesG_ttm": null,
@@ -6494,7 +6494,7 @@
    "next_results": null,
    "sector": "Miscellaneous",
    "industry": "Investment Trusts/Mutual Funds",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6526,7 +6526,7 @@
   "max_up60": 16.47,
   "max_dn60": -2.53,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 12.4,
    "salesG_ttm": 11.44,
@@ -6538,7 +6538,7 @@
    "next_results": "2027-03-03",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6570,7 +6570,7 @@
   "max_up60": 0.4,
   "max_dn60": -16.6,
   "sessions_after": 4,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 103.21,
    "salesG_ttm": 93.33,
@@ -6582,7 +6582,7 @@
    "next_results": "2027-02-24",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6612,9 +6612,9 @@
   "kiss20": true,
   "index_above50": false,
   "max_up60": 7.66,
-  "max_dn60": -11.79,
+  "max_dn60": -12.11,
   "sessions_after": 3,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 157.91,
    "salesG_ttm": 100.61,
@@ -6626,7 +6626,7 @@
    "next_results": "2027-03-18",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6658,7 +6658,7 @@
   "max_up60": 2.99,
   "max_dn60": -2.15,
   "sessions_after": 3,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 29.89,
    "salesG_ttm": 31.28,
@@ -6670,7 +6670,7 @@
    "next_results": "2027-03-02",
    "sector": "Health Technology",
    "industry": "Medical Specialties",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6702,7 +6702,7 @@
   "max_up60": 3.16,
   "max_dn60": -0.63,
   "sessions_after": 3,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 8.99,
    "salesG_ttm": 9.3,
@@ -6714,7 +6714,7 @@
    "next_results": "2027-02-25",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6744,9 +6744,9 @@
   "kiss20": true,
   "index_above50": false,
   "max_up60": 2.66,
-  "max_dn60": -0.23,
+  "max_dn60": -0.69,
   "sessions_after": 3,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 6.68,
    "salesG_ttm": 6.92,
@@ -6758,7 +6758,7 @@
    "next_results": "2027-02-04",
    "sector": "Health Technology",
    "industry": "Biotechnology",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  },
@@ -6788,9 +6788,9 @@
   "kiss20": false,
   "index_above50": false,
   "max_up60": 3.73,
-  "max_dn60": -2.15,
+  "max_dn60": -4.41,
   "sessions_after": 3,
-  "computed": "2026-12-08",
+  "computed": "2026-12-09",
   "fund": {
    "salesG_q": 21.8,
    "salesG_ttm": 15.27,
@@ -6802,7 +6802,7 @@
    "next_results": "2027-02-17",
    "sector": "Health Technology",
    "industry": "Pharmaceuticals: Major",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "قيم آخر ربع معلن وقت الحساب؛ إن كانت النتائج بعد تاريخ الذكر فهي ليست ما رآه المحاضر"
   }
  }
