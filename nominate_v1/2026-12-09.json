@@ -625,7 +625,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-31",
      "fwd": {
-      "mcap": 5350503675.160516,
+      "mcap": 5350503906,
       "eps_fy_next": 0.6,
       "rev_fy_next": 914105931,
       "rev_fwd_growth": 9.6,
@@ -673,7 +673,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-18",
      "fwd": {
-      "mcap": 4065324237.0972533,
+      "mcap": 4065324097.0000005,
       "eps_fy_next": 1.2,
       "rev_fy_next": 875650507,
       "rev_fwd_growth": 3.9,
@@ -721,7 +721,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-03-03",
      "fwd": {
-      "mcap": 1356821212.2437315,
+      "mcap": 1356821288.9999998,
       "eps_fy_next": -0.7,
       "rev_fy_next": 365097219,
       "rev_fwd_growth": 2.1,
@@ -769,7 +769,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-02-11",
      "fwd": {
-      "mcap": 4862757272.743147,
+      "mcap": 4862756836,
       "eps_fy_next": 0.2,
       "rev_fy_next": 6962612831,
       "rev_fwd_growth": 6.5,
@@ -817,7 +817,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-11",
      "fwd": {
-      "mcap": 14928530482.478035,
+      "mcap": 14928531250.000002,
       "eps_fy_next": 1.2,
       "rev_fy_next": 681555307,
       "rev_fwd_growth": 6.1,
@@ -865,7 +865,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-02",
      "fwd": {
-      "mcap": 15259246366.904549,
+      "mcap": 15259246094,
       "eps_fy_next": 5.6,
       "rev_fy_next": 1177707047,
       "rev_fwd_growth": 1.8,
@@ -913,7 +913,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-02-25",
      "fwd": {
-      "mcap": 3341717512.6655216,
+      "mcap": 3341717285,
       "eps_fy_next": 3.0,
       "rev_fy_next": 1106366660,
       "rev_fwd_growth": 2.1,
@@ -961,7 +961,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-02",
      "fwd": {
-      "mcap": 8974273769.230768,
+      "mcap": 8974274353.000002,
       "eps_fy_next": 1.1,
       "rev_fy_next": 1864946507,
       "rev_fwd_growth": 8.0,
@@ -1009,7 +1009,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-02-08",
      "fwd": {
-      "mcap": 5749939480.930092,
+      "mcap": 5749939453,
       "eps_fy_next": 0.2,
       "rev_fy_next": 740471657,
       "rev_fwd_growth": 3.0,
@@ -1057,7 +1057,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-18",
      "fwd": {
-      "mcap": 25061618302.943333,
+      "mcap": 25061618652,
       "eps_fy_next": 0.7,
       "rev_fy_next": 1733201593,
       "rev_fwd_growth": 4.8,
@@ -1105,7 +1105,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-02",
      "fwd": {
-      "mcap": 6558617626.168533,
+      "mcap": 6558617828,
       "eps_fy_next": 0.8,
       "rev_fy_next": 942790038,
       "rev_fwd_growth": 7.2,
@@ -1153,7 +1153,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-09",
      "fwd": {
-      "mcap": 265100353833.8326,
+      "mcap": 265100374999.99997,
       "eps_fy_next": 1.3,
       "rev_fy_next": 6078977820,
       "rev_fwd_growth": 5.8,
@@ -1201,7 +1201,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-23",
      "fwd": {
-      "mcap": 6581995069.24726,
+      "mcap": 6581995361,
       "eps_fy_next": 5.1,
       "rev_fy_next": 2654205047,
       "rev_fwd_growth": 1.3,
@@ -1249,7 +1249,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-11",
      "fwd": {
-      "mcap": 4875018294.346538,
+      "mcap": 4875018065.999999,
       "eps_fy_next": 13.7,
       "rev_fy_next": 9255198050,
       "rev_fwd_growth": 2.6,
@@ -1297,7 +1297,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-02",
      "fwd": {
-      "mcap": 9695030527.086006,
+      "mcap": 9695030273,
       "eps_fy_next": 2.8,
       "rev_fy_next": 3478479315,
       "rev_fwd_growth": -0.2,
@@ -1335,13 +1335,6 @@
  },
  "catalysts": [
   {
-   "sym": "COST",
-   "name": "Costco Wholesale Corporation",
-   "date": "2026-12-10",
-   "sector": "Retail Trade",
-   "moves": "XRT"
-  },
-  {
    "sym": "AVGO",
    "name": "Broadcom Inc.",
    "date": "2026-12-09",
@@ -1351,6 +1344,20 @@
   {
    "sym": "ORCL",
    "name": "Oracle Corporation",
+   "date": "2026-12-14",
+   "sector": "Technology Services",
+   "moves": "QQQ / XLK"
+  },
+  {
+   "sym": "COST",
+   "name": "Costco Wholesale Corporation",
+   "date": "2026-12-10",
+   "sector": "Retail Trade",
+   "moves": "XRT"
+  },
+  {
+   "sym": "ORCL/PD",
+   "name": "Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D-",
    "date": "2026-12-14",
    "sector": "Technology Services",
    "moves": "QQQ / XLK"
