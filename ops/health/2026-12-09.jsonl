@@ -8,3 +8,4 @@
 {"at": "2026-12-09T12:24:11Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_2", "ok": false, "detail": "data and TASI bars now 2026-12-09; screen_course.json still 2026-12-08 (when_utc 2026-12-08T23:45:56, tasi_bars_last_date 2026-12-08)"}
 {"at": "2026-12-09T12:24:11Z", "task": "dispatcher", "branch": "B", "step": "diagnose", "ok": false, "detail": "daily_data step 'course screen' failed (continue-on-error): unittest ImportError tests/test_us_guard_e2e.py needs pytest not installed in workflow; screen_course.py never ran"}
 {"at": "2026-12-09T12:24:11Z", "task": "dispatcher", "branch": "B", "step": "redispatch_skipped", "ok": false, "detail": "second daily_data dispatch skipped: failure deterministic, would repeat; no card built"}
+{"at": "2026-12-09T13:21:11Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch-us-loop", "ok": true, "detail": "no US loop run in progress today; dispatched intraday_us_loop.yml, run 48311251191 in_progress"}
