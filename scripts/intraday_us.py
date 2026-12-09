@@ -31,8 +31,12 @@ flt = [{"left": "type", "operation": "equal", "right": "stock"},
 rows = [dict(zip(cols, x["d"])) for x in post({"filter": flt, "options": {"lang": "en"}, "markets": ["america"], "columns": cols, "range": [0, 3000]})["data"]]
 spx = dict(zip(["close", "SMA50", "Perf.1M", "Perf.3M"], post({"symbols": {"tickers": ["SP:SPX"]}, "columns": ["close", "SMA50", "Perf.1M", "Perf.3M"]})["data"][0]["d"]))
 
-CJ = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
-card = {r["sym"]: r for r in CJ["rows"]}
+try:   # فرع تجريبي 2026-12-09: غياب البطاقة أو تلفها لا يوقف الفحص؛ تاريخها غير معروف فيُحجب الدخول، ويستمر الكاشف اليومي
+    CJ = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
+    if not isinstance(CJ, dict): raise ValueError("card.json ليس كائناً")
+except Exception as _e:
+    CJ = {"date": None, "rows": [], "load_error": f"{type(_e).__name__}: {_e}"[:160]}
+card = {r["sym"]: r for r in CJ.get("rows", []) if isinstance(r, dict) and r.get("sym")}
 # حارس التنبيهات (2026-12-08): حداثة البطاقة، وصحة كل مستوى، وسجل التسليم
 import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import alert_guard as G
@@ -40,6 +44,7 @@ FR = G.card_freshness(CJ.get("date"), "us", ny.date())
 _wl, _wd = G.last_written(os.path.join(ROOT, "us", "card_history.jsonl"))
 WRITTEN = _wl if _wd == CJ.get("date") else G.written_levels_from(CJ)
 state.setdefault("guard", {})["card"] = {k: FR.get(k) for k in ("card_date", "fresh", "last_session")}
+if CJ.get("load_error"): state["guard"]["card"]["load_error"] = CJ["load_error"]
 print("بطاقة المستويات:", FR)
 # أسعار أسهم البطاقة التي قد لا تمر بفلتر الماسح (مثل أسهم ذكرها المحاضر وعائد سنتها أقل)
 miss = [s for s in card if s not in {r["name"] for r in rows}]
