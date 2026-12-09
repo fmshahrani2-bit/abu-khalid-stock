@@ -31,8 +31,12 @@ flt = [{"left": "type", "operation": "equal", "right": "stock"},
 rows = [dict(zip(cols, x["d"])) for x in post({"filter": flt, "options": {"lang": "en"}, "markets": ["america"], "columns": cols, "range": [0, 3000]})["data"]]
 spx = dict(zip(["close", "SMA50", "Perf.1M", "Perf.3M"], post({"symbols": {"tickers": ["SP:SPX"]}, "columns": ["close", "SMA50", "Perf.1M", "Perf.3M"]})["data"][0]["d"]))
 
-CJ = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
-card = {r["sym"]: r for r in CJ["rows"]}
+try:   # فرع تجريبي 2026-12-09: غياب البطاقة أو تلفها لا يوقف الفحص؛ تاريخها غير معروف فيُحجب الدخول، ويستمر الكاشف اليومي
+    CJ = json.load(open(os.path.join(ROOT, "us", "card.json"), encoding="utf-8"))
+    if not isinstance(CJ, dict): raise ValueError("card.json ليس كائناً")
+except Exception as _e:
+    CJ = {"date": None, "rows": [], "load_error": f"{type(_e).__name__}: {_e}"[:160]}
+card = {r["sym"]: r for r in CJ.get("rows", []) if isinstance(r, dict) and r.get("sym")}
 # حارس التنبيهات (2026-12-08): حداثة البطاقة، وصحة كل مستوى، وسجل التسليم
 import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import alert_guard as G
@@ -40,6 +44,7 @@ FR = G.card_freshness(CJ.get("date"), "us", ny.date())
 _wl, _wd = G.last_written(os.path.join(ROOT, "us", "card_history.jsonl"))
 WRITTEN = _wl if _wd == CJ.get("date") else G.written_levels_from(CJ)
 state.setdefault("guard", {})["card"] = {k: FR.get(k) for k in ("card_date", "fresh", "last_session")}
+if CJ.get("load_error"): state["guard"]["card"]["load_error"] = CJ["load_error"]
 print("بطاقة المستويات:", FR)
 # أسعار أسهم البطاقة التي قد لا تمر بفلتر الماسح (مثل أسهم ذكرها المحاضر وعائد سنتها أقل)
 miss = [s for s in card if s not in {r["name"] for r in rows}]
@@ -93,7 +98,12 @@ for r in rows:
         has_shape = shape in ("VCP", "شيك أوت")
         if c > t >= pc and has_shape:                  # عبر الدخول اليوم فقط، وفي سهم له شكل من الكورس
             tag = shape
-            alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r), old) if x)))
+            ok_entry, why_blocked = G.entry_allowed(FR)   # فرع تجريبي: لا تنبيه دخول من بطاقة قديمة
+            if ok_entry:
+                alert(s, "trigger", "chase" if c > t * 1.03 else "ready", line(nm, round(c, 2), t, st, rv, " — ".join(x for x in (tag, earn(r), old) if x)))
+            else:
+                sup = state.setdefault("guard", {}).setdefault("suppressed_entries", {})
+                sup.setdefault(s, {"at": ry.strftime("%H:%M"), "price": round(c, 2), "trigger": t, "stop": st, "reason": why_blocked})
         if st and c < st <= pc and cr.get("status") != "أُبطلت الفرضية":
             alert(s, "stop", "stop", line(nm, round(c, 2), stop=st, extra=old))
     sh = shapes.get(s)
