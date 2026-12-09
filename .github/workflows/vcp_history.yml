@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: repo-writes
+  group: vcp-history   # مستقل: لا يكتب إلا analysis/vcp_ab ويدفع بإعادة المحاولة، فلا ينتظر حلقة الجلسة
   cancel-in-progress: false
 jobs:
   history:
