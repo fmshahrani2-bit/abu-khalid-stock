@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-09",
+ "bars_last_session": "2026-12-08",
+ "reviewed": 44,
+ "rows": [
+  {
+   "sym": "BTSG",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد حاد بعد فجوة وتذبذب واسع، لا انكماشات تصغر تحت قمة واحدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "CVLT",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، لم يبتعد فوق الدخول 3%",
+    "shakeout": "الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود ممتد فوق القاعدة بعد تصحيح واحد، لا انكماشات متتالية",
+   "levels_changed": false
+  },
+  {
+   "sym": "EVER",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "نطاق 27–31 بعد فجوة، وقيعانه غير صاعدة (26.76 أدنى من 27.30) فهو نطاق مرتخٍ لا VCP",
+   "levels_changed": false
+  },
+  {
+   "sym": "IBB",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صندوق مؤشر وصعود ممتد بتذبذب واسع، لا شكل من الكورس",
+   "levels_changed": false
+  },
+  {
+   "sym": "MANE",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح عميق 24% من القمة وتذبذب واسع، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "MRNA",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود حاد ثم تصحيح عميق وعودة، لا انكماشات تصغر",
+   "levels_changed": false
+  },
+  {
+   "sym": "PNR",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، قاع آخر انكماش لم يُكسر، القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد على شكل V من قاع بعيد ثم كسر قاع آخر تراجع، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "TENB",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، لم يبتعد فوق الدخول 3%، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "اندفاع عمودي بعد تصحيح عميق 28%، ممتد ولا قاعدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "RSKD",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "فجوة ثم صعود ممتد بانكماش واحد، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "BRZE",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "فجوة صعود ثم سعر شبه متجمد حول 46.5 منذ نحو 35 جلسة، فهو سعر صفقة استحواذ على الأرجح وليس قاعدة",
+   "levels_changed": false,
+   "group_changed_to": "مستبعد"
+  },
+  {
+   "sym": "APPN",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "قمم وقيعان صاعدة لكن الانكماشات لا تصغر بوضوح (12.6% ثم 12.7% ثم 8.6%)، لا VCP واضح",
+   "levels_changed": false
+  },
+  {
+   "sym": "CLMB",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "قيعان غير صاعدة (39.87 أدنى من 41.28) وحجم فوق المتوسط، لا VCP",
+   "levels_changed": false
+  },
+  {
+   "sym": "RXO",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "فجوة صعود ثم نطاق ضيق صاعد بانكماش واحد بحجم فوق المتوسط، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "CBLL",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود على درجات بقمم متصاعدة، لا انكماشات تحت قمة قاعدة واحدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "ELF",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح 16% بذيل طويل، لا انكماشات تصغر",
+   "levels_changed": false
+  },
+  {
+   "sym": "WAT",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود منتظم ثم تراجع واحد بحجم فوق المتوسط (1.12×)، لا انكماشات تصغر",
+   "levels_changed": false
+  },
+  {
+   "sym": "PRG",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، لم يبتعد فوق الدخول 3%",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد V من قاع بعيد وصعود ممتد، لا قاعدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "LNG",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تذبذبات واسعة 15% فأكثر، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "LFST",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "الوقف تحت الذيل فوق 8%"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تذبذب واسع 20% وحجم مرتفع، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "CPA",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تذبذب واسع 12% فأكثر، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "AHR",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "اندفاع ممتد بعد تصحيح، لا انكماشات",
+   "levels_changed": false
+  },
+  {
+   "sym": "MSGE",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "نطاق مرتخٍ بذيول طويلة وانكماش واحد، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "EXPD",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "انكماشات تصغر لكن الحجم في آخرها فوق متوسط 50 (1.17×)، وشرط جفاف الحجم من الدرس 12 غير متحقق",
+   "levels_changed": false
+  },
+  {
+   "sym": "TEN",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح من القمة تحت متوسط 50 ثم ارتداد، لا قاعدة متقلصة تحت قمة",
+   "levels_changed": false
+  },
+  {
+   "sym": "MIRM",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "فجوة ثم علم ضيق بانكماش واحد، لا VCP بعد",
+   "levels_changed": false
+  },
+  {
+   "sym": "DHT",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح عميق من القمة ثم ارتداد قرب متوسط 50، لا قاعدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "BWIN",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "السعر شبه متجمد حول 32 منذ نحو شهرين بمدى أقل من 1%، فهو سعر صفقة استحواذ على الأرجح وليس قاعدة",
+   "levels_changed": false,
+   "group_changed_to": "مستبعد"
+  },
+  {
+   "sym": "ZIM",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، لم يبتعد فوق الدخول 3%",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود ممتد بانكماش واحد وحجم مرتفع، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "WELL",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "صعود ممتد بعد تصحيح، حجم آخر تراجع 1.56× المتوسط",
+   "levels_changed": false
+  },
+  {
+   "sym": "HNI",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "نطاق جانبي طويل بانكماش واحد وحجم فوق المتوسط، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "KNTK",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "حجم آخر انكماش تحت متوسط 50، القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "انكماشات تصغر لكن حجم آخرها 1.93× المتوسط، أي بيع لا جفاف",
+   "levels_changed": false
+  },
+  {
+   "sym": "TRGP",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تذبذبات واسعة 15% فأكثر بقيعان غير منتظمة، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "TK",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح تحت متوسط 50 ونطاق جانبي بحجم مرتفع في آخره، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "TRMD",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×، لا عودة خلال 3 جلسات"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح حاد من القمة ثم ارتداد إلى متوسط 50، لا قاعدة متقلصة تحت قمة",
+   "levels_changed": false
+  },
+  {
+   "sym": "INSW",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح عميق 22% ثم ارتداد قرب متوسط 50، لا قاعدة متقلصة تحت قمة",
+   "levels_changed": false
+  },
+  {
+   "sym": "FLOC",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "حجم آخر انكماش تحت متوسط 50، القمم داخل القاعدة",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "هبوط ثم ارتداد بقيعان غير منتظمة وحجم فوق المتوسط في آخر انكماش، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "WKC",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "حجم آخر انكماش تحت متوسط 50، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "نطاق جانبي فوق متوسط 50 بحجم فوق المتوسط في آخر انكماش، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "BMRN",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، قاع آخر انكماش لم يُكسر",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "اندفاع ثم تراجع كسر قاع آخر انكماش بحجم فوق المتوسط، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "TNK",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "تصحيح عميق 21% تحت متوسط 50 ثم ارتداد، لا قاعدة متقلصة تحت قمة",
+   "levels_changed": false
+  },
+  {
+   "sym": "ARX",
+   "detector_shape": "VCP",
+   "detector_failed_conditions": {
+    "vcp": "لا شيء (VCP)",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "السعر شبه متجمد حول 20.0 منذ نحو شهرين بمدى أقل من 1%، فهذا ليس انكماشات بل سعر صفقة استحواذ على الأرجح",
+   "levels_changed": false,
+   "group_changed_to": "مستبعد"
+  },
+  {
+   "sym": "OOMA",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، لم يبتعد فوق الدخول 3%، الوقف 8% أو أقل",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد عمودي من اتجاه هابط، لا قاعدة",
+   "levels_changed": false
+  },
+  {
+   "sym": "ATI",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، آخر انكماش أقل من 10%، لم يبتعد فوق الدخول 3%، الوقف 8% أو أقل",
+    "shakeout": "لا كسر لأدنى قاع 20 جلسة في آخر 15 جلسة"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد من قاع عميق تحت القاعدة، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "PTGX",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، لم يبتعد فوق الدخول 3%",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "هبوط من القمة ثم ارتداد بقيعان غير صاعدة، لا شكل",
+   "levels_changed": false
+  },
+  {
+   "sym": "SNDA",
+   "detector_shape": "لا شكل",
+   "detector_failed_conditions": {
+    "vcp": "عدد الانكماشات 3 فأكثر، حجم آخر انكماش تحت متوسط 50، لم يبتعد فوق الدخول 3%، الوقف 8% أو أقل",
+    "shakeout": "الذيل كُسر لاحقاً، الوقف تحت الذيل فوق 8%، حجم الكسر أقل من 1.5×"
+   },
+   "eye_shape": "لا شكل",
+   "reason": "ارتداد من اتجاه هابط تحت متوسط 50، لا قاعدة",
+   "levels_changed": false
+  }
+ ]
+}

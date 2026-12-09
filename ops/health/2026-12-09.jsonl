@@ -1,2 +1,3 @@
 {"at": "2026-12-09T06:21:17Z", "task": "dispatcher", "branch": "A", "step": "A1-sync-levels", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-08 = sa/card.json date 2026-12-08 (laptop)"}
 {"at": "2026-12-09T06:21:17Z", "task": "dispatcher", "branch": "A", "step": "A2-dispatch-intraday_loop", "ok": true, "detail": "dispatched 06:20:51Z; run 48243021176 in_progress"}
+{"at": "2026-12-09T06:58:53Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 128; needs_eye 44; eye shape changes 1 (ARX VCP->لا شكل); moved to مستبعد by eye 3 (ARX,BWIN,BRZE); levels changed 0; laptop card present: no (device task suspended device_absent, last fired 2026-12-04); us_card run 48246594678 ok; bars run 48247184517 ok"}
