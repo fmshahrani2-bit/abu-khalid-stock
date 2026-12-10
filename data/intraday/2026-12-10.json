@@ -3,7 +3,8 @@
   "TASI|above50": "10:00",
   "6015|newcand": "10:30",
   "2200|newcand": "10:30",
-  "8313|newcand": "10:30"
+  "8313|newcand": "10:30",
+  "4310|newcand": "12:30"
  },
  "runs": [
   "10:00",
@@ -15,7 +16,8 @@
   "11:30",
   "11:45",
   "12:00",
-  "12:15"
+  "12:15",
+  "12:30"
  ],
  "guard": {
   "card": {
@@ -50,6 +52,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 55"
+  },
+  {
+   "at": "2026-12-10T09:30:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7581471218"
+  },
+  {
+   "at": "2026-12-10T09:30:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 56"
   }
  ]
 }
