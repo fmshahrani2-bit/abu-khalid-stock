@@ -9,14 +9,16 @@
   "KRYS|stop": "18:30",
   "CRWD|stop": "18:30",
   "EVR|stop": "18:30",
-  "CR|stop": "18:30"
+  "CR|stop": "18:30",
+  "NUE|stop": "18:45"
  },
  "runs": [
   "17:30",
   "17:45",
   "18:00",
   "18:15",
-  "18:30"
+  "18:30",
+  "18:45"
  ],
  "guard": {
   "card": {
@@ -50,6 +52,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 60"
+  },
+  {
+   "at": "2026-12-10T15:45:02Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7591602233"
+  },
+  {
+   "at": "2026-12-10T15:45:02Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 61"
   }
  ]
 }
