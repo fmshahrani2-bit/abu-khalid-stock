@@ -1,9 +1,17 @@
 {
- "sent": {},
+ "sent": {
+  "GH|stop": "18:15",
+  "TK|stop": "18:15",
+  "CVX|stop": "18:15",
+  "XMTR|stop": "18:15",
+  "INSW|stop": "18:15",
+  "PNR|stop": "18:15"
+ },
  "runs": [
   "17:30",
   "17:45",
-  "18:00"
+  "18:00",
+  "18:15"
  ],
  "guard": {
   "card": {
@@ -11,5 +19,20 @@
    "fresh": true,
    "last_session": "2026-12-09"
   }
- }
+ },
+ "issue": 12,
+ "delivery": [
+  {
+   "at": "2026-12-10T15:15:03Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7590697409"
+  },
+  {
+   "at": "2026-12-10T15:15:03Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 59"
+  }
+ ]
 }
