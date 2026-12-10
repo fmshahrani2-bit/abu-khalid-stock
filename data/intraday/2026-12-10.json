@@ -1,10 +1,14 @@
 {
  "sent": {
-  "TASI|above50": "10:00"
+  "TASI|above50": "10:00",
+  "6015|newcand": "10:30",
+  "2200|newcand": "10:30",
+  "8313|newcand": "10:30"
  },
  "runs": [
   "10:00",
-  "10:15"
+  "10:15",
+  "10:30"
  ],
  "guard": {
   "card": {
@@ -27,6 +31,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 54"
+  },
+  {
+   "at": "2026-12-10T07:30:02Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7578680785"
+  },
+  {
+   "at": "2026-12-10T07:30:02Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 55"
   }
  ]
 }
