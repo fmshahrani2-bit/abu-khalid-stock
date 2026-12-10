@@ -8,3 +8,4 @@
 {"at": "2026-12-10T13:20:50Z", "task": "dispatcher", "branch": "C", "step": "C/A2 us loop check", "ok": true, "detail": "run 48487896729 in_progress (schedule, created 2026-12-10T06:30:25Z); no dispatch"}
 {"at": "2026-12-10T13:49:28Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "check_fresh ok؛ مهمة اللابتوب معطلة (الجهاز غير متصل) ولم تعمل اليوم؛ بطاقة سحابية 10 مرشح + 1 مستبعد + 4 احتياط، لا جاهز؛ لوحة المتابعة datasets/card v27؛ sa/card.json كُتب (cloud)"}
 {"at": "2026-12-10T18:45:46Z", "task": "cloud-card", "pass": "21", "mode": "none", "ok": true, "detail": "بطاقة السحابة cards/2026-12-10.json موجودة من تشغيل 16؛ بطاقة اللابتوب claude/out/daily_card_2026-12-10.json ما زالت غير موجودة، فلا مقارنة جديدة ولا عمل على البطاقة"}
+{"at": "2026-12-10T18:46:08Z", "task": "health-report", "ok": true, "detail": "telegram HTTP 200 message_id 62"}
