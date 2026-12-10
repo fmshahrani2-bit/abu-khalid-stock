@@ -6,3 +6,4 @@
 {"at": "2026-12-10T12:21:06Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors 48544660328 success; daily_data 48544672854 success"}
 {"at": "2026-12-10T12:23:34Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_2", "ok": true, "detail": "fresh after dispatch (1 daily_data dispatch)"}
 {"at": "2026-12-10T13:20:50Z", "task": "dispatcher", "branch": "C", "step": "C/A2 us loop check", "ok": true, "detail": "run 48487896729 in_progress (schedule, created 2026-12-10T06:30:25Z); no dispatch"}
+{"at": "2026-12-10T13:49:28Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "check_fresh ok؛ مهمة اللابتوب معطلة (الجهاز غير متصل) ولم تعمل اليوم؛ بطاقة سحابية 10 مرشح + 1 مستبعد + 4 احتياط، لا جاهز؛ لوحة المتابعة datasets/card v27؛ sa/card.json كُتب (cloud)"}
