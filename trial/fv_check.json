@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-09",
+ "last_check": "2026-12-10",
  "card_date": "2026-12-03",
  "card_session": "2026-12-02",
- "latest_us_session": "2026-12-08",
+ "latest_us_session": "2026-12-09",
  "filled": 0,
  "total": 121,
  "spx_fv_best_sector": null,
  "spx_fv_best_industry": null,
  "ok": false,
- "reason": "stale card: newest project card is still us_card_2026-12-03 (2026-12-02 session); no laptop card for sessions 2026-12-03..2026-12-08; device task 'الأمريكي اليومي' not running (compare_us/2026-12-09.md: suspended, device_absent); cloud card cards_us/2026-12-09.json exists but is test-only and not approved for the trial; no fv_ fields",
+ "reason": "stale card: newest project card is still us_card_2026-12-03 (2026-12-02 session); no laptop card for sessions 2026-12-03..2026-12-09; device task 'الأمريكي اليومي' suspended (device_absent) per compare_us/2026-12-10.md; cloud card cards_us/2026-12-10.json is test-only, not approved for the trial; no fv_ fields. us/card.json already holds the 2026-12-03 card (sync skipped, nothing newer).",
  "reported_ok_once": false
 }
