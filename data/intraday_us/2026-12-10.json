@@ -1,0 +1,13 @@
+{
+ "sent": {},
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-10",
+   "fresh": true,
+   "last_session": "2026-12-09"
+  }
+ }
+}
