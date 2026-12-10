@@ -1,6 +1,7 @@
 {
- "date": "2026-12-08",
- "source": "claude/out/daily_card_2026-12-08.json",
+ "date": "2026-12-09",
+ "source": "claude/out/daily_card_2026-12-09.json",
+ "source_kind": "laptop",
  "rows": [
   {
    "sym": "2083",
@@ -9,14 +10,6 @@
    "trigger": 49.82,
    "stop": 47.8,
    "status": "اقتراب"
-  },
-  {
-   "sym": "8300",
-   "name": "الوطنية للتأمين",
-   "group": "مرشح",
-   "trigger": 15.19,
-   "stop": 14.67,
-   "status": "تحت المراقبة"
   },
   {
    "sym": "8250",
@@ -64,14 +57,6 @@
    "group": "مرشح",
    "trigger": 61.8,
    "stop": 57.95,
-   "status": "تحت المراقبة"
-  },
-  {
-   "sym": "6015",
-   "name": "أمريكانا",
-   "group": "مرشح",
-   "trigger": 2.67,
-   "stop": 2.46,
    "status": "تحت المراقبة"
   }
  ]
