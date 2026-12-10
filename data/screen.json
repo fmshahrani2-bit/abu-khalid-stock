@@ -1,22 +1,22 @@
 {
- "when": "2026-12-09T12:22:22",
+ "when": "2026-12-10T03:35:04",
  "tasi": {
-  "close": 10121.11,
-  "PerfW": -0.42109778618660804,
-  "Perf1M": 0.8520666427518058,
-  "Perf3M": -8.022352115799142,
-  "PerfY": -4.636944043477762,
-  "SMA20": 10130.35,
-  "SMA50": 10121.0714,
-  "SMA200": 10756.6506,
-  "SMA10W": 10094.949,
-  "SMA30W": 10614.878333333332
+  "close": 10127.69,
+  "PerfW": -0.3563589209270777,
+  "Perf1M": 0.9176332257164509,
+  "Perf3M": -7.962555026045347,
+  "PerfY": -4.574946010831747,
+  "SMA20": 10130.679,
+  "SMA50": 10121.203000000001,
+  "SMA200": 10756.683500000001,
+  "SMA10W": 10095.607,
+  "SMA30W": 10615.097666666667
  },
  "steps": {
   "main": 271,
   "F2_yr20": 19,
-  "F3_w30": 13,
-  "F4_sma50": 11,
+  "F3_w30": 14,
+  "F4_sma50": 12,
   "F5_sma20": 9,
   "F6_rs": 7
  },
@@ -26,20 +26,20 @@
    7.213114754098368
   ],
   [
-   "Industrial Services",
-   1.6925246826516236
+   "Utilities",
+   1.4468788755684079
   ],
   [
-   "Utilities",
-   1.1575031004547234
+   "Industrial Services",
+   1.2693935119887145
   ],
   [
    "Communications",
-   0.2431906614786027
+   0.5350194552529328
   ],
   [
-   "Non-Energy Minerals",
-   0
+   "Technology Services",
+   0.3103180760279286
   ]
  ],
  "watchlist": [
@@ -47,14 +47,14 @@
    "sym": "2083",
    "name": "Power and Water Utility Co",
    "sector": "Utilities",
-   "sectorRank": 3,
-   "close": 48.94,
-   "yr": 26.7,
-   "m1_vs_tasi": 16.8,
-   "m3_vs_tasi": 15.8,
+   "sectorRank": 2,
+   "close": 49.08,
+   "yr": 27.0,
+   "m1_vs_tasi": 17.1,
+   "m3_vs_tasi": 16.0,
    "above200": true,
-   "from52H": -1.7,
-   "ext10W": 10.3,
+   "from52H": -1.4,
+   "ext10W": 10.6,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -64,13 +64,13 @@
    "name": "Dar Al Arkan Real Estate D",
    "sector": "Finance",
    "sectorRank": 6,
-   "close": 20.09,
-   "yr": 31.3,
+   "close": 20.11,
+   "yr": 31.4,
    "m1_vs_tasi": 8.7,
    "m3_vs_tasi": 8.5,
    "above200": true,
-   "from52H": -6.1,
-   "ext10W": 6.7,
+   "from52H": -6.0,
+   "ext10W": 6.8,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -82,7 +82,7 @@
    "sectorRank": 6,
    "close": 14.84,
    "yr": 30.2,
-   "m1_vs_tasi": 14.8,
+   "m1_vs_tasi": 14.7,
    "m3_vs_tasi": 7.4,
    "above200": true,
    "from52H": -9.5,
@@ -96,13 +96,13 @@
    "name": "Gulf Insurance Group - GIG",
    "sector": "Finance",
    "sectorRank": 6,
-   "close": 31.34,
-   "yr": 39.3,
-   "m1_vs_tasi": 18.1,
-   "m3_vs_tasi": 6.9,
+   "close": 31.32,
+   "yr": 39.2,
+   "m1_vs_tasi": 18.0,
+   "m3_vs_tasi": 6.8,
    "above200": true,
    "from52H": -9.8,
-   "ext10W": 9.5,
+   "ext10W": 9.4,
    "salesOK": true,
    "epsOK": false,
    "gmOK": null
@@ -111,14 +111,14 @@
    "sym": "2283",
    "name": "First Milling Co.",
    "sector": "Process Industries",
-   "sectorRank": 12,
-   "close": 59.9,
-   "yr": 21.3,
-   "m1_vs_tasi": 5.0,
-   "m3_vs_tasi": 25.5,
+   "sectorRank": 10,
+   "close": 60,
+   "yr": 21.5,
+   "m1_vs_tasi": 5.1,
+   "m3_vs_tasi": 25.6,
    "above200": true,
-   "from52H": -3.0,
-   "ext10W": 6.9,
+   "from52H": -2.8,
+   "ext10W": 7.1,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -127,10 +127,10 @@
    "sym": "4030",
    "name": "National Shipping Co. of S",
    "sector": "Transportation",
-   "sectorRank": 15,
+   "sectorRank": 14,
    "close": 36.7,
    "yr": 22.8,
-   "m1_vs_tasi": 4.1,
+   "m1_vs_tasi": 4.0,
    "m3_vs_tasi": 9.2,
    "above200": true,
    "from52H": -7.0,
@@ -146,8 +146,8 @@
    "sectorRank": 19,
    "close": 203,
    "yr": 48.0,
-   "m1_vs_tasi": 25.5,
-   "m3_vs_tasi": 16.4,
+   "m1_vs_tasi": 25.4,
+   "m3_vs_tasi": 16.3,
    "above200": true,
    "from52H": -8.6,
    "ext10W": 11.2,
@@ -158,10 +158,26 @@
  ],
  "pullbacks_above50_below20": [
   {
+   "sym": "4280",
+   "name": "Kingdom Holding Co.",
+   "sector": "Finance",
+   "sectorRank": 6,
+   "close": 12.92,
+   "yr": 63.3,
+   "m1_vs_tasi": 4.0,
+   "m3_vs_tasi": 2.3,
+   "above200": true,
+   "from52H": -18.9,
+   "ext10W": 0.4,
+   "salesOK": true,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
    "sym": "4144",
    "name": "Raoom trading Company",
    "sector": "Process Industries",
-   "sectorRank": 12,
+   "sectorRank": 10,
    "close": 80.75,
    "yr": 37.3,
    "m1_vs_tasi": 17.6,
@@ -177,10 +193,10 @@
    "sym": "6015",
    "name": "Americana Restaurants Inte",
    "sector": "Consumer Services",
-   "sectorRank": 17,
+   "sectorRank": 16,
    "close": 2.66,
    "yr": 49.4,
-   "m1_vs_tasi": 1.9,
+   "m1_vs_tasi": 1.8,
    "m3_vs_tasi": 14.8,
    "above200": true,
    "from52H": -3.3,
@@ -190,7 +206,7 @@
    "gmOK": true
   }
  ],
- "breadth_above50": 103,
+ "breadth_above50": 101,
  "breadth_above200": 49,
  "universe": 271
 }
