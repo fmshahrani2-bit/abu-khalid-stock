@@ -5,13 +5,18 @@
   "CVX|stop": "18:15",
   "XMTR|stop": "18:15",
   "INSW|stop": "18:15",
-  "PNR|stop": "18:15"
+  "PNR|stop": "18:15",
+  "KRYS|stop": "18:30",
+  "CRWD|stop": "18:30",
+  "EVR|stop": "18:30",
+  "CR|stop": "18:30"
  },
  "runs": [
   "17:30",
   "17:45",
   "18:00",
-  "18:15"
+  "18:15",
+  "18:30"
  ],
  "guard": {
   "card": {
@@ -33,6 +38,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 59"
+  },
+  {
+   "at": "2026-12-10T15:30:03Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7591147797"
+  },
+  {
+   "at": "2026-12-10T15:30:03Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 60"
   }
  ]
 }
