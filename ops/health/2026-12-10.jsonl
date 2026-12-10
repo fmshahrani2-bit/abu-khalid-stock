@@ -1,2 +1,3 @@
 {"at": "2026-12-10T06:22:08Z", "task": "dispatcher", "branch": "A", "step": "A1 sync laptop levels", "ok": true, "detail": "sa/card.json 2026-12-08 -> 2026-12-09 (laptop) from claude/out/daily_card_2026-12-09.json; 2 changes (8300, 6015 removed from candidates)"}
 {"at": "2026-12-10T06:22:57Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop.yml", "ok": true, "detail": "no run in progress today; dispatched once; run 48486795120 in_progress"}
+{"at": "2026-12-10T06:57:41Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 130 (129 أسهم + SPX)؛ needs_eye 48؛ تغييرات العين 1 شكل (ARX VCP→لا شكل) ونقل ARX وBWIN إلى مستبعد؛ بطاقة اللابتوب غير موجودة (المهمة معطلة device_absent)؛ دخول محجوب 1 (CVLT)؛ مفاتيح تنبيه مكررة 0"}

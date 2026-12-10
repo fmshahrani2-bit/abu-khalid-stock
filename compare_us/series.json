@@ -1,0 +1,8 @@
+{
+ "started": "2026-12-10",
+ "target": 5,
+ "sessions": [
+  {"card_date": "2026-12-10", "us_session": "2026-12-09", "status": "تعذر", "verdict": null, "reason": "لا بطاقة لابتوب: مهمة الجهاز \"الأمريكي اليومي\" معطّلة ومعلّقة بغياب الجهاز (device_absent) ولم تُشغَّل اليوم"}
+ ],
+ "consecutive_complete": 0
+}
