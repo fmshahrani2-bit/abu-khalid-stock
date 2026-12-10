@@ -1,6 +1,7 @@
 {
- "date": "2026-12-03",
- "source": "claude/out/us_card_2026-12-03.json",
+ "date": "2026-12-10",
+ "source": "claude/out/us_card_2026-12-10.json",
+ "source_kind": "laptop",
  "rows": [
   {
    "sym": "IBB",
@@ -8,7 +9,11 @@
    "trigger": 223.88,
    "stop": 199.25,
    "status": "تحت المراقبة",
-   "shape": "شيك أوت"
+   "shape": "لا شكل",
+   "fv_sector": null,
+   "fv_sector_rank": null,
+   "fv_industry": null,
+   "fv_industry_rank": null
   },
   {
    "sym": "VAL",
@@ -16,15 +21,23 @@
    "trigger": 84.24,
    "stop": 69.69,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": null,
+   "fv_sector_rank": null,
+   "fv_industry": null,
+   "fv_industry_rank": null
   },
   {
    "sym": "BTSG",
    "group": "ذكره المحاضر",
-   "trigger": 73.82,
+   "trigger": 74.04,
    "stop": 61.84,
    "status": "تحت المراقبة",
-   "shape": "شيك أوت"
+   "shape": "شيك أوت",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Health Information Services",
+   "fv_industry_rank": 52
   },
   {
    "sym": "KYMR",
@@ -32,7 +45,11 @@
    "trigger": 133.89,
    "stop": 117.3,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
   },
   {
    "sym": "ALAB",
@@ -40,7 +57,11 @@
    "trigger": 300.77,
    "stop": 177.6,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
   },
   {
    "sym": "ARM",
@@ -48,7 +69,11 @@
    "trigger": 199.4,
    "stop": 143.54,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
   },
   {
    "sym": "PAYS",
@@ -56,7 +81,11 @@
    "trigger": 15.89,
    "stop": 9.15,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
   },
   {
    "sym": "ESTC",
@@ -64,7 +93,11 @@
    "trigger": 91.07,
    "stop": 72.49,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
    "sym": "FRO",
@@ -72,7 +105,11 @@
    "trigger": 59.99,
    "stop": 43.6,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
   },
   {
    "sym": "FROG",
@@ -80,7 +117,11 @@
    "trigger": 108.6,
    "stop": 73.96,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
    "sym": "PURR",
@@ -88,7 +129,11 @@
    "trigger": 9.23,
    "stop": 7.37,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Capital Markets",
+   "fv_industry_rank": 119
   },
   {
    "sym": "KNSA",
@@ -96,7 +141,11 @@
    "trigger": 99.32,
    "stop": 87.29,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Drug Manufacturers - Specialty & Generic",
+   "fv_industry_rank": 50
   },
   {
    "sym": "NTRA",
@@ -104,7 +153,11 @@
    "trigger": 326.93,
    "stop": 271.84,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 81
   },
   {
    "sym": "MANE",
@@ -112,7 +165,11 @@
    "trigger": 157.26,
    "stop": 122.95,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
   },
   {
    "sym": "NX",
@@ -120,15 +177,23 @@
    "trigger": 21.65,
    "stop": 17.44,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Building Products & Equipment",
+   "fv_industry_rank": 43
   },
   {
    "sym": "XMTR",
    "group": "ذكره المحاضر",
-   "trigger": 117.51,
-   "stop": 85.83,
+   "trigger": 128.0,
+   "stop": 105.51,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Industrial Distribution",
+   "fv_industry_rank": 53
   },
   {
    "sym": "NTSK",
@@ -136,7 +201,11 @@
    "trigger": 26.72,
    "stop": 19.94,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
   },
   {
    "sym": "SCCO",
@@ -144,7 +213,11 @@
    "trigger": 174.46,
    "stop": 132.72,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Basic Materials",
+   "fv_sector_rank": 1,
+   "fv_industry": "Copper",
+   "fv_industry_rank": 33
   },
   {
    "sym": "GTLB",
@@ -152,7 +225,11 @@
    "trigger": 48.18,
    "stop": 40.13,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
   },
   {
    "sym": "NE",
@@ -160,7 +237,11 @@
    "trigger": 43.69,
    "stop": 36.5,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Drilling",
+   "fv_industry_rank": 36
   },
   {
    "sym": "RELL",
@@ -168,7 +249,11 @@
    "trigger": 19.73,
    "stop": 13.87,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Electronic Components",
+   "fv_industry_rank": 139
   },
   {
    "sym": "TENB",
@@ -176,7 +261,11 @@
    "trigger": 53.43,
    "stop": 46.37,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
   },
   {
    "sym": "MHK",
@@ -184,15 +273,23 @@
    "trigger": 151.26,
    "stop": 116.67,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Furnishings, Fixtures & Appliances",
+   "fv_industry_rank": 88
   },
   {
    "sym": "PNR",
    "group": "ذكره المحاضر",
    "trigger": 78.27,
-   "stop": 69.72,
+   "stop": 68.86,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "VCP",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Specialty Industrial Machinery",
+   "fv_industry_rank": 124
   },
   {
    "sym": "BAH",
@@ -200,7 +297,11 @@
    "trigger": 88.38,
    "stop": 80.67,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Consulting Services",
+   "fv_industry_rank": 8
   },
   {
    "sym": "CRVL",
@@ -208,7 +309,11 @@
    "trigger": 85.8,
    "stop": 79.18,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance Brokers",
+   "fv_industry_rank": 86
   },
   {
    "sym": "SKHY",
@@ -216,7 +321,11 @@
    "trigger": 135.77,
    "stop": 101.9,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
   },
   {
    "sym": "TGTX",
@@ -224,7 +333,11 @@
    "trigger": 63.61,
    "stop": 51.82,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
   },
   {
    "sym": "SMCI",
@@ -232,7 +345,11 @@
    "trigger": 31.2,
    "stop": 21.46,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Computer Hardware",
+   "fv_industry_rank": 103
   },
   {
    "sym": "TSM",
@@ -240,7 +357,11 @@
    "trigger": 408.1,
    "stop": 321.09,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
   },
   {
    "sym": "CVLT",
@@ -248,15 +369,23 @@
    "trigger": 174.95,
    "stop": 135.05,
    "status": "تحت المراقبة",
-   "shape": "شيك أوت"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
    "sym": "EVR",
    "group": "ذكره المحاضر",
-   "trigger": 312.93,
-   "stop": 246.74,
+   "trigger": 378.72,
+   "stop": 281.55,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "VCP",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Capital Markets",
+   "fv_industry_rank": 119
   },
   {
    "sym": "HII",
@@ -264,15 +393,23 @@
    "trigger": 327.76,
    "stop": 281.33,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 44
   },
   {
    "sym": "BMNR",
    "group": "ذكره المحاضر",
    "trigger": 19.48,
    "stop": 12.86,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "status": "أُبطلت الفرضية",
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Capital Markets",
+   "fv_industry_rank": 119
   },
   {
    "sym": "RRC",
@@ -280,7 +417,11 @@
    "trigger": 52.63,
    "stop": 47.44,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas E&P",
+   "fv_industry_rank": 117
   },
   {
    "sym": "SPCX",
@@ -288,7 +429,11 @@
    "trigger": 148.21,
    "stop": 120.38,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 44
   },
   {
    "sym": "MRNA",
@@ -296,7 +441,11 @@
    "trigger": 254.49,
    "stop": 179.52,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
   },
   {
    "sym": "SOFI",
@@ -304,7 +453,11 @@
    "trigger": 16.84,
    "stop": 12.4,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Credit Services",
+   "fv_industry_rank": 60
   },
   {
    "sym": "EVER",
@@ -312,7 +465,11 @@
    "trigger": 29.26,
    "stop": 21.11,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Internet Content & Information",
+   "fv_industry_rank": 110
   },
   {
    "sym": "DOCN",
@@ -320,79 +477,35 @@
    "trigger": 107.83,
    "stop": 69.77,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
   },
   {
-   "sym": "ANET",
+   "sym": "SILC",
    "group": "مرشح",
-   "trigger": 200.43,
-   "stop": 154.5,
+   "trigger": 47.51,
+   "stop": 29.0,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Communication Equipment",
+   "fv_industry_rank": 1
   },
   {
-   "sym": "PWR",
+   "sym": "RGLD",
    "group": "مرشح",
-   "trigger": 658.61,
-   "stop": 539.64,
+   "trigger": 276.11,
+   "stop": 261.19,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "VIA",
-   "group": "مرشح",
-   "trigger": 48.26,
-   "stop": 40.49,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "NAVN",
-   "group": "مرشح",
-   "trigger": 29.68,
-   "stop": 25.01,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "RSKD",
-   "group": "مرشح",
-   "trigger": 11.14,
-   "stop": 9.38,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "YOU",
-   "group": "مرشح",
-   "trigger": 66.21,
-   "stop": 44.34,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ATI",
-   "group": "مرشح",
-   "trigger": 200.34,
-   "stop": 161.66,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "PRG",
-   "group": "مرشح",
-   "trigger": 47.92,
-   "stop": 37.42,
-   "status": "تحت المراقبة",
-   "shape": "VCP"
-  },
-  {
-   "sym": "OMC",
-   "group": "مرشح",
-   "trigger": 89.44,
-   "stop": 86.44,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Basic Materials",
+   "fv_sector_rank": 1,
+   "fv_industry": "Gold",
+   "fv_industry_rank": 4
   },
   {
    "sym": "QNST",
@@ -400,127 +513,143 @@
    "trigger": 19.45,
    "stop": 17.89,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Advertising Agencies",
+   "fv_industry_rank": 9
   },
   {
-   "sym": "RXO",
+   "sym": "OMC",
    "group": "مرشح",
-   "trigger": 28.74,
-   "stop": 27.49,
+   "trigger": 89.44,
+   "stop": 86.44,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Advertising Agencies",
+   "fv_industry_rank": 9
   },
   {
-   "sym": "ARXS",
+   "sym": "ZIM",
    "group": "مرشح",
-   "trigger": 61.75,
-   "stop": 52.19,
+   "trigger": 32.96,
+   "stop": 28.95,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "شيك أوت",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Marine Shipping",
+   "fv_industry_rank": 11
   },
   {
-   "sym": "SWBI",
+   "sym": "ECO",
    "group": "مرشح",
-   "trigger": 16.8,
-   "stop": 14.1,
+   "trigger": 89.21,
+   "stop": 78.6,
    "status": "تحت المراقبة",
-   "shape": "شيك أوت"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Marine Shipping",
+   "fv_industry_rank": 11
   },
   {
-   "sym": "SEI",
+   "sym": "ATI",
    "group": "مرشح",
-   "trigger": 72.27,
-   "stop": 51.25,
+   "trigger": 200.34,
+   "stop": 161.66,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Metal Fabrication",
+   "fv_industry_rank": 12
   },
   {
-   "sym": "FLOC",
+   "sym": "LFST",
    "group": "مرشح",
-   "trigger": 22.35,
-   "stop": 18.34,
+   "trigger": 15.72,
+   "stop": 11.69,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Care Facilities",
+   "fv_industry_rank": 13
   },
   {
-   "sym": "FTK",
+   "sym": "NUE",
    "group": "مرشح",
-   "trigger": 26.52,
-   "stop": 21.22,
+   "trigger": 274.31,
+   "stop": 260.12,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Basic Materials",
+   "fv_sector_rank": 1,
+   "fv_industry": "Steel",
+   "fv_industry_rank": 14
   },
   {
-   "sym": "ITT",
+   "sym": "WELL",
    "group": "مرشح",
-   "trigger": 220.71,
-   "stop": 204.94,
+   "trigger": 258.24,
+   "stop": 242.21,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Real Estate",
+   "fv_sector_rank": 2,
+   "fv_industry": "REIT - Healthcare Facilities",
+   "fv_industry_rank": 18
   },
   {
-   "sym": "CR",
+   "sym": "AHR",
    "group": "مرشح",
-   "trigger": 221.75,
-   "stop": 202.19,
+   "trigger": 63.1,
+   "stop": 58.03,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Real Estate",
+   "fv_sector_rank": 2,
+   "fv_industry": "REIT - Healthcare Facilities",
+   "fv_industry_rank": 18
   },
   {
-   "sym": "WKC",
+   "sym": "PRG",
    "group": "مرشح",
-   "trigger": 39.16,
-   "stop": 34.96,
+   "trigger": 47.92,
+   "stop": 37.42,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Rental & Leasing Services",
+   "fv_industry_rank": 22
   },
   {
-   "sym": "LNG",
+   "sym": "MSGE",
    "group": "مرشح",
-   "trigger": 332.05,
-   "stop": 290.99,
+   "trigger": 90.77,
+   "stop": 79.35,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "شيك أوت",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Entertainment",
+   "fv_industry_rank": 28
   },
   {
-   "sym": "KNTK",
+   "sym": "IMAX",
    "group": "مرشح",
-   "trigger": 59.14,
-   "stop": 51.99,
+   "trigger": 50.98,
+   "stop": 48.15,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "TRGP",
-   "group": "مرشح",
-   "trigger": 317.87,
-   "stop": 272.97,
-   "status": "تحت المراقبة",
-   "shape": "VCP"
-  },
-  {
-   "sym": "CMBT",
-   "group": "مرشح",
-   "trigger": 17.94,
-   "stop": 16.04,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "MPWR",
-   "group": "مرشح",
-   "trigger": 1438.04,
-   "stop": 1096.22,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CMCO",
-   "group": "مرشح",
-   "trigger": 22.15,
-   "stop": 16.68,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Entertainment",
+   "fv_industry_rank": 28
   },
   {
    "sym": "CLMB",
@@ -528,391 +657,71 @@
    "trigger": 44.11,
    "stop": 39.86,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CKX",
-   "group": "مرشح",
-   "trigger": 16.65,
-   "stop": 12.75,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "EXPD",
-   "group": "مرشح",
-   "trigger": 209.63,
-   "stop": 192.13,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "XNCR",
-   "group": "مرشح",
-   "trigger": 40.09,
-   "stop": 28.6,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ROIV",
-   "group": "مرشح",
-   "trigger": 42.67,
-   "stop": 36.43,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ASND",
-   "group": "مرشح",
-   "trigger": 255.62,
-   "stop": 235.49,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "VCEL",
-   "group": "مرشح",
-   "trigger": 59.73,
-   "stop": 39.43,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "REGN",
-   "group": "مرشح",
-   "trigger": 975.5,
-   "stop": 796.6,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "FENC",
-   "group": "مرشح",
-   "trigger": 13.65,
-   "stop": 10.25,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "BBIO",
-   "group": "مرشح",
-   "trigger": 92.26,
-   "stop": 73.18,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "BMRN",
-   "group": "مرشح",
-   "trigger": 69.89,
-   "stop": 58.26,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "PTGX",
-   "group": "مرشح",
-   "trigger": 145.62,
-   "stop": 120.14,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "MIRM",
-   "group": "مرشح",
-   "trigger": 109.99,
-   "stop": 89.26,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "TREX",
-   "group": "مرشح",
-   "trigger": 54.81,
-   "stop": 49.61,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "LCLN",
-   "group": "مرشح",
-   "trigger": 28.82,
-   "stop": 26.54,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "AIN",
-   "group": "مرشح",
-   "trigger": 67.74,
-   "stop": 63.49,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ZIM",
-   "group": "مرشح",
-   "trigger": 31.22,
-   "stop": 28.95,
-   "status": "اقتراب",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "MSGE",
-   "group": "مرشح",
-   "trigger": 86.12,
-   "stop": 79.35,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "LION",
-   "group": "مرشح",
-   "trigger": 14.42,
-   "stop": 12.33,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "PTRN",
-   "group": "مرشح",
-   "trigger": 21.63,
-   "stop": 19.29,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "SEZL",
-   "group": "مرشح",
-   "trigger": 167.96,
-   "stop": 132.58,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CXW",
-   "group": "مرشح",
-   "trigger": 33.21,
-   "stop": 28.45,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "HUM",
-   "group": "مرشح",
-   "trigger": 462.88,
-   "stop": 407.49,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CARL",
-   "group": "مرشح",
-   "trigger": 23.57,
-   "stop": 14.0,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "HNGE",
-   "group": "مرشح",
-   "trigger": 126.41,
-   "stop": 103.06,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "WAT",
-   "group": "مرشح",
-   "trigger": 487.46,
-   "stop": 439.99,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "CDNA",
-   "group": "مرشح",
-   "trigger": 81.28,
-   "stop": 72.65,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ATEX",
-   "group": "مرشح",
-   "trigger": 105.47,
-   "stop": 70.48,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Electronics & Computer Distribution",
+   "fv_industry_rank": 32
   },
   {
    "sym": "ELF",
    "group": "مرشح",
-   "trigger": 123.62,
-   "stop": 103.12,
+   "trigger": 128.82,
+   "stop": 109.16,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Consumer Defensive",
+   "fv_sector_rank": 3,
+   "fv_industry": "Household & Personal Products",
+   "fv_industry_rank": 37
   },
   {
-   "sym": "FIGS",
+   "sym": "NAVN",
    "group": "مرشح",
-   "trigger": 22.93,
-   "stop": 19.39,
+   "trigger": 35.07,
+   "stop": 23.73,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
-   "sym": "APPN",
+   "sym": "RSKD",
    "group": "مرشح",
-   "trigger": 57.49,
-   "stop": 52.34,
+   "trigger": 11.14,
+   "stop": 9.38,
    "status": "تحت المراقبة",
-   "shape": "VCP"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
-   "sym": "GCT",
+   "sym": "YOU",
    "group": "مرشح",
-   "trigger": 67.19,
-   "stop": 58.29,
+   "trigger": 66.21,
+   "stop": 44.34,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 40
   },
   {
-   "sym": "FLYW",
+   "sym": "ARXS",
    "group": "مرشح",
-   "trigger": 20.25,
-   "stop": 18.36,
+   "trigger": 61.75,
+   "stop": 50.65,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ZETA",
-   "group": "مرشح",
-   "trigger": 38.96,
-   "stop": 29.3,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "PANW",
-   "group": "مرشح",
-   "trigger": 411.86,
-   "stop": 337.22,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "GPN",
-   "group": "مرشح",
-   "trigger": 103.32,
-   "stop": 87.1,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "NET",
-   "group": "مرشح",
-   "trigger": 338.08,
-   "stop": 265.73,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "BB",
-   "group": "مرشح",
-   "trigger": 10.07,
-   "stop": 7.92,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "XERS",
-   "group": "مرشح",
-   "trigger": 16.12,
-   "stop": 10.14,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ETON",
-   "group": "مرشح",
-   "trigger": 68.39,
-   "stop": 47.02,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CBLL",
-   "group": "مرشح",
-   "trigger": 30.25,
-   "stop": 25.57,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "AXGN",
-   "group": "مرشح",
-   "trigger": 51.17,
-   "stop": 35.99,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "SGHT",
-   "group": "مرشح",
-   "trigger": 11.17,
-   "stop": 8.98,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "GKOS",
-   "group": "مرشح",
-   "trigger": 256.21,
-   "stop": 231.6,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "RCEL",
-   "group": "مرشح",
-   "trigger": 17.65,
-   "stop": 14.92,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "DCTH",
-   "group": "مرشح",
-   "trigger": 21.85,
-   "stop": 14.23,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "ALMR",
-   "group": "مرشح",
-   "trigger": 33.79,
-   "stop": 26.23,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
-  },
-  {
-   "sym": "CPA",
-   "group": "مرشح",
-   "trigger": 154.94,
-   "stop": 132.72,
-   "status": "تحت المراقبة",
-   "shape": "شيك أوت"
-  },
-  {
-   "sym": "ALGT",
-   "group": "مرشح",
-   "trigger": 98.71,
-   "stop": 69.06,
-   "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 44
   },
   {
    "sym": "LLY",
@@ -920,7 +729,191 @@
    "trigger": 1475.26,
    "stop": 1372.73,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Drug Manufacturers - General",
+   "fv_industry_rank": 48
+  },
+  {
+   "sym": "XERS",
+   "group": "مرشح",
+   "trigger": 16.12,
+   "stop": 10.14,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Drug Manufacturers - Specialty & Generic",
+   "fv_industry_rank": 50
+  },
+  {
+   "sym": "HNGE",
+   "group": "مرشح",
+   "trigger": 126.41,
+   "stop": 103.06,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Health Information Services",
+   "fv_industry_rank": 52
+  },
+  {
+   "sym": "CARL",
+   "group": "مرشح",
+   "trigger": 23.57,
+   "stop": 14.0,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Health Information Services",
+   "fv_industry_rank": 52
+  },
+  {
+   "sym": "ATEX",
+   "group": "مرشح",
+   "trigger": 105.47,
+   "stop": 70.48,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Communication Services",
+   "fv_sector_rank": 6,
+   "fv_industry": "Telecom Services",
+   "fv_industry_rank": 54
+  },
+  {
+   "sym": "TRGP",
+   "group": "مرشح",
+   "trigger": 317.87,
+   "stop": 272.97,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "LNG",
+   "group": "مرشح",
+   "trigger": 332.05,
+   "stop": 290.99,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "KNTK",
+   "group": "مرشح",
+   "trigger": 59.14,
+   "stop": 51.99,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "OKE",
+   "group": "مرشح",
+   "trigger": 94.33,
+   "stop": 90.41,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "CMBT",
+   "group": "مرشح",
+   "trigger": 17.94,
+   "stop": 16.04,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "TK",
+   "group": "مرشح",
+   "trigger": 15.96,
+   "stop": 13.96,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "TRMD",
+   "group": "مرشح",
+   "trigger": 38.28,
+   "stop": 34.75,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "TNK",
+   "group": "مرشح",
+   "trigger": 95.21,
+   "stop": 86.9,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "DHT",
+   "group": "مرشح",
+   "trigger": 23.53,
+   "stop": 21.74,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "TEN",
+   "group": "مرشح",
+   "trigger": 49.01,
+   "stop": 45.58,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
+  },
+  {
+   "sym": "INSW",
+   "group": "مرشح",
+   "trigger": 110.14,
+   "stop": 102.37,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 65
   },
   {
    "sym": "PLMR",
@@ -928,7 +921,11 @@
    "trigger": 145.77,
    "stop": 133.17,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance - Property & Casualty",
+   "fv_industry_rank": 73
   },
   {
    "sym": "AII",
@@ -936,31 +933,647 @@
    "trigger": 32.34,
    "stop": 26.11,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance - Property & Casualty",
+   "fv_industry_rank": 73
+  },
+  {
+   "sym": "HIPO",
+   "group": "مرشح",
+   "trigger": 39.55,
+   "stop": 34.73,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance - Property & Casualty",
+   "fv_industry_rank": 73
+  },
+  {
+   "sym": "CVX",
+   "group": "مرشح",
+   "trigger": 220.04,
+   "stop": 210.74,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Integrated",
+   "fv_industry_rank": 75
+  },
+  {
+   "sym": "XOM",
+   "group": "مرشح",
+   "trigger": 171.72,
+   "stop": 160.68,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Integrated",
+   "fv_industry_rank": 75
+  },
+  {
+   "sym": "SU",
+   "group": "مرشح",
+   "trigger": 70.05,
+   "stop": 66.57,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Integrated",
+   "fv_industry_rank": 75
+  },
+  {
+   "sym": "SEI",
+   "group": "مرشح",
+   "trigger": 84.3,
+   "stop": 64.6,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Equipment & Services",
+   "fv_industry_rank": 80
+  },
+  {
+   "sym": "FLOC",
+   "group": "مرشح",
+   "trigger": 24.1,
+   "stop": 19.35,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Energy",
+   "fv_sector_rank": 7,
+   "fv_industry": "Oil & Gas Equipment & Services",
+   "fv_industry_rank": 80
+  },
+  {
+   "sym": "WAT",
+   "group": "مرشح",
+   "trigger": 494.14,
+   "stop": 439.99,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 81
+  },
+  {
+   "sym": "CDNA",
+   "group": "مرشح",
+   "trigger": 81.28,
+   "stop": 72.65,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 81
+  },
+  {
+   "sym": "GH",
+   "group": "مرشح",
+   "trigger": 173.45,
+   "stop": 160.25,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 81
+  },
+  {
+   "sym": "AIN",
+   "group": "مرشح",
+   "trigger": 67.74,
+   "stop": 63.49,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Textile Manufacturing",
+   "fv_industry_rank": 84
+  },
+  {
+   "sym": "GCT",
+   "group": "مرشح",
+   "trigger": 73.4,
+   "stop": 57.28,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "FLYW",
+   "group": "مرشح",
+   "trigger": 20.25,
+   "stop": 18.36,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "PANW",
+   "group": "مرشح",
+   "trigger": 411.86,
+   "stop": 337.22,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "APPN",
+   "group": "مرشح",
+   "trigger": 57.49,
+   "stop": 52.34,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "NET",
+   "group": "مرشح",
+   "trigger": 338.08,
+   "stop": 265.73,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "ZETA",
+   "group": "مرشح",
+   "trigger": 38.96,
+   "stop": 32.18,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "CRWD",
+   "group": "مرشح",
+   "trigger": 288.14,
+   "stop": 243.49,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "BB",
+   "group": "مرشح",
+   "trigger": 10.07,
+   "stop": 7.92,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 87
+  },
+  {
+   "sym": "HNI",
+   "group": "مرشح",
+   "trigger": 51.69,
+   "stop": 48.29,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Furnishings, Fixtures & Appliances",
+   "fv_industry_rank": 88
+  },
+  {
+   "sym": "REGN",
+   "group": "مرشح",
+   "trigger": 975.5,
+   "stop": 796.6,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "FENC",
+   "group": "مرشح",
+   "trigger": 13.65,
+   "stop": 10.25,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "VCEL",
+   "group": "مرشح",
+   "trigger": 59.73,
+   "stop": 39.43,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "BBIO",
+   "group": "مرشح",
+   "trigger": 92.26,
+   "stop": 73.18,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "ROIV",
+   "group": "مرشح",
+   "trigger": 42.67,
+   "stop": 36.43,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "ASND",
+   "group": "مرشح",
+   "trigger": 255.62,
+   "stop": 235.49,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "BMRN",
+   "group": "مرشح",
+   "trigger": 69.89,
+   "stop": 58.26,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "KRYS",
+   "group": "مرشح",
+   "trigger": 366.88,
+   "stop": 352.25,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "PTGX",
+   "group": "مرشح",
+   "trigger": 145.62,
+   "stop": 120.14,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "XNCR",
+   "group": "مرشح",
+   "trigger": 40.09,
+   "stop": 28.6,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "MIRM",
+   "group": "مرشح",
+   "trigger": 109.99,
+   "stop": 89.26,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
+  },
+  {
+   "sym": "AGIO",
+   "group": "مرشح",
+   "trigger": 44.27,
+   "stop": 31.98,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 89
   },
   {
    "sym": "ALSN",
    "group": "مرشح",
    "trigger": 135.2,
-   "stop": 115.21,
+   "stop": 114.7,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Auto Parts",
+   "fv_industry_rank": 90
   },
   {
-   "sym": "TBBB",
+   "sym": "CPA",
    "group": "مرشح",
-   "trigger": 70.27,
-   "stop": 64.3,
+   "trigger": 154.94,
+   "stop": 132.72,
    "status": "تحت المراقبة",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Airlines",
+   "fv_industry_rank": 94
   },
   {
-   "sym": "BRZE",
+   "sym": "CBLL",
+   "group": "مرشح",
+   "trigger": 30.47,
+   "stop": 25.57,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "RCEL",
+   "group": "مرشح",
+   "trigger": 17.65,
+   "stop": 14.92,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "MOBI",
+   "group": "مرشح",
+   "trigger": 18.69,
+   "stop": 16.74,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "SGHT",
+   "group": "مرشح",
+   "trigger": 11.17,
+   "stop": 8.98,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "AXGN",
+   "group": "مرشح",
+   "trigger": 51.17,
+   "stop": 35.99,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "DCTH",
+   "group": "مرشح",
+   "trigger": 21.85,
+   "stop": 14.23,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "SENS",
+   "group": "مرشح",
+   "trigger": 12.2,
+   "stop": 8.45,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Healthcare",
+   "fv_sector_rank": 4,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 99
+  },
+  {
+   "sym": "PTRN",
+   "group": "مرشح",
+   "trigger": 21.63,
+   "stop": 19.29,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Internet Retail",
+   "fv_industry_rank": 100
+  },
+  {
+   "sym": "ANET",
+   "group": "مرشح",
+   "trigger": 200.43,
+   "stop": 154.5,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Computer Hardware",
+   "fv_industry_rank": 103
+  },
+  {
+   "sym": "P",
+   "group": "مرشح",
+   "trigger": 120.59,
+   "stop": 103.8,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Computer Hardware",
+   "fv_industry_rank": 103
+  },
+  {
+   "sym": "RXO",
+   "group": "مرشح",
+   "trigger": 28.74,
+   "stop": 27.49,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Trucking",
+   "fv_industry_rank": 104
+  },
+  {
+   "sym": "FRHC",
+   "group": "مرشح",
+   "trigger": 191.36,
+   "stop": 161.11,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Financial Conglomerates",
+   "fv_industry_rank": 118
+  },
+  {
+   "sym": "LCLN",
+   "group": "مرشح",
+   "trigger": 28.82,
+   "stop": 26.54,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Capital Markets",
+   "fv_industry_rank": 119
+  },
+  {
+   "sym": "ITT",
+   "group": "مرشح",
+   "trigger": 220.71,
+   "stop": 204.94,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Specialty Industrial Machinery",
+   "fv_industry_rank": 124
+  },
+  {
+   "sym": "CR",
+   "group": "مرشح",
+   "trigger": 231.42,
+   "stop": 220.47,
+   "status": "اقتراب",
+   "shape": "VCP",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Specialty Industrial Machinery",
+   "fv_industry_rank": 124
+  },
+  {
+   "sym": "EXPD",
+   "group": "مرشح",
+   "trigger": 210.22,
+   "stop": 192.13,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Integrated Freight & Logistics",
+   "fv_industry_rank": 126
+  },
+  {
+   "sym": "FIGS",
+   "group": "مرشح",
+   "trigger": 22.93,
+   "stop": 19.39,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Consumer Cyclical",
+   "fv_sector_rank": 11,
+   "fv_industry": "Apparel Manufacturing",
+   "fv_industry_rank": 136
+  },
+  {
+   "sym": "LSCC",
+   "group": "مرشح",
+   "trigger": 155.75,
+   "stop": 135.09,
+   "status": "تحت المراقبة",
+   "shape": "لا شكل",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
+  },
+  {
+   "sym": "MPWR",
+   "group": "مرشح",
+   "trigger": 1601.19,
+   "stop": 1132.77,
+   "status": "تحت المراقبة",
+   "shape": "شيك أوت",
+   "fv_sector": "Technology",
+   "fv_sector_rank": 10,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 141
+  },
+  {
+   "sym": "MOD",
    "group": "مستبعد",
-   "trigger": 46.82,
-   "stop": 46.17,
+   "trigger": 273.66,
+   "stop": 137.37,
    "status": "مستبعد",
-   "shape": "لا شكل"
+   "shape": "شيك أوت",
+   "fv_sector": "Industrials",
+   "fv_sector_rank": 5,
+   "fv_industry": "Building Products & Equipment",
+   "fv_industry_rank": 43
   },
   {
    "sym": "ARX",
@@ -968,7 +1581,23 @@
    "trigger": 19.93,
    "stop": 19.83,
    "status": "مستبعد",
-   "shape": "لا شكل"
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance Brokers",
+   "fv_industry_rank": 86
+  },
+  {
+   "sym": "BWIN",
+   "group": "مستبعد",
+   "trigger": 32.41,
+   "stop": 32.16,
+   "status": "مستبعد",
+   "shape": "لا شكل",
+   "fv_sector": "Financial",
+   "fv_sector_rank": 9,
+   "fv_industry": "Insurance Brokers",
+   "fv_industry_rank": 86
   }
  ]
 }
