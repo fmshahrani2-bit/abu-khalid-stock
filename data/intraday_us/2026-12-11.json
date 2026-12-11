@@ -24,7 +24,8 @@
   "OKE|stop": "18:00",
   "ALAB|stop": "18:00",
   "RGLD|stop": "18:15",
-  "SMCI|stop": "18:15"
+  "SMCI|stop": "18:15",
+  "MOBI|stop": "19:45"
  },
  "runs": [
   "17:30",
@@ -35,7 +36,8 @@
   "18:45",
   "19:00",
   "19:15",
-  "19:30"
+  "19:30",
+  "19:45"
  ],
  "guard": {
   "card": {
@@ -81,6 +83,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 67"
+  },
+  {
+   "at": "2026-12-11T16:45:00Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7627633864"
+  },
+  {
+   "at": "2026-12-11T16:45:00Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 68"
   }
  ]
 }
