@@ -1,0 +1,44 @@
+{
+ "sent": {
+  "NX|stop": "17:30",
+  "XMTR|stop": "17:30",
+  "CRWD|stop": "17:30",
+  "CVX|stop": "17:30",
+  "GH|stop": "17:30",
+  "LLY|stop": "17:30",
+  "KRYS|stop": "17:30",
+  "NUE|stop": "17:30",
+  "PURR|stop": "17:30",
+  "HIPO|stop": "17:30",
+  "SEI|stop": "17:30",
+  "CR|stop": "17:30",
+  "EVR|stop": "17:30",
+  "PNR|stop": "17:30",
+  "LCLN|stop": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-10",
+   "fresh": false,
+   "last_session": "2026-12-10"
+  }
+ },
+ "issue": 14,
+ "delivery": [
+  {
+   "at": "2026-12-11T14:31:40Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7623705342"
+  },
+  {
+   "at": "2026-12-11T14:31:40Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 65"
+  }
+ ]
+}
