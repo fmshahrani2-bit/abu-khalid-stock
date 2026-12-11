@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-10",
+ "last_check": "2026-12-11",
  "card_date": "2026-12-10",
  "card_session": "2026-12-09",
- "latest_us_session": "2026-12-09",
+ "latest_us_session": "2026-12-10",
  "filled": 131,
  "total": 133,
  "spx_fv_best_sector": "Basic Materials +1.85%",
  "spx_fv_best_industry": "Communication Equipment +8.57%",
- "ok": true,
- "reason": "rerun after user said the device is connected: device task 'الأمريكي اليومي' fired manually and wrote claude/out/us_card_2026-12-10.json (session 2026-12-09); fv_ fields filled in 131 of 133 stock rows (IBB, VAL null).",
+ "ok": false,
+ "reason": "stale: no project doc claude/out/us_card_2026-12-11.json for the 2026-12-10 session; newest card is us_card_2026-12-10 (session 2026-12-09). Device task 'الأمريكي اليومي' did not fire (suspended: device_absent per compare_us/2026-12-11.md). us/card.json sync skipped: repo already holds the same 2026-12-10 laptop card.",
  "reported_ok_once": true
 }
