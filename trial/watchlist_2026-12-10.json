@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-10",
+ "sa": [
+  {
+   "sym": "8280",
+   "close": 15.27
+  },
+  {
+   "sym": "8250",
+   "close": 31.7
+  },
+  {
+   "sym": "6015",
+   "close": 2.7
+  },
+  {
+   "sym": "4300",
+   "close": 20.36
+  },
+  {
+   "sym": "4310",
+   "close": 20.07
+  },
+  {
+   "sym": "2083",
+   "close": 49.18
+  },
+  {
+   "sym": "8313",
+   "close": 147
+  },
+  {
+   "sym": "2200",
+   "close": 5.23
+  },
+  {
+   "sym": "4030",
+   "close": 36.9
+  },
+  {
+   "sym": "2283",
+   "close": 59.8
+  }
+ ],
+ "us": [
+  {
+   "sym": "XERS",
+   "close": 18.53,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RCEL",
+   "close": 17.15,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "APPN",
+   "close": 54.96,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "XNCR",
+   "close": 39.94,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CARL",
+   "close": 24.11,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CLMB",
+   "close": 43.14,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CDNA",
+   "close": 78.93,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NAVN",
+   "close": 31.49,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SGHT",
+   "close": 12.28,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "GKOS",
+   "close": 254.74,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "AXGN",
+   "close": 61,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "BB",
+   "close": 10.59,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HNGE",
+   "close": 118.52,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "FENC",
+   "close": 14.81,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "GCT",
+   "close": 68.76,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PANW",
+   "close": 439.12,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ATEX",
+   "close": 108.67,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "REGN",
+   "close": 1035.6,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PLMR",
+   "close": 167.61,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "BBIO",
+   "close": 88.98,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CBLL",
+   "close": 28.67,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RYTM",
+   "close": 123.32,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "QNST",
+   "close": 21.44,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LSCC",
+   "close": 136.75,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ECO",
+   "close": 85.57,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LNG",
+   "close": 320.84,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "FRHC",
+   "close": 189.17,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PRG",
+   "close": 43.48,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "OMC",
+   "close": 91.79,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "P",
+   "close": 109.08,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "AHR",
+   "close": 61.31,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CPA",
+   "close": 147.29,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "MSGE",
+   "close": 86.53,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CRWD",
+   "close": 234.57,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ITT",
+   "close": 221.07,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TRMD",
+   "close": 37.77,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LFST",
+   "close": 14.38,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ZIM",
+   "close": 32.57,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "KNTK",
+   "close": 58.36,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "DHT",
+   "close": 22.57,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "WELL",
+   "close": 250.76,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NET",
+   "close": 330.87,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "EXPD",
+   "close": 200.59,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HNI",
+   "close": 49.69,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TRGP",
+   "close": 307.6,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PTRN",
+   "close": 21.21,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HUM",
+   "close": 425.25,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ROIV",
+   "close": 43.25,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "MIRM",
+   "close": 107.73,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TEN",
+   "close": 47.38,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "INSW",
+   "close": 104.74,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RGLD",
+   "close": 261.61,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SILC",
+   "close": 42.27,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LTC",
+   "close": 43.04,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "BMRN",
+   "close": 66.62,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "KRYS",
+   "close": 351.4,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "AGIO",
+   "close": 33.97,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CMBT",
+   "close": 19.17,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TK",
+   "close": 13.99,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ATI",
+   "close": 199.59,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SU",
+   "close": 67.66,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "IMAX",
+   "close": 50.95,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ANET",
+   "close": 188.07,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PTGX",
+   "close": 141.85,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "OKE",
+   "close": 92.15,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "FEIM",
+   "close": 78.63,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "OOMA",
+   "close": 21.58,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PAA",
+   "close": 24.18,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TNK",
+   "close": 91.94,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CXW",
+   "close": 31.96,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LPG",
+   "close": 50.95,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HALO",
+   "close": 100.88,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LQDA",
+   "close": 63.78,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  }
+ ],
+ "source_cards": [
+  "cards/2026-12-10.json (Saudi cloud card, Thursday 2026-12-10 close)",
+  "cards_us/2026-12-11.json (US cloud card, Thursday 2026-12-10 session)"
+ ],
+ "note": "Project cards claude/out/daily_card_2026-12-10.json and claude/out/us_card_2026-12-11.json do not exist (device tasks suspended: device_absent), so the repo cloud cards of the same sessions were used; US fv_ fields are null in cloud cards."
+}

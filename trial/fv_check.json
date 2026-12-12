@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-11",
+ "last_check": "2026-12-12",
  "card_date": "2026-12-10",
  "card_session": "2026-12-09",
- "latest_us_session": "2026-12-10",
+ "latest_us_session": "2026-12-11",
  "filled": 131,
  "total": 133,
  "spx_fv_best_sector": "Basic Materials +1.85%",
  "spx_fv_best_industry": "Communication Equipment +8.57%",
  "ok": false,
- "reason": "stale: no project doc claude/out/us_card_2026-12-11.json for the 2026-12-10 session; newest card is us_card_2026-12-10 (session 2026-12-09). Device task 'الأمريكي اليومي' did not fire (suspended: device_absent per compare_us/2026-12-11.md). us/card.json sync skipped: repo already holds the same 2026-12-10 laptop card.",
+ "reason": "stale: no project doc claude/out/us_card_2026-12-11.json or us_card_2026-12-12.json; newest card us_card_2026-12-10 (session 2026-12-09). Device task 'الأمريكي اليومي' did not fire (suspended device_absent since 2026-12-11 per compare_us/2026-12-12.md). us/card.json sync: repo already holds the same 2026-12-10 laptop card (skip; script not re-run).",
  "reported_ok_once": true
 }
