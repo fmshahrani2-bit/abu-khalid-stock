@@ -1,35 +1,33 @@
 {
- "date": "2026-12-10",
- "note": "تشغيل مهمة اختيارات المحاضر؛ صفحات FINVIZ لم تُفتح من هنا (طلب الإذن لم يُجب)، فالقطاع والصناعة من حقول fv_ في us/card.json (قراءة FINVIZ في المتصفح بمهمة الجهاز 12-10)؛ السعودي بمؤشرات قطاعات تداول (data/sa_sectors.json) [تقريب] للمطابقة",
+ "date": "2026-12-13",
+ "note": "تشغيل مهمة اختيارات المحاضر؛ صفحات FINVIZ لم تُفتح من هنا (طلب الإذن لم يُجب)، فالقطاع والصناعة من حقول fv_ في us/card.json (بطاقة 12-10)؛ السعودي بمؤشرات قطاعات تداول (data/sa_sectors.json 12-13) [تقريب] للمطابقة",
  "data": {
-  "us_close": "2026-12-09",
-  "sa_close": "2026-12-10 أثناء الجلسة (نحو 13:05 الرياض)",
-  "computed": "2026-12-10 10:05 UTC"
+  "us_close": "2026-12-11",
+  "sa_close": "2026-12-10 (ranking_data؛ لم تُحدَّث بإغلاق 12-11)",
+  "computed": "2026-12-12 11:32 UTC"
  },
  "sa": {
   "passing": [
-   "8200",
-   "6015"
+   "6015",
+   "8200"
   ],
   "partial": []
  },
  "us": {
   "passing": [
-   "FRO",
    "CDNA",
    "NTSK",
-   "CRWD",
    "RCEL",
    "ANET",
    "FIGS",
    "LSCC",
    "U",
+   "SEZL",
    "PLTR"
   ],
   "partial": [
-   "APP",
-   "BTSG",
    "CBLL",
+   "CRWD",
    "CVLT",
    "EVER",
    "FROG",
@@ -38,23 +36,14 @@
    "IBM",
    "KNSA",
    "KRYS",
-   "KYMR",
    "LFST",
    "MIRM",
-   "MITK",
-   "MOD",
-   "NET",
-   "NWL",
-   "OKTA",
+   "MRNA",
    "PANW",
    "PAYS",
    "RBRK",
    "RYTM",
-   "SEZL",
    "TENB",
-   "TGTX",
-   "TLN",
-   "XNCR",
    "ZS"
   ]
  }
