@@ -5,3 +5,4 @@
 {"at": "2026-12-13T12:20:56Z", "task": "dispatcher", "branch": "B", "step": "dispatch_daily_data_1", "ok": true, "detail": "run 49108835089 completed success"}
 {"at": "2026-12-13T12:22:50Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_2", "ok": true, "detail": "fresh after dispatch (commit f24f9d9)"}
 {"at": "2026-12-13T13:49:40Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "laptop task disabled (device_absent, last run 2026-12-09); cloud card 12 rows (6 مرشح, 1 مستبعد, 4 احتياط), no ready; dashboard datasets/card v28; sa/card.json written (cloud, 5 changes); TASI below SMA50; oil 84.50 انهيار"}
+{"at": "2026-12-13T18:46:17Z", "task": "cloud-card", "pass": "21", "mode": "none", "ok": true, "detail": "cards/2026-12-13.json exists (backup 16:45); no laptop card claude/out/daily_card_2026-12-13.json (device task not run today); no compare work; health report dispatched next"}
