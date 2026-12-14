@@ -4,26 +4,26 @@
  "markets": {
   "sa": {
    "index": {
-    "close": 10029,
+    "close": 9996.22,
     "above50": false
    },
    "sectors_week": {
-    "Distribution Services": 22.63,
+    "Distribution Services": 27.75,
     "Utilities": 5.56,
-    "Technology Services": 2.9,
-    "Non-Energy Minerals": 2.04,
-    "Finance": 1.81,
-    "Transportation": 1.73
+    "Process Industries": 4.0,
+    "Technology Services": 3.82,
+    "Consumer Non-Durables": 3.41,
+    "Finance": 2.26
    },
-   "passed": 9,
+   "passed": 8,
    "top": [
     {
      "sym": "6015",
      "name": "Americana Restaurants International PLC",
      "sector": "Consumer Services",
      "close": 2.71,
-     "rs1m": 6.1,
-     "rs3m": 20.7,
+     "rs1m": 6.4,
+     "rs3m": 21.0,
      "from52h": -1.5,
      "kiss": true,
      "salesG": 13.1,
@@ -69,10 +69,10 @@
      "sym": "4030",
      "name": "National Shipping Co. of Saudi Arabia",
      "sector": "Transportation",
-     "close": 36.38,
-     "rs1m": 6.6,
-     "rs3m": 12.9,
-     "from52h": -7.9,
+     "close": 35.92,
+     "rs1m": 5.6,
+     "rs3m": 11.9,
+     "from52h": -9.0,
      "kiss": true,
      "salesG": 215.7,
      "epsG": 468.5,
@@ -91,7 +91,7 @@
       "ps_fwd": 0.9,
       "debt_fy": 12138000000
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+7 شهر، +13 ثلاثة أشهر)",
+     "why": "قبلة متوسط 50، أقوى من المؤشر (+6 شهر، +12 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -100,56 +100,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 2.8,
-      "ext_9": 0.1,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "2283",
-     "name": "First Milling Co.",
-     "sector": "Process Industries",
-     "close": 59.3,
-     "rs1m": 3.1,
-     "rs3m": 23.8,
-     "from52h": -4.0,
-     "kiss": false,
-     "salesG": 22.5,
-     "epsG": 13.5,
-     "gm": 42.7,
-     "fin": "مالية تدعمه",
-     "next_results": "2027-03-15",
-     "fwd": {
-      "mcap": 3330000000,
-      "eps_fy_next": 5.5,
-      "rev_fy_next": 1332000000,
-      "rev_fwd_growth": 1.0,
-      "ni_ntm": null,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": null,
-      "ps_fwd": null,
-      "debt_fy": 1355000000
-     },
-     "why": "أقوى من المؤشر (+3 شهر، +24 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 6.9,
-      "ext_9": -0.9,
+      "gap_9_50": 2.7,
+      "ext_9": -1.1,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -165,10 +117,10 @@
      "sym": "4300",
      "name": "Dar Al Arkan Real Estate Development Co.",
      "sector": "Finance",
-     "close": 20.25,
-     "rs1m": 11.1,
-     "rs3m": 10.9,
-     "from52h": -5.4,
+     "close": 20.28,
+     "rs1m": 11.6,
+     "rs3m": 11.4,
+     "from52h": -5.2,
      "kiss": false,
      "salesG": 19.7,
      "epsG": 17.4,
@@ -187,7 +139,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+11 شهر، +11 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+12 شهر، +11 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -196,8 +148,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 5.9,
-      "ext_9": 1.5,
+      "gap_9_50": 6.0,
+      "ext_9": 1.6,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -213,10 +165,10 @@
      "sym": "2110",
      "name": "Saudi Cable Co.",
      "sector": "Producer Manufacturing",
-     "close": 191,
-     "rs1m": 6.0,
-     "rs3m": 9.7,
-     "from52h": -14.0,
+     "close": 188.9,
+     "rs1m": 5.1,
+     "rs3m": 8.9,
+     "from52h": -15.0,
      "kiss": false,
      "salesG": -12.9,
      "epsG": 34.6,
@@ -235,7 +187,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+6 شهر، +10 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+5 شهر، +9 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -244,8 +196,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 10.3,
-      "ext_9": -4.8,
+      "gap_9_50": 10.2,
+      "ext_9": -5.8,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -261,10 +213,10 @@
      "sym": "1325",
      "name": "Watani Iron Steel Co",
      "sector": "Non-Energy Minerals",
-     "close": 3.09,
-     "rs1m": 5.3,
-     "rs3m": 67.9,
-     "from52h": -20.4,
+     "close": 3.07,
+     "rs1m": 5.0,
+     "rs3m": 67.1,
+     "from52h": -20.9,
      "kiss": false,
      "salesG": 5.6,
      "epsG": null,
@@ -283,7 +235,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+5 شهر، +68 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+5 شهر، +67 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -292,8 +244,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 5.4,
-      "ext_9": 1.6,
+      "gap_9_50": 5.3,
+      "ext_9": 0.8,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -309,10 +261,10 @@
      "sym": "8313",
      "name": "Rasan Information Technology Co.",
      "sector": "Technology Services",
-     "close": 145.6,
-     "rs1m": 5.3,
-     "rs3m": 9.8,
-     "from52h": -8.8,
+     "close": 146.9,
+     "rs1m": 6.6,
+     "rs3m": 11.0,
+     "from52h": -8.0,
      "kiss": false,
      "salesG": 85.2,
      "epsG": 88.6,
@@ -331,7 +283,7 @@
       "ps_fwd": null,
       "debt_fy": 21600
      },
-     "why": "أقوى من المؤشر (+5 شهر، +10 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+7 شهر، +11 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -340,8 +292,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 3.7,
-      "ext_9": 2.1,
+      "gap_9_50": 3.8,
+      "ext_9": 2.9,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -357,10 +309,10 @@
      "sym": "8250",
      "name": "Gulf Insurance Group - GIG",
      "sector": "Finance",
-     "close": 31.56,
-     "rs1m": 15.8,
-     "rs3m": 2.9,
-     "from52h": -9.2,
+     "close": 31.7,
+     "rs1m": 16.6,
+     "rs3m": 3.6,
+     "from52h": -8.8,
      "kiss": false,
      "salesG": 26.1,
      "epsG": -5.4,
@@ -379,7 +331,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+16 شهر، +3 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+17 شهر، +4 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -388,8 +340,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 9.0,
-      "ext_9": 1.2,
+      "gap_9_50": 9.1,
+      "ext_9": 1.7,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -405,10 +357,10 @@
      "sym": "8280",
      "name": "LIVA Insurance Company",
      "sector": "Finance",
-     "close": 15.51,
-     "rs1m": 18.7,
-     "rs3m": 11.4,
-     "from52h": -5.4,
+     "close": 15.75,
+     "rs1m": 20.8,
+     "rs3m": 13.3,
+     "from52h": -4.0,
      "kiss": false,
      "salesG": 60.8,
      "epsG": 56.5,
@@ -427,7 +379,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+19 شهر، +11 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+21 شهر، +13 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -436,8 +388,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": false
       },
-      "gap_9_50": 12.0,
-      "ext_9": 8.6,
+      "gap_9_50": 12.2,
+      "ext_9": 10.4,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -464,7 +416,7 @@
     "Health Services": -1.65,
     "Distribution Services": -1.78
    },
-   "passed": 367,
+   "passed": 368,
    "top": [
     {
      "sym": "ATEX",
@@ -1191,18 +1143,18 @@
  },
  "catalysts": [
   {
-   "sym": "ORCL/PD",
-   "name": "Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D-",
-   "date": "2026-12-14",
-   "sector": "Technology Services",
-   "moves": "QQQ / XLK"
-  },
-  {
    "sym": "MU",
    "name": "Micron Technology, Inc.",
    "date": "2026-12-17",
    "sector": "Electronic Technology",
    "moves": "SOXX/SOXL (أشباه الموصلات)"
+  },
+  {
+   "sym": "ORCL/PD",
+   "name": "Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D-",
+   "date": "2026-12-14",
+   "sector": "Technology Services",
+   "moves": "QQQ / XLK"
   },
   {
    "sym": "ORCL",
