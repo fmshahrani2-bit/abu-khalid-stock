@@ -4,3 +4,4 @@
 {"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "dispatch_sa_sectors", "ok": true, "detail": "run 49284930910 completed/success"}
 {"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "dispatch_daily_data", "ok": true, "detail": "run 49284935410 completed/success"}
 {"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch, head ec60f5f"}
+{"at": "2026-12-14T18:49:56Z", "task": "cloud-card", "pass": "21", "mode": "compare", "ok": true, "detail": "16:45 run absent; built cards/2026-12-14.json at 21:xx (fresh 8/8); laptop card present (20:26); verdict فروق بسيطة (6015 status from close 2.70 vs 2.72); no ready stock; sa/card.json synced from laptop (5 changes); VCP tally 136/0/3"}
