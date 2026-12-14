@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-14 08:35 UTC",
+ "computed": "2026-12-14 09:49 UTC",
  "stocks": {
   "2381|sa": {
    "sym": "2381",
@@ -12,28 +12,28 @@
     }
    ],
    "date": "2026-12-14",
-   "close": 93.35,
+   "close": 92.8,
    "bars": 1024,
    "first_bar": "2022-11-07",
-   "sma9": 94.54,
-   "sma20": 95.05,
-   "sma21": 95.44,
-   "sma50": 95.58,
+   "sma9": 94.48,
+   "sma20": 95.02,
+   "sma21": 95.42,
+   "sma50": 95.56,
    "sma150": 92.23,
    "sma200": 90.53,
-   "slope9": 1.99,
-   "slope21": -1.73,
-   "slope50": -0.31,
+   "slope9": 1.92,
+   "slope21": -1.76,
+   "slope50": -0.32,
    "slope200": 0.09,
    "slope150_20d": 0.87,
    "high52": 107.0,
    "low52": 76.45,
-   "from52h": -12.76,
-   "perf1m": -8.48,
-   "perf3m": -0.48,
-   "perfY": 0.38,
-   "idx_perf1m": -2.24,
-   "idx_perf3m": -6.98,
+   "from52h": -13.27,
+   "perf1m": -9.02,
+   "perf3m": -1.07,
+   "perfY": -0.22,
+   "idx_perf1m": -2.56,
+   "idx_perf3m": -7.29,
    "idx_above50": false,
    "by_eye": [
     "قيعان صاعدة والمؤشر يهبط",
@@ -41,11 +41,11 @@
     "حجم الصعود > حجم النزول",
     "هدوء التذبذب"
    ],
-   "dd3m": -11.43,
-   "idx_dd3m": -7.32,
-   "avgvol50": 138112.4,
-   "relvol": 0.25,
-   "avg_dollar_vol50": 13280199.24,
+   "dd3m": -11.95,
+   "idx_dd3m": -7.63,
+   "avgvol50": 138853.36,
+   "relvol": 0.51,
+   "avg_dollar_vol50": 13348583.43,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [6.2]"
@@ -62,7 +62,7 @@
     "next_results": "2027-03-16",
     "sector": "Industrial Services",
     "industry": "Contract Drilling",
-    "perfW": -1.27,
+    "perfW": -2.16,
     "type": "stock",
     "name": "Arabian Drilling Co."
    }
@@ -78,28 +78,28 @@
     }
    ],
    "date": "2026-12-14",
-   "close": 210.0,
+   "close": 208.2,
    "bars": 1500,
    "first_bar": "2020-12-10",
-   "sma9": 209.43,
-   "sma20": 208.29,
-   "sma21": 208.44,
-   "sma50": 214.4,
-   "sma150": 220.92,
-   "sma200": 226.57,
-   "slope9": 0.69,
-   "slope21": -0.41,
-   "slope50": -0.66,
-   "slope200": -0.46,
+   "sma9": 209.23,
+   "sma20": 208.2,
+   "sma21": 208.35,
+   "sma50": 214.37,
+   "sma150": 220.91,
+   "sma200": 226.56,
+   "slope9": 0.59,
+   "slope21": -0.46,
+   "slope50": -0.68,
+   "slope200": -0.47,
    "slope150_20d": -1.91,
    "high52": 268.8,
    "low52": 202.9,
-   "from52h": -21.88,
-   "perf1m": -0.99,
-   "perf3m": -8.81,
-   "perfY": -18.41,
-   "idx_perf1m": -2.24,
-   "idx_perf3m": -6.98,
+   "from52h": -22.54,
+   "perf1m": -1.84,
+   "perf3m": -9.6,
+   "perfY": -19.11,
+   "idx_perf1m": -2.56,
+   "idx_perf3m": -7.29,
    "idx_above50": false,
    "by_eye": [
     "قيعان صاعدة والمؤشر يهبط",
@@ -107,14 +107,14 @@
     "حجم الصعود > حجم النزول",
     "هدوء التذبذب"
    ],
-   "dd3m": -9.44,
-   "idx_dd3m": -7.32,
-   "avgvol50": 191642.38,
-   "relvol": 0.18,
-   "avg_dollar_vol50": 41008800.34,
+   "dd3m": -10.22,
+   "idx_dd3m": -7.63,
+   "avgvol50": 192371.7,
+   "relvol": 0.37,
+   "avg_dollar_vol50": 41159362.8,
    "shape": {
     "shape": "لا شكل",
-    "note": "آخر سلسلة انكماشات [2.4]"
+    "note": "آخر سلسلة انكماشات [7.8, 2.4]"
    },
    "fund": {
     "beta": 0.93,
@@ -128,7 +128,7 @@
     "next_results": "2027-02-15",
     "sector": "Health Services",
     "industry": "Hospital/Nursing Management",
-    "perfW": 1.01,
+    "perfW": 0.1,
     "type": "stock",
     "name": "Dr. Sulaiman Al-Habib Medical Services Group Co."
    }
@@ -144,7 +144,7 @@
     }
    ],
    "date": "2026-12-14",
-   "close": 2.7,
+   "close": 2.71,
    "bars": 1000,
    "first_bar": "2022-12-12",
    "sma9": 2.7,
@@ -153,19 +153,19 @@
    "sma50": 2.57,
    "sma150": 2.32,
    "sma200": 2.22,
-   "slope9": 1.12,
-   "slope21": 0.97,
-   "slope50": 1.23,
-   "slope200": 0.73,
+   "slope9": 1.17,
+   "slope21": 0.99,
+   "slope50": 1.24,
+   "slope200": 0.74,
    "slope150_20d": 4.49,
    "high52": 2.75,
    "low52": 1.62,
-   "from52h": -1.82,
-   "perf1m": 3.85,
-   "perf3m": 10.2,
-   "perfY": 50.84,
-   "idx_perf1m": -2.24,
-   "idx_perf3m": -6.98,
+   "from52h": -1.45,
+   "perf1m": 4.23,
+   "perf3m": 10.61,
+   "perfY": 51.4,
+   "idx_perf1m": -2.56,
+   "idx_perf3m": -7.29,
    "idx_above50": false,
    "by_eye": [
     "قيعان صاعدة والمؤشر يهبط",
@@ -173,11 +173,11 @@
     "حجم الصعود > حجم النزول",
     "هدوء التذبذب"
    ],
-   "dd3m": -1.82,
-   "idx_dd3m": -7.32,
-   "avgvol50": 12036587.9,
-   "relvol": 0.27,
-   "avg_dollar_vol50": 30799433.38,
+   "dd3m": -1.45,
+   "idx_dd3m": -7.63,
+   "avgvol50": 12094780.34,
+   "relvol": 0.51,
+   "avg_dollar_vol50": 30957799.36,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [3.3]"
@@ -194,7 +194,7 @@
     "next_results": "2027-02-17",
     "sector": "Consumer Services",
     "industry": "Restaurants",
-    "perfW": 0.37,
+    "perfW": 1.12,
     "type": "stock",
     "name": "Americana Restaurants International PLC"
    }
@@ -210,28 +210,28 @@
     }
    ],
    "date": "2026-12-14",
-   "close": 27.26,
+   "close": 26.76,
    "bars": 1500,
    "first_bar": "2020-12-10",
-   "sma9": 27.49,
-   "sma20": 27.34,
-   "sma21": 27.31,
-   "sma50": 26.37,
-   "sma150": 26.24,
+   "sma9": 27.43,
+   "sma20": 27.31,
+   "sma21": 27.29,
+   "sma50": 26.36,
+   "sma150": 26.23,
    "sma200": 26.06,
-   "slope9": 1.4,
-   "slope21": 2.55,
-   "slope50": 0.27,
-   "slope200": 0.12,
-   "slope150_20d": 0.4,
+   "slope9": 1.2,
+   "slope21": 2.46,
+   "slope50": 0.23,
+   "slope200": 0.11,
+   "slope150_20d": 0.39,
    "high52": 31.5,
    "low52": 21.1,
-   "from52h": -13.46,
-   "perf1m": 10.41,
-   "perf3m": -3.67,
-   "perfY": -3.67,
-   "idx_perf1m": -2.24,
-   "idx_perf3m": -6.98,
+   "from52h": -15.05,
+   "perf1m": 8.38,
+   "perf3m": -5.44,
+   "perfY": -5.44,
+   "idx_perf1m": -2.56,
+   "idx_perf3m": -7.29,
    "idx_above50": false,
    "by_eye": [
     "قيعان صاعدة والمؤشر يهبط",
@@ -239,11 +239,11 @@
     "حجم الصعود > حجم النزول",
     "هدوء التذبذب"
    ],
-   "dd3m": -9.01,
-   "idx_dd3m": -7.32,
-   "avgvol50": 827879.86,
-   "relvol": 0.29,
-   "avg_dollar_vol50": 22144035.81,
+   "dd3m": -10.68,
+   "idx_dd3m": -7.63,
+   "avgvol50": 834218.9,
+   "relvol": 0.67,
+   "avg_dollar_vol50": 22311275.84,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [14.0, 5.9]؛ الوقف 11.7% من الدخول (فوق 8% = لا دخول)"
@@ -260,7 +260,7 @@
     "next_results": "2027-03-22",
     "sector": "Finance",
     "industry": "Multi-Line Insurance",
-    "perfW": -1.81,
+    "perfW": -3.25,
     "type": "stock",
     "name": "Saudi Reinsurance Company"
    }
@@ -2929,9 +2929,9 @@
    ],
    "dd3m": -37.27,
    "idx_dd3m": -9.92,
-   "avgvol50": 7930210.42,
+   "avgvol50": 7930210.38,
    "relvol": 1.33,
-   "avg_dollar_vol50": 1672819240.62,
+   "avg_dollar_vol50": 1672819233.72,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [16.2]؛ الوقف 16.6% من الدخول (فوق 8% = لا دخول)"
@@ -6259,9 +6259,9 @@
    ],
    "dd3m": -7.79,
    "idx_dd3m": -9.92,
-   "avgvol50": 7244918.32,
+   "avgvol50": 7244918.34,
    "relvol": 1.73,
-   "avg_dollar_vol50": 99628100.16,
+   "avg_dollar_vol50": 99628100.44,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [20.6]؛ الوقف 21.0% من الدخول (فوق 8% = لا دخول)"
@@ -8035,9 +8035,9 @@
    ],
    "dd3m": -36.73,
    "idx_dd3m": -9.92,
-   "avgvol50": 35045813.24,
+   "avgvol50": 35045813.22,
    "relvol": 0.85,
-   "avg_dollar_vol50": 4249440546.36,
+   "avg_dollar_vol50": 4249440544.42,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [17.9]؛ الوقف 18.3% من الدخول (فوق 8% = لا دخول)"
@@ -10117,9 +10117,9 @@
    ],
    "dd3m": -80.14,
    "idx_dd3m": -9.92,
-   "avgvol50": 209543999.74,
+   "avgvol50": 209543999.72,
    "relvol": 1.41,
-   "avg_dollar_vol50": 11665117948.0,
+   "avg_dollar_vol50": 11665117947.32,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [56.3, 35.1]؛ الوقف 44.2% من الدخول (فوق 8% = لا دخول)"
@@ -10191,9 +10191,9 @@
    ],
    "dd3m": -17.95,
    "idx_dd3m": -9.92,
-   "avgvol50": 103391512.62,
+   "avgvol50": 103391512.6,
    "relvol": 2.2,
-   "avg_dollar_vol50": 14841335480.67,
+   "avg_dollar_vol50": 14841335477.77,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [23.3, 9.9]؛ الوقف 14.3% من الدخول (فوق 8% = لا دخول)"
@@ -10805,9 +10805,9 @@
    ],
    "dd3m": -18.89,
    "idx_dd3m": -9.92,
-   "avgvol50": 36736996.92,
+   "avgvol50": 36736996.9,
    "relvol": 0.85,
-   "avg_dollar_vol50": 13961151024.5,
+   "avg_dollar_vol50": 13961151017.52,
    "shape": {
     "shape": "لا شكل",
     "note": "آخر سلسلة انكماشات [18.4, 14.9, 9.2]؛ الوقف 14.1% من الدخول (فوق 8% = لا دخول)"
@@ -11587,90 +11587,90 @@
  "sectors": {
   "sa": {
    "stats": {
-    "Non-Energy Minerals": {
-     "n": 30,
-     "perfW_med": -1.79,
-     "from52h_med": -30.14
-    },
     "Distribution Services": {
      "n": 30,
-     "perfW_med": -0.95,
-     "from52h_med": -32.65
+     "perfW_med": -0.99,
+     "from52h_med": -33.7
     },
-    "Producer Manufacturing": {
-     "n": 24,
-     "perfW_med": -2.54,
-     "from52h_med": -30.97
-    },
-    "Commercial Services": {
-     "n": 17,
-     "perfW_med": -2.39,
-     "from52h_med": -37.37
-    },
-    "Consumer Non-Durables": {
-     "n": 18,
-     "perfW_med": -1.62,
-     "from52h_med": -27.45
-    },
-    "Process Industries": {
-     "n": 39,
-     "perfW_med": -2.0,
-     "from52h_med": -27.12
+    "Health Services": {
+     "n": 20,
+     "perfW_med": -2.8,
+     "from52h_med": -37.25
     },
     "Finance": {
      "n": 91,
-     "perfW_med": -1.3,
+     "perfW_med": -1.83,
      "from52h_med": -24.29
     },
-    "Retail Trade": {
-     "n": 19,
-     "perfW_med": -1.64,
-     "from52h_med": -39.54
+    "Non-Energy Minerals": {
+     "n": 30,
+     "perfW_med": -2.12,
+     "from52h_med": -30.65
+    },
+    "Health Technology": {
+     "n": 6,
+     "perfW_med": -6.18,
+     "from52h_med": -32.25
+    },
+    "Consumer Services": {
+     "n": 25,
+     "perfW_med": -3.42,
+     "from52h_med": -43.51
+    },
+    "Transportation": {
+     "n": 11,
+     "perfW_med": -2.49,
+     "from52h_med": -38.28
+    },
+    "Communications": {
+     "n": 6,
+     "perfW_med": -2.35,
+     "from52h_med": -23.82
+    },
+    "Industrial Services": {
+     "n": 7,
+     "perfW_med": -2.16,
+     "from52h_med": -31.88
+    },
+    "Commercial Services": {
+     "n": 17,
+     "perfW_med": -3.64,
+     "from52h_med": -37.82
     },
     "Technology Services": {
      "n": 21,
      "perfW_med": 0.65,
      "from52h_med": -32.37
     },
-    "Consumer Services": {
-     "n": 25,
-     "perfW_med": -2.4,
-     "from52h_med": -42.54
+    "Retail Trade": {
+     "n": 19,
+     "perfW_med": -2.73,
+     "from52h_med": -39.77
     },
-    "Transportation": {
-     "n": 11,
-     "perfW_med": -1.72,
-     "from52h_med": -37.69
+    "Consumer Non-Durables": {
+     "n": 18,
+     "perfW_med": -1.76,
+     "from52h_med": -27.31
     },
-    "Health Technology": {
-     "n": 6,
-     "perfW_med": -4.81,
-     "from52h_med": -31.65
+    "Process Industries": {
+     "n": 39,
+     "perfW_med": -2.27,
+     "from52h_med": -28.04
     },
     "Consumer Durables": {
      "n": 7,
-     "perfW_med": -1.89,
-     "from52h_med": -37.26
+     "perfW_med": -2.5,
+     "from52h_med": -37.82
     },
-    "Communications": {
-     "n": 6,
-     "perfW_med": -1.47,
-     "from52h_med": -23.56
-    },
-    "Industrial Services": {
-     "n": 7,
-     "perfW_med": -1.27,
-     "from52h_med": -31.88
-    },
-    "Health Services": {
-     "n": 20,
-     "perfW_med": -2.24,
-     "from52h_med": -36.96
+    "Producer Manufacturing": {
+     "n": 24,
+     "perfW_med": -3.47,
+     "from52h_med": -30.36
     },
     "Utilities": {
      "n": 6,
-     "perfW_med": -0.46,
-     "from52h_med": -16.79
+     "perfW_med": -1.13,
+     "from52h_med": -17.02
     }
    },
    "top3_week": [
@@ -11679,105 +11679,105 @@
   },
   "us": {
    "stats": {
-    "Technology Services": {
-     "n": 247,
-     "perfW_med": -4.23,
-     "from52h_med": -23.03
-    },
-    "Electronic Technology": {
-     "n": 172,
-     "perfW_med": -4.41,
-     "from52h_med": -40.96
-    },
-    "Producer Manufacturing": {
-     "n": 148,
-     "perfW_med": -4.88,
-     "from52h_med": -29.52
-    },
     "Finance": {
      "n": 488,
      "perfW_med": -4.74,
      "from52h_med": -19.26
-    },
-    "Industrial Services": {
-     "n": 78,
-     "perfW_med": -5.79,
-     "from52h_med": -25.42
-    },
-    "Consumer Services": {
-     "n": 108,
-     "perfW_med": -1.32,
-     "from52h_med": -16.98
     },
     "Health Technology": {
      "n": 272,
      "perfW_med": -3.51,
      "from52h_med": -21.38
     },
-    "Commercial Services": {
-     "n": 75,
-     "perfW_med": -3.72,
-     "from52h_med": -19.13
-    },
-    "Non-Energy Minerals": {
-     "n": 66,
-     "perfW_med": -4.28,
-     "from52h_med": -35.5
-    },
-    "Transportation": {
-     "n": 72,
-     "perfW_med": -3.65,
-     "from52h_med": -19.96
-    },
-    "Distribution Services": {
-     "n": 36,
-     "perfW_med": -2.9,
-     "from52h_med": -19.47
-    },
-    "Consumer Durables": {
-     "n": 50,
-     "perfW_med": -4.46,
-     "from52h_med": -25.69
-    },
-    "Consumer Non-Durables": {
+    "Industrial Services": {
      "n": 78,
-     "perfW_med": -4.16,
-     "from52h_med": -14.43
+     "perfW_med": -5.79,
+     "from52h_med": -25.42
+    },
+    "Technology Services": {
+     "n": 247,
+     "perfW_med": -4.23,
+     "from52h_med": -23.03
     },
     "Energy Minerals": {
      "n": 57,
      "perfW_med": -7.45,
      "from52h_med": -29.05
     },
+    "Producer Manufacturing": {
+     "n": 148,
+     "perfW_med": -4.88,
+     "from52h_med": -29.52
+    },
+    "Distribution Services": {
+     "n": 36,
+     "perfW_med": -2.9,
+     "from52h_med": -19.47
+    },
+    "Consumer Services": {
+     "n": 108,
+     "perfW_med": -1.32,
+     "from52h_med": -16.98
+    },
+    "Transportation": {
+     "n": 72,
+     "perfW_med": -3.65,
+     "from52h_med": -19.96
+    },
+    "Electronic Technology": {
+     "n": 172,
+     "perfW_med": -4.41,
+     "from52h_med": -40.96
+    },
     "Utilities": {
      "n": 64,
      "perfW_med": -5.53,
      "from52h_med": -13.04
     },
-    "Process Industries": {
-     "n": 65,
-     "perfW_med": -6.14,
-     "from52h_med": -29.16
-    },
-    "Health Services": {
-     "n": 41,
-     "perfW_med": -1.88,
-     "from52h_med": -14.61
-    },
-    "Communications": {
-     "n": 21,
-     "perfW_med": 0.19,
-     "from52h_med": -20.11
+    "Consumer Non-Durables": {
+     "n": 78,
+     "perfW_med": -4.16,
+     "from52h_med": -14.43
     },
     "Retail Trade": {
      "n": 83,
      "perfW_med": -3.38,
      "from52h_med": -24.27
     },
+    "Health Services": {
+     "n": 41,
+     "perfW_med": -1.88,
+     "from52h_med": -14.61
+    },
+    "Commercial Services": {
+     "n": 75,
+     "perfW_med": -3.72,
+     "from52h_med": -19.13
+    },
+    "Communications": {
+     "n": 21,
+     "perfW_med": 0.19,
+     "from52h_med": -20.11
+    },
+    "Process Industries": {
+     "n": 65,
+     "perfW_med": -6.14,
+     "from52h_med": -29.16
+    },
+    "Non-Energy Minerals": {
+     "n": 66,
+     "perfW_med": -4.28,
+     "from52h_med": -35.5
+    },
     "Miscellaneous": {
      "n": 16,
-     "perfW_med": -4.54,
+     "perfW_med": -4.89,
      "from52h_med": -22.65
+    },
+    "Consumer Durables": {
+     "n": 50,
+     "perfW_med": -4.46,
+     "from52h_med": -25.69
     }
    },
    "top3_week": [
