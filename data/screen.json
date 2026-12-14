@@ -1,16 +1,16 @@
 {
- "when": "2026-12-13T12:22:12",
+ "when": "2026-12-14T03:58:23",
  "tasi": {
-  "close": 10097.48,
-  "PerfW": -1.3302246225916468,
-  "Perf1M": -1.9960905122127803,
-  "Perf3M": -7.042932947419207,
-  "PerfY": -6.101485919612121,
-  "SMA20": 10113.615,
-  "SMA50": 10108.095,
-  "SMA200": 10746.633,
-  "SMA10W": 10069.551,
-  "SMA30W": 10585.773666666668
+  "close": 10110.56,
+  "PerfW": -1.202410488576378,
+  "Perf1M": -1.8691389226973518,
+  "Perf3M": -6.922518899850135,
+  "PerfY": -5.979852347258279,
+  "SMA20": 10114.269,
+  "SMA50": 10108.356600000001,
+  "SMA200": 10746.698400000001,
+  "SMA10W": 10070.859,
+  "SMA30W": 10586.209666666666
  },
  "steps": {
   "main": 271,
@@ -23,23 +23,23 @@
  "topSectors": [
   [
    "Miscellaneous",
-   3.2467532467532494
-  ],
-  [
-   "Technology Services",
-   0.4953998584571752
+   2.2727272727272676
   ],
   [
    "Industrial Services",
-   0.2781641168289231
+   0.7458710708577548
+  ],
+  [
+   "Technology Services",
+   0.4694835680751174
   ],
   [
    "Communications",
-   0.09708737864077462
+   0.24271844660192793
   ],
   [
    "Finance",
-   -0.7575757575757527
+   -0.8256880733944941
   ]
  ],
  "watchlist": [
@@ -47,11 +47,11 @@
    "sym": "8313",
    "name": "Rasan Information Technolo",
    "sector": "Technology Services",
-   "sectorRank": 2,
+   "sectorRank": 3,
    "close": 148,
    "yr": 21.5,
-   "m1_vs_tasi": 6.4,
-   "m3_vs_tasi": 15.1,
+   "m1_vs_tasi": 6.2,
+   "m3_vs_tasi": 15.0,
    "above200": true,
    "from52H": -7.3,
    "ext10W": 7.7,
@@ -64,13 +64,13 @@
    "name": "Dar Al Arkan Real Estate D",
    "sector": "Finance",
    "sectorRank": 5,
-   "close": 20.33,
-   "yr": 32.5,
-   "m1_vs_tasi": 10.9,
-   "m3_vs_tasi": 12.9,
+   "close": 20.49,
+   "yr": 33.6,
+   "m1_vs_tasi": 11.6,
+   "m3_vs_tasi": 13.6,
    "above200": true,
-   "from52H": -5.0,
-   "ext10W": 6.9,
+   "from52H": -4.3,
+   "ext10W": 7.6,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -80,13 +80,13 @@
    "name": "LIVA Insurance Company",
    "sector": "Finance",
    "sectorRank": 5,
-   "close": 15.5,
-   "yr": 32.0,
-   "m1_vs_tasi": 17.9,
-   "m3_vs_tasi": 7.8,
+   "close": 15.45,
+   "yr": 31.6,
+   "m1_vs_tasi": 17.4,
+   "m3_vs_tasi": 7.3,
    "above200": true,
-   "from52H": -5.5,
-   "ext10W": 18.4,
+   "from52H": -5.8,
+   "ext10W": 18.1,
    "salesOK": true,
    "epsOK": true,
    "gmOK": null
@@ -96,13 +96,13 @@
    "name": "Gulf Insurance Group - GIG",
    "sector": "Finance",
    "sectorRank": 5,
-   "close": 32,
-   "yr": 39.4,
-   "m1_vs_tasi": 16.7,
-   "m3_vs_tasi": 4.6,
+   "close": 31.9,
+   "yr": 38.9,
+   "m1_vs_tasi": 16.2,
+   "m3_vs_tasi": 4.2,
    "above200": true,
-   "from52H": -7.9,
-   "ext10W": 10.7,
+   "from52H": -8.2,
+   "ext10W": 10.4,
    "salesOK": true,
    "epsOK": false,
    "gmOK": null
@@ -111,11 +111,11 @@
    "sym": "1325",
    "name": "Watani Iron Steel Co",
    "sector": "Non-Energy Minerals",
-   "sectorRank": 8,
+   "sectorRank": 6,
    "close": 3.16,
    "yr": 75.6,
-   "m1_vs_tasi": 7.0,
-   "m3_vs_tasi": 65.8,
+   "m1_vs_tasi": 6.9,
+   "m3_vs_tasi": 65.7,
    "above200": true,
    "from52H": -18.6,
    "ext10W": 6.7,
@@ -127,14 +127,14 @@
    "sym": "2083",
    "name": "Power and Water Utility Co",
    "sector": "Utilities",
-   "sectorRank": 9,
-   "close": 48.14,
-   "yr": 20.7,
-   "m1_vs_tasi": 10.2,
-   "m3_vs_tasi": 15.4,
+   "sectorRank": 7,
+   "close": 47.9,
+   "yr": 20.1,
+   "m1_vs_tasi": 9.5,
+   "m3_vs_tasi": 14.7,
    "above200": true,
-   "from52H": -3.3,
-   "ext10W": 6.9,
+   "from52H": -3.8,
+   "ext10W": 6.4,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -143,14 +143,14 @@
    "sym": "6015",
    "name": "Americana Restaurants Inte",
    "sector": "Consumer Services",
-   "sectorRank": 18,
-   "close": 2.68,
-   "yr": 49.7,
-   "m1_vs_tasi": 4.3,
-   "m3_vs_tasi": 17.8,
+   "sectorRank": 17,
+   "close": 2.7,
+   "yr": 50.8,
+   "m1_vs_tasi": 4.9,
+   "m3_vs_tasi": 18.5,
    "above200": true,
-   "from52H": -2.5,
-   "ext10W": 3.3,
+   "from52H": -1.8,
+   "ext10W": 4.0,
    "salesOK": false,
    "epsOK": true,
    "gmOK": true
@@ -164,8 +164,8 @@
    "sectorRank": 19,
    "close": 192,
    "yr": 39.1,
-   "m1_vs_tasi": 5.8,
-   "m3_vs_tasi": 9.6,
+   "m1_vs_tasi": 5.7,
+   "m3_vs_tasi": 9.5,
    "above200": true,
    "from52H": -13.6,
    "ext10W": 4.9,
@@ -175,6 +175,6 @@
   }
  ],
  "breadth_above50": 103,
- "breadth_above200": 48,
+ "breadth_above200": 47,
  "universe": 271
 }
