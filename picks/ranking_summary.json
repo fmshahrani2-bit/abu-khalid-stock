@@ -1,34 +1,38 @@
 {
- "date": "2026-12-13",
- "note": "تشغيل مهمة اختيارات المحاضر؛ صفحات FINVIZ لم تُفتح من هنا (طلب الإذن لم يُجب)، فالقطاع والصناعة من حقول fv_ في us/card.json (بطاقة 12-10)؛ السعودي بمؤشرات قطاعات تداول (data/sa_sectors.json 12-13) [تقريب] للمطابقة",
+ "date": "2026-12-14",
+ "note": "تحديث بطلب المستخدم؛ ترتيب صناعات وقطاعات FINVIZ من صفحتي المجموعات (نسخة مخزنة: القطاعات 12-14 00:29 UTC، الصناعات 12-13 17:18 UTC)، وصناعة السهم من us/card.json (12-10)؛ السعودي أثناء جلسة 12-14",
  "data": {
   "us_close": "2026-12-11",
-  "sa_close": "2026-12-10 (ranking_data؛ لم تُحدَّث بإغلاق 12-11)",
-  "computed": "2026-12-12 11:32 UTC"
+  "sa_close": "2026-12-14 أثناء الجلسة",
+  "computed": "2026-12-14 08:35 UTC"
  },
  "sa": {
   "passing": [
-   "6015",
-   "8200"
+   "6015"
   ],
-  "partial": []
+  "partial": [
+   "8200"
+  ]
  },
  "us": {
   "passing": [
-   "CDNA",
-   "NTSK",
    "RCEL",
-   "ANET",
-   "FIGS",
    "LSCC",
+   "PANW",
+   "NTSK",
+   "FIGS",
+   "CDNA",
+   "ANET",
    "U",
    "SEZL",
    "PLTR"
   ],
   "partial": [
+   "AGEN",
    "CBLL",
    "CRWD",
    "CVLT",
+   "DOCU",
    "EVER",
    "FROG",
    "FTNT",
@@ -39,10 +43,12 @@
    "LFST",
    "MIRM",
    "MRNA",
-   "PANW",
+   "NET",
    "PAYS",
    "RBRK",
    "RYTM",
+   "SAIL",
+   "SG",
    "TENB",
    "ZS"
   ]
