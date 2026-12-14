@@ -1,2 +1,6 @@
 {"at": "2026-12-14T06:20:53Z", "task": "dispatcher", "branch": "A", "step": "A1 level sync", "ok": true, "detail": "skipped: newest doc daily_card_2026-12-09 older than sa/card.json 2026-12-13 (cloud)"}
 {"at": "2026-12-14T06:20:53Z", "task": "dispatcher", "branch": "A", "step": "A2 saudi loop", "ok": true, "detail": "no dispatch: run 49190927765 (schedule, created 2026-12-14T01:19:24Z) in_progress"}
+{"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_initial", "ok": false, "detail": "stale: session bars 2026-12-13, runs before close"}
+{"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "dispatch_sa_sectors", "ok": true, "detail": "run 49284930910 completed/success"}
+{"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "dispatch_daily_data", "ok": true, "detail": "run 49284935410 completed/success"}
+{"at": "2026-12-14T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch, head ec60f5f"}
