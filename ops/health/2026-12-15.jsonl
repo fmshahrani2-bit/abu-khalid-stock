@@ -5,3 +5,4 @@
 {"at": "2026-12-15T12:20:58Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors 49538670037 success; daily_data 49538675119 success"}
 {"at": "2026-12-15T12:23:24Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after da4723a"}
 {"at": "2026-12-15T13:20:59Z", "task": "dispatcher", "branch": "C", "step": "C-us-loop", "ok": true, "detail": "run 49525444948 in_progress (created 2026-12-15T11:05Z); no dispatch to avoid duplicate; scheduled run 49546984673 pending"}
+{"at": "2026-12-15T13:48:58Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "بطاقة اللابتوب غائبة (المهمة معطلة لغياب الجهاز)؛ فحص الحداثة ناجح؛ 10 أسهم (5 مرشح، 1 مستبعد، 4 احتياط)؛ لا جاهز؛ اللوحة حُدّثت (datasets/card v33)؛ sa/card.json كُتب سحابياً (6 تغييرات)"}

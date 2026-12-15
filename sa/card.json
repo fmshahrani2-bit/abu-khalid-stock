@@ -1,15 +1,31 @@
 {
- "date": "2026-12-14",
- "source": "claude/out/daily_card_2026-12-14.json",
- "source_kind": "laptop",
+ "date": "2026-12-15",
+ "source": "cards/2026-12-15.json",
+ "source_kind": "cloud",
  "rows": [
+  {
+   "sym": "2083",
+   "name": "مرافق",
+   "group": "مرشح",
+   "trigger": 49.82,
+   "stop": 47.8,
+   "status": "أُبطلت الفرضية"
+  },
+  {
+   "sym": "7200",
+   "name": "ام آي اس",
+   "group": "مرشح",
+   "trigger": 295.2,
+   "stop": 273.4,
+   "status": "تحت المراقبة"
+  },
   {
    "sym": "6015",
    "name": "أمريكانا",
    "group": "مرشح",
    "trigger": 2.76,
    "stop": 2.63,
-   "status": "اقتراب"
+   "status": "تحت المراقبة"
   },
   {
    "sym": "4300",
@@ -20,36 +36,12 @@
    "status": "تحت المراقبة"
   },
   {
-   "sym": "8313",
-   "name": "رسن",
-   "group": "مرشح",
-   "trigger": 150.2,
-   "stop": 138.5,
-   "status": "تحت المراقبة"
-  },
-  {
-   "sym": "8250",
-   "name": "الخليج للتأمين",
-   "group": "مرشح",
-   "trigger": 30.88,
-   "stop": 29.82,
-   "status": "تحت المراقبة"
-  },
-  {
    "sym": "8280",
    "name": "ليفا",
    "group": "مرشح",
    "trigger": 13.71,
    "stop": 12.93,
    "status": "البيانات غير كافية"
-  },
-  {
-   "sym": "4030",
-   "name": "البحري",
-   "group": "مرشح",
-   "trigger": 38.7,
-   "stop": 35.62,
-   "status": "تحت المراقبة"
   },
   {
    "sym": "1325",
