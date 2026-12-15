@@ -13,7 +13,8 @@
   "PAYS|stop": "18:15",
   "SOFI|stop": "18:15",
   "TSM|stop": "18:15",
-  "XERS|badlevel": "22:30"
+  "XERS|badlevel": "22:30",
+  "SEZL|stop": "23:45"
  },
  "runs": [
   "17:30",
@@ -41,7 +42,8 @@
   "22:45",
   "23:00",
   "23:15",
-  "23:30"
+  "23:30",
+  "23:45"
  ],
  "guard": {
   "card": {
@@ -99,6 +101,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 85"
+  },
+  {
+   "at": "2026-12-15T20:45:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7749248986"
+  },
+  {
+   "at": "2026-12-15T20:45:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 86"
   }
  ]
 }
