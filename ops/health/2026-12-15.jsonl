@@ -4,3 +4,4 @@
 {"at": "2026-12-15T12:20:55Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "stale: run before close 10:18Z, TASI close 9899.27≠9898.85, filter before close"}
 {"at": "2026-12-15T12:20:58Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors 49538670037 success; daily_data 49538675119 success"}
 {"at": "2026-12-15T12:23:24Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after da4723a"}
+{"at": "2026-12-15T13:20:59Z", "task": "dispatcher", "branch": "C", "step": "C-us-loop", "ok": true, "detail": "run 49525444948 in_progress (created 2026-12-15T11:05Z); no dispatch to avoid duplicate; scheduled run 49546984673 pending"}
