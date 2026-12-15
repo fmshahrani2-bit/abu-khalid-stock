@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-15",
+ "computed_utc": "2026-12-15T06:54:10Z",
+ "screened": 618,
+ "passing": 66,
+ "lecturer_rows": 40,
+ "rows": 101,
+ "missing_symbols": [
+  "VAL"
+ ],
+ "status": {
+  "تحت المراقبة": 94,
+  "أُبطلت الفرضية": 7
+ },
+ "shape": {
+  "لا شكل": 100,
+  "VCP": 1
+ },
+ "needs_eye": [
+  "BTSG",
+  "EVR",
+  "GTLB",
+  "PNR",
+  "SPCX",
+  "TGTX",
+  "XMTR",
+  "BWIN",
+  "FRHC",
+  "MOD",
+  "WELL",
+  "CDNA",
+  "LQDA",
+  "LFST",
+  "ARX",
+  "MSGE",
+  "GCT",
+  "IMAX",
+  "CASY",
+  "LSCC",
+  "LTC",
+  "CBLL",
+  "RXO",
+  "BBIO",
+  "ZIM",
+  "VCEL",
+  "AHR",
+  "FEIM",
+  "CPA",
+  "SNDA",
+  "OOMA",
+  "ATI",
+  "NAVN",
+  "ROIV"
+ ],
+ "spx_serves": false,
+ "prev_card_date": "2026-12-10"
+}
