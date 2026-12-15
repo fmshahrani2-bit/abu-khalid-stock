@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "source": "cards/2026-12-15.json",
- "source_kind": "cloud",
+ "source": "claude/out/daily_card_2026-12-15.json",
+ "source_kind": "laptop",
  "rows": [
   {
    "sym": "2083",
@@ -12,11 +12,11 @@
    "status": "أُبطلت الفرضية"
   },
   {
-   "sym": "7200",
-   "name": "ام آي اس",
+   "sym": "8313",
+   "name": "رسن",
    "group": "مرشح",
-   "trigger": 295.2,
-   "stop": 273.4,
+   "trigger": 150.2,
+   "stop": 138.5,
    "status": "تحت المراقبة"
   },
   {
@@ -25,7 +25,7 @@
    "group": "مرشح",
    "trigger": 2.76,
    "stop": 2.63,
-   "status": "تحت المراقبة"
+   "status": "اقتراب"
   },
   {
    "sym": "4300",
