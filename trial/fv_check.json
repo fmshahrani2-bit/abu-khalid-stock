@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-12",
- "card_date": "2026-12-10",
- "card_session": "2026-12-09",
- "latest_us_session": "2026-12-11",
- "filled": 131,
- "total": 133,
- "spx_fv_best_sector": "Basic Materials +1.85%",
- "spx_fv_best_industry": "Communication Equipment +8.57%",
- "ok": false,
- "reason": "stale: no project doc claude/out/us_card_2026-12-11.json or us_card_2026-12-12.json; newest card us_card_2026-12-10 (session 2026-12-09). Device task 'الأمريكي اليومي' did not fire (suspended device_absent since 2026-12-11 per compare_us/2026-12-12.md). us/card.json sync: repo already holds the same 2026-12-10 laptop card (skip; script not re-run).",
+ "last_check": "2026-12-15",
+ "card_date": "2026-12-13",
+ "card_session": "2026-12-11",
+ "latest_us_session": "2026-12-14",
+ "filled": 105,
+ "total": 107,
+ "spx_fv_best_sector": "Communication Services +0.06%",
+ "spx_fv_best_industry": "Advertising Agencies +10.31%",
+ "ok": true,
+ "reason": "Tuesday after the weekend: card session 2026-12-11 is the one before the latest session 2026-12-14 (allowed by step 0a). No card yet for session 2026-12-14 (us_card_2026-12-15 missing; device task suspended device_absent per compare_us/2026-12-15.md), so step A had no card for the latest session. us/card.json synced from us_card_2026-12-13.",
  "reported_ok_once": true
 }
