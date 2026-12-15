@@ -12,7 +12,8 @@
   "LION|stop": "18:15",
   "PAYS|stop": "18:15",
   "SOFI|stop": "18:15",
-  "TSM|stop": "18:15"
+  "TSM|stop": "18:15",
+  "XERS|badlevel": "22:30"
  },
  "runs": [
   "17:30",
@@ -35,7 +36,8 @@
   "21:30",
   "21:45",
   "22:00",
-  "22:15"
+  "22:15",
+  "22:30"
  ],
  "guard": {
   "card": {
@@ -81,6 +83,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 83"
+  },
+  {
+   "at": "2026-12-15T19:30:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7747191794"
+  },
+  {
+   "at": "2026-12-15T19:30:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 85"
   }
  ]
 }
