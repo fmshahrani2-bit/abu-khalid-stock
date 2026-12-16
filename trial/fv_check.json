@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-15",
- "card_date": "2026-12-13",
- "card_session": "2026-12-11",
- "latest_us_session": "2026-12-14",
+ "last_check": "2026-12-16",
+ "card_date": "2026-12-16",
+ "card_session": "2026-12-15",
+ "latest_us_session": "2026-12-15",
  "filled": 105,
  "total": 107,
- "spx_fv_best_sector": "Communication Services +0.06%",
- "spx_fv_best_industry": "Advertising Agencies +10.31%",
+ "spx_fv_best_sector": "Real Estate -1.49%",
+ "spx_fv_best_industry": "Airlines +3.56%",
  "ok": true,
- "reason": "Tuesday after the weekend: card session 2026-12-11 is the one before the latest session 2026-12-14 (allowed by step 0a). No card yet for session 2026-12-14 (us_card_2026-12-15 missing; device task suspended device_absent per compare_us/2026-12-15.md), so step A had no card for the latest session. us/card.json synced from us_card_2026-12-13.",
+ "reason": "Card us_card_2026-12-16 holds the Tuesday 2026-12-15 close (latest completed US session). No row with status 'تحقق شرط الدخول'; no open trial items; SPX 6893.46 below SMA50 7477.3. us/card.json synced from us_card_2026-12-16.",
  "reported_ok_once": true
 }
