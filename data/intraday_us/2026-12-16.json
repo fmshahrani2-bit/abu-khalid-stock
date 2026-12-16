@@ -3,7 +3,8 @@
   "MOBI|trigger": "17:30",
   "LTC|stop": "18:00",
   "SCCO|stop": "18:15",
-  "CARL|stop": "18:30"
+  "CARL|stop": "18:30",
+  "XERS|badlevel": "19:15"
  },
  "runs": [
   "17:30",
@@ -12,7 +13,8 @@
   "18:15",
   "18:30",
   "18:45",
-  "19:00"
+  "19:00",
+  "19:15"
  ],
  "guard": {
   "card": {
@@ -70,6 +72,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 94"
+  },
+  {
+   "at": "2026-12-16T16:15:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7777556999"
+  },
+  {
+   "at": "2026-12-16T16:15:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 95"
   }
  ]
 }
