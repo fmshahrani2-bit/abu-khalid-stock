@@ -1,38 +1,14 @@
 {
- "date": "2026-12-15",
- "source": "claude/out/daily_card_2026-12-15.json",
+ "date": "2026-12-16",
+ "source": "dashboard datasets/card /_blob/a090a559d06c000bc197f9105c2bbc6c (بطاقة اللابتوب؛ نسخة المشروع غائبة)",
  "source_kind": "laptop",
  "rows": [
   {
-   "sym": "2083",
-   "name": "مرافق",
+   "sym": "7200",
+   "name": "ام آي اس",
    "group": "مرشح",
-   "trigger": 49.82,
-   "stop": 47.8,
-   "status": "أُبطلت الفرضية"
-  },
-  {
-   "sym": "8313",
-   "name": "رسن",
-   "group": "مرشح",
-   "trigger": 150.2,
-   "stop": 138.5,
-   "status": "تحت المراقبة"
-  },
-  {
-   "sym": "6015",
-   "name": "أمريكانا",
-   "group": "مرشح",
-   "trigger": 2.76,
-   "stop": 2.63,
-   "status": "اقتراب"
-  },
-  {
-   "sym": "4300",
-   "name": "دار الأركان",
-   "group": "مرشح",
-   "trigger": 20.69,
-   "stop": 19.19,
+   "trigger": 295.2,
+   "stop": 272.2,
    "status": "تحت المراقبة"
   },
   {

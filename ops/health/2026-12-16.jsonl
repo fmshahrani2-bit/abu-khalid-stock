@@ -5,3 +5,4 @@
 {"at": "2026-12-16T12:20:57Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors run 49795263066 success; daily_data run 49795268000 success"}
 {"at": "2026-12-16T12:23:06Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh exit 0 after commit 1012cd9 (data: 2026-12-16)"}
 {"at": "2026-12-16T13:20:57Z", "task": "dispatcher", "branch": "C", "step": "C-check-us-loop", "ok": true, "detail": "intraday_us_loop run 49747238138 in_progress (created 2026-12-16T07:49:19Z); no dispatch to avoid duplicate"}
+{"at": "2026-12-16T13:48:55Z", "task": "cloud-card", "pass": "16", "mode": "compare", "ok": true, "detail": "check_fresh ok؛ بطاقة اللابتوب على اللوحة (16:18 الرياض) وغائبة عن المشروع (المساحة شبه ممتلئة)؛ المقارنة: فروق بسيطة (فروق إغلاق، وعزم 7211 في السحابة فقط)؛ المرشحان والمستويات متطابقة، لا جاهز؛ sa/card.json من بطاقة اللابتوب (5 تغييرات)؛ VCP متفق 10/10"}
