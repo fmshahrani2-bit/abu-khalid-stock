@@ -4,3 +4,4 @@
 {"at": "2026-12-16T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "stale: TASI and 12 symbols at 2026-12-15; last fetch 06:06 UTC before close"}
 {"at": "2026-12-16T12:20:57Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors run 49795263066 success; daily_data run 49795268000 success"}
 {"at": "2026-12-16T12:23:06Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh exit 0 after commit 1012cd9 (data: 2026-12-16)"}
+{"at": "2026-12-16T13:20:57Z", "task": "dispatcher", "branch": "C", "step": "C-check-us-loop", "ok": true, "detail": "intraday_us_loop run 49747238138 in_progress (created 2026-12-16T07:49:19Z); no dispatch to avoid duplicate"}
