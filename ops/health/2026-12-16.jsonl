@@ -1,0 +1,2 @@
+{"at": "2026-12-16T06:21:12Z", "task": "dispatcher", "branch": "A", "step": "A1 level sync", "ok": true, "detail": "skipped: newest doc daily_card_2026-12-15 equals sa/card.json date 2026-12-15 (source_kind laptop)"}
+{"at": "2026-12-16T06:21:12Z", "task": "dispatcher", "branch": "A", "step": "A2 saudi loop", "ok": true, "detail": "no dispatch: run 49703226578 in_progress (created 02:38Z, step 'scan every 15 minutes'); scheduled run 49718816165 pending"}
