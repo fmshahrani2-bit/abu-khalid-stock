@@ -4,7 +4,8 @@
   "LTC|stop": "18:00",
   "SCCO|stop": "18:15",
   "CARL|stop": "18:30",
-  "XERS|badlevel": "19:15"
+  "XERS|badlevel": "19:15",
+  "PURR|stop": "19:30"
  },
  "runs": [
   "17:30",
@@ -14,7 +15,8 @@
   "18:30",
   "18:45",
   "19:00",
-  "19:15"
+  "19:15",
+  "19:30"
  ],
  "guard": {
   "card": {
@@ -84,6 +86,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 95"
+  },
+  {
+   "at": "2026-12-16T16:30:00Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7778002293"
+  },
+  {
+   "at": "2026-12-16T16:30:00Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 96"
   }
  ]
 }
