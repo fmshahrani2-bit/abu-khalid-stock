@@ -1,10 +1,12 @@
 {
  "sent": {
-  "MOBI|trigger": "17:30"
+  "MOBI|trigger": "17:30",
+  "LTC|stop": "18:00"
  },
  "runs": [
   "17:30",
-  "17:45"
+  "17:45",
+  "18:00"
  ],
  "guard": {
   "card": {
@@ -26,6 +28,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 91"
+  },
+  {
+   "at": "2026-12-16T15:00:02Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7775106578"
+  },
+  {
+   "at": "2026-12-16T15:00:02Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 92"
   }
  ]
 }
