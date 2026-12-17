@@ -1,8 +1,16 @@
 {
- "date": "2026-12-16",
- "source": "dashboard datasets/card /_blob/a090a559d06c000bc197f9105c2bbc6c (بطاقة اللابتوب؛ نسخة المشروع غائبة)",
+ "date": "2026-12-17",
+ "source": "dashboard datasets/card /_blob/d1153d17011c7d05addd4f7ee04c3c0c (بطاقة اللابتوب؛ نسخة المشروع غائبة)",
  "source_kind": "laptop",
  "rows": [
+  {
+   "sym": "8280",
+   "name": "ليفا",
+   "group": "مرشح",
+   "trigger": 13.71,
+   "stop": 12.93,
+   "status": "البيانات غير كافية"
+  },
   {
    "sym": "7200",
    "name": "ام آي اس",
@@ -12,12 +20,20 @@
    "status": "تحت المراقبة"
   },
   {
-   "sym": "8280",
-   "name": "ليفا",
+   "sym": "4300",
+   "name": "دار الأركان",
    "group": "مرشح",
-   "trigger": 13.71,
-   "stop": 12.93,
-   "status": "البيانات غير كافية"
+   "trigger": 20.69,
+   "stop": 19.19,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "8313",
+   "name": "رسن",
+   "group": "مرشح",
+   "trigger": 150.2,
+   "stop": 138.5,
+   "status": "تحت المراقبة"
   },
   {
    "sym": "1325",
