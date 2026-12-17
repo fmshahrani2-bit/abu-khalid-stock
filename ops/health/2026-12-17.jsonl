@@ -1,3 +1,6 @@
 {"at": "2026-12-17T06:21:23Z", "task": "dispatcher", "branch": "A", "step": "A1 sync card", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-16 (laptop)"}
 {"at": "2026-12-17T06:21:23Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run today; dispatched; run 49991182761 in_progress"}
 {"at": "2026-12-17T06:59:06Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 104 (103 سهماً + SPX)، needs_eye 37، تغييرات العين 2 شكل (CPA وBBIO VCP، كلاهما اقتراب) و2 مجموعة (ARX وBWIN مستبعد)، بطاقة اللابتوب غير موجودة (الأمريكي اليومي معلّق device_absent)، الدخول المحجوب 0، مفاتيح التنبيه المكررة 0؛ فحص جلسة 12-16 توقف 21:30 الرياض (17 فحصاً، انتهاء مهلة 350 دقيقة)"}
+{"at": "2026-12-17T12:20:45Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_initial", "ok": false, "detail": "stale: symbols/TASI bars at 2026-12-16, run and filter before session close"}
+{"at": "2026-12-17T12:20:47Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors run 50051514229 success; daily_data run 50051520206 success"}
+{"at": "2026-12-17T12:24:00Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch (data commit b593cab)"}
