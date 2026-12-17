@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-16",
+ "last_check": "2026-12-17",
  "card_date": "2026-12-16",
  "card_session": "2026-12-15",
- "latest_us_session": "2026-12-15",
+ "latest_us_session": "2026-12-16",
  "filled": 105,
  "total": 107,
  "spx_fv_best_sector": "Real Estate -1.49%",
  "spx_fv_best_industry": "Airlines +3.56%",
- "ok": true,
- "reason": "Card us_card_2026-12-16 holds the Tuesday 2026-12-15 close (latest completed US session). No row with status 'تحقق شرط الدخول'; no open trial items; SPX 6893.46 below SMA50 7477.3. us/card.json synced from us_card_2026-12-16.",
+ "ok": false,
+ "reason": "Stale: no project card claude/out/us_card_2026-12-17.json for the Wednesday 2026-12-16 session; newest is us_card_2026-12-16 (Tuesday close). Project knowledge is over its size limit (2,000,149 of 2,000,000), which may have blocked the device task's write. No open trial items; SPX 6974.08 below SMA50 7460.41 on 2026-12-16, so rule 1 blocks entries anyway. us/card.json already holds us_card_2026-12-16 (sync skipped).",
  "reported_ok_once": true
 }
