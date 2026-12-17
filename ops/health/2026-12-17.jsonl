@@ -4,3 +4,4 @@
 {"at": "2026-12-17T12:20:45Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_initial", "ok": false, "detail": "stale: symbols/TASI bars at 2026-12-16, run and filter before session close"}
 {"at": "2026-12-17T12:20:47Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors run 50051514229 success; daily_data run 50051520206 success"}
 {"at": "2026-12-17T12:24:00Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch (data commit b593cab)"}
+{"at": "2026-12-17T13:21:22Z", "task": "dispatcher", "branch": "C", "step": "C-us-loop-dispatch", "ok": true, "detail": "no run in progress today; dispatched intraday_us_loop.yml; run 50062560825 in_progress (workflow_dispatch)"}
