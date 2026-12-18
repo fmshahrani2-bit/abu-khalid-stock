@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-17",
+ "last_check": "2026-12-18",
  "card_date": "2026-12-16",
  "card_session": "2026-12-15",
- "latest_us_session": "2026-12-16",
+ "latest_us_session": "2026-12-17",
  "filled": 105,
  "total": 107,
  "spx_fv_best_sector": "Real Estate -1.49%",
  "spx_fv_best_industry": "Airlines +3.56%",
  "ok": false,
- "reason": "Stale: no project card claude/out/us_card_2026-12-17.json for the Wednesday 2026-12-16 session; newest is us_card_2026-12-16 (Tuesday close). Project knowledge is over its size limit (2,000,149 of 2,000,000), which may have blocked the device task's write. No open trial items; SPX 6974.08 below SMA50 7460.41 on 2026-12-16, so rule 1 blocks entries anyway. us/card.json already holds us_card_2026-12-16 (sync skipped).",
+ "reason": "Stale: no project card claude/out/us_card_2026-12-17.json or _2026-12-18.json for the Wed 2026-12-16 / Thu 2026-12-17 sessions; newest is us_card_2026-12-16 (Tuesday close). Project knowledge 2,003,075 of 2,000,000 (over limit), likely blocking the device task's write. A cloud card exists at cards_us/2026-12-18.json but is not the governing source. No open trial items; SPX 7196.60 below SMA50 7448.30 on 2026-12-17, so rule 1 blocks entries. us/card.json already holds us_card_2026-12-16 (sync skipped).",
  "reported_ok_once": true
 }
