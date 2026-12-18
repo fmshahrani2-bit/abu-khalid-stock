@@ -2,13 +2,15 @@
  "sent": {
   "XERS|badlevel": "17:30",
   "IMAX|stop": "18:00",
-  "PLSE|stop": "18:00"
+  "PLSE|stop": "18:00",
+  "KRYS|stop": "18:30"
  },
  "runs": [
   "17:30",
   "17:45",
   "18:00",
-  "18:15"
+  "18:15",
+  "18:30"
  ],
  "guard": {
   "card": {
@@ -72,6 +74,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 108"
+  },
+  {
+   "at": "2026-12-18T15:30:04Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7844984218"
+  },
+  {
+   "at": "2026-12-18T15:30:04Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 109"
   }
  ]
 }
