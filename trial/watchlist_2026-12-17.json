@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-17",
+ "sa": [
+  {
+   "sym": "8313",
+   "close": 146
+  },
+  {
+   "sym": "7200",
+   "close": 278.2
+  },
+  {
+   "sym": "8280",
+   "close": 13.76
+  },
+  {
+   "sym": "4300",
+   "close": 19.69
+  }
+ ],
+ "us": [
+  {
+   "sym": "ANET",
+   "close": 219.67,
+   "fv_industry": "Computer Hardware",
+   "fv_industry_rank": 1
+  },
+  {
+   "sym": "P",
+   "close": 127.02,
+   "fv_industry": "Computer Hardware",
+   "fv_industry_rank": 1
+  },
+  {
+   "sym": "LSCC",
+   "close": 181.36,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 5
+  },
+  {
+   "sym": "MPWR",
+   "close": 1539.97,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 5
+  },
+  {
+   "sym": "TXN",
+   "close": 290.88,
+   "fv_industry": "Semiconductors",
+   "fv_industry_rank": 5
+  },
+  {
+   "sym": "JBL",
+   "close": 308.0,
+   "fv_industry": "Electronic Components",
+   "fv_industry_rank": 6
+  },
+  {
+   "sym": "FEIM",
+   "close": 95.67,
+   "fv_industry": "Communication Equipment",
+   "fv_industry_rank": 7
+  },
+  {
+   "sym": "SILC",
+   "close": 49.62,
+   "fv_industry": "Communication Equipment",
+   "fv_industry_rank": 7
+  },
+  {
+   "sym": "WAT",
+   "close": 484.42,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 10
+  },
+  {
+   "sym": "CDNA",
+   "close": 89.52,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 10
+  },
+  {
+   "sym": "GH",
+   "close": 178.01,
+   "fv_industry": "Diagnostics & Research",
+   "fv_industry_rank": 10
+  },
+  {
+   "sym": "RSKD",
+   "close": 10.36,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 13
+  },
+  {
+   "sym": "OOMA",
+   "close": 24.04,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 13
+  },
+  {
+   "sym": "NAVN",
+   "close": 31.69,
+   "fv_industry": "Software - Application",
+   "fv_industry_rank": 13
+  },
+  {
+   "sym": "ZETA",
+   "close": 37.58,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "PANW",
+   "close": 465.99,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "APPN",
+   "close": 56.49,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "NET",
+   "close": 366.05,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "RBRK",
+   "close": 119.68,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "CRWD",
+   "close": 241.1,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "NTAP",
+   "close": 190.74,
+   "fv_industry": "Software - Infrastructure",
+   "fv_industry_rank": 14
+  },
+  {
+   "sym": "KEYS",
+   "close": 330.58,
+   "fv_industry": "Scientific & Technical Instruments",
+   "fv_industry_rank": 16
+  },
+  {
+   "sym": "PWR",
+   "close": 652.51,
+   "fv_industry": "Engineering & Construction",
+   "fv_industry_rank": 17
+  },
+  {
+   "sym": "HNGE",
+   "close": 127.9,
+   "fv_industry": "Health Information Services",
+   "fv_industry_rank": 19
+  },
+  {
+   "sym": "CARL",
+   "close": 26.94,
+   "fv_industry": "Health Information Services",
+   "fv_industry_rank": 19
+  },
+  {
+   "sym": "ITT",
+   "close": 224.51,
+   "fv_industry": "Specialty Industrial Machinery",
+   "fv_industry_rank": 23
+  },
+  {
+   "sym": "ATI",
+   "close": 209.6,
+   "fv_industry": "Metal Fabrication",
+   "fv_industry_rank": 25
+  },
+  {
+   "sym": "SEI",
+   "close": 68.66,
+   "fv_industry": "Oil & Gas Equipment & Services",
+   "fv_industry_rank": 31
+  },
+  {
+   "sym": "FENC",
+   "close": 17.72,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "BBIO",
+   "close": 92.11,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "VCEL",
+   "close": 61.73,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "REGN",
+   "close": 1023.72,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "PTGX",
+   "close": 152.92,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "KRYS",
+   "close": 357.25,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "XNCR",
+   "close": 40.09,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "DNTH",
+   "close": 105.11,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "MIRM",
+   "close": 110.85,
+   "fv_industry": "Biotechnology",
+   "fv_industry_rank": 32
+  },
+  {
+   "sym": "AHR",
+   "close": 63.39,
+   "fv_industry": "REIT - Healthcare Facilities",
+   "fv_industry_rank": 34
+  },
+  {
+   "sym": "WELL",
+   "close": 254.45,
+   "fv_industry": "REIT - Healthcare Facilities",
+   "fv_industry_rank": 34
+  },
+  {
+   "sym": "LTC",
+   "close": 42.92,
+   "fv_industry": "REIT - Healthcare Facilities",
+   "fv_industry_rank": 34
+  },
+  {
+   "sym": "FRHC",
+   "close": 192.8,
+   "fv_industry": "Financial Conglomerates",
+   "fv_industry_rank": 36
+  },
+  {
+   "sym": "LFST",
+   "close": 14.69,
+   "fv_industry": "Medical Care Facilities",
+   "fv_industry_rank": 40
+  },
+  {
+   "sym": "SNDA",
+   "close": 38.5,
+   "fv_industry": "Medical Care Facilities",
+   "fv_industry_rank": 40
+  },
+  {
+   "sym": "SGHT",
+   "close": 13.89,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "AXGN",
+   "close": 65.15,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "CBLL",
+   "close": 31.36,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "RCEL",
+   "close": 18.68,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "GKOS",
+   "close": 262.2,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "MOBI",
+   "close": 18.68,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "DCTH",
+   "close": 21.15,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "SI",
+   "close": 24.75,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "ALMR",
+   "close": 34.55,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "SENS",
+   "close": 11.64,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "MASS",
+   "close": 10.39,
+   "fv_industry": "Medical Devices",
+   "fv_industry_rank": 41
+  },
+  {
+   "sym": "TRGP",
+   "close": 298.92,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 45
+  },
+  {
+   "sym": "KNTK",
+   "close": 57.37,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 45
+  },
+  {
+   "sym": "TRMD",
+   "close": 35.99,
+   "fv_industry": "Oil & Gas Midstream",
+   "fv_industry_rank": 45
+  },
+  {
+   "sym": "XERS",
+   "close": 20.64,
+   "fv_industry": "Drug Manufacturers - Specialty & Generic",
+   "fv_industry_rank": 46
+  },
+  {
+   "sym": "ETON",
+   "close": 70.35,
+   "fv_industry": "Drug Manufacturers - Specialty & Generic",
+   "fv_industry_rank": 46
+  },
+  {
+   "sym": "LQDA",
+   "close": 65.5,
+   "fv_industry": "Drug Manufacturers - Specialty & Generic",
+   "fv_industry_rank": 46
+  },
+  {
+   "sym": "ATEX",
+   "close": 109.22,
+   "fv_industry": "Telecom Services",
+   "fv_industry_rank": 47
+  },
+  {
+   "sym": "ZIM",
+   "close": 32.65,
+   "fv_industry": "Marine Shipping",
+   "fv_industry_rank": 51
+  },
+  {
+   "sym": "ARXS",
+   "close": 54.5,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 54
+  },
+  {
+   "sym": "ELMT",
+   "close": 21.91,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 54
+  },
+  {
+   "sym": "IA",
+   "close": 25.98,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 54
+  },
+  {
+   "sym": "ATRO",
+   "close": 74.15,
+   "fv_industry": "Aerospace & Defense",
+   "fv_industry_rank": 54
+  },
+  {
+   "sym": "LFTO",
+   "close": 31.04,
+   "fv_industry": "Advertising Agencies",
+   "fv_industry_rank": 61
+  },
+  {
+   "sym": "QNST",
+   "close": 21.0,
+   "fv_industry": "Advertising Agencies",
+   "fv_industry_rank": 61
+  },
+  {
+   "sym": "PLMR",
+   "close": 167.52,
+   "fv_industry": "Insurance - Property & Casualty",
+   "fv_industry_rank": 64
+  },
+  {
+   "sym": "SLDE",
+   "close": 25.52,
+   "fv_industry": "Insurance - Property & Casualty",
+   "fv_industry_rank": 64
+  },
+  {
+   "sym": "PRG",
+   "close": 43.57,
+   "fv_industry": "Rental & Leasing Services",
+   "fv_industry_rank": 71
+  },
+  {
+   "sym": "CKX",
+   "close": 14.81,
+   "fv_industry": "Oil & Gas E&P",
+   "fv_industry_rank": 76
+  },
+  {
+   "sym": "CASY",
+   "close": 752.97,
+   "fv_industry": "Specialty Retail",
+   "fv_industry_rank": 77
+  },
+  {
+   "sym": "CURB",
+   "close": 29.8,
+   "fv_industry": "REIT - Retail",
+   "fv_industry_rank": 80
+  },
+  {
+   "sym": "IMAX",
+   "close": 49.41,
+   "fv_industry": "Entertainment",
+   "fv_industry_rank": 95
+  },
+  {
+   "sym": "LIFE",
+   "close": 42.19,
+   "fv_industry": "Insurance Brokers",
+   "fv_industry_rank": 97
+  },
+  {
+   "sym": "RXO",
+   "close": 29.67,
+   "fv_industry": "Trucking",
+   "fv_industry_rank": 105
+  },
+  {
+   "sym": "FIGS",
+   "close": 22.16,
+   "fv_industry": "Apparel Manufacturing",
+   "fv_industry_rank": 129
+  },
+  {
+   "sym": "CPA",
+   "close": 155.51,
+   "fv_industry": "Airlines",
+   "fv_industry_rank": 137
+  }
+ ],
+ "source_cards": [
+  "cards/2026-12-17.json (Saudi cloud card, Thursday 2026-12-17 close; no device card daily_card_2026-12-17 in the project)",
+  "claude/out/us_card_2026-12-18.json (US device card, Thursday 2026-12-17 session)"
+ ]
+}

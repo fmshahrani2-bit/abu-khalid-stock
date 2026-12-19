@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-18",
- "card_date": "2026-12-16",
- "card_session": "2026-12-15",
- "latest_us_session": "2026-12-17",
- "filled": 105,
- "total": 107,
- "spx_fv_best_sector": "Real Estate -1.49%",
- "spx_fv_best_industry": "Airlines +3.56%",
+ "last_check": "2026-12-19",
+ "card_date": "2026-12-18",
+ "card_session": "2026-12-17",
+ "latest_us_session": "2026-12-18",
+ "filled": 120,
+ "total": 122,
+ "spx_fv_best_sector": "Technology +5.16%",
+ "spx_fv_best_industry": "Computer Hardware +15.25%",
  "ok": false,
- "reason": "Stale: no project card claude/out/us_card_2026-12-17.json or _2026-12-18.json for the Wed 2026-12-16 / Thu 2026-12-17 sessions; newest is us_card_2026-12-16 (Tuesday close). Project knowledge 2,003,075 of 2,000,000 (over limit), likely blocking the device task's write. A cloud card exists at cards_us/2026-12-18.json but is not the governing source. No open trial items; SPX 7196.60 below SMA50 7448.30 on 2026-12-17, so rule 1 blocks entries. us/card.json already holds us_card_2026-12-16 (sync skipped).",
+ "reason": "Stale by one session: newest project card us_card_2026-12-18 holds the Thu 2026-12-17 close; no card for the Fri 2026-12-18 session (us_card_2026-12-19) at 13:37 Riyadh. FINVIZ fields filled 120 of 122 (IBB, VAL empty). Project knowledge 2,005,022 of 2,000,000 (over limit). us/card.json synced to us_card_2026-12-18. No open trial items; SPX 7301.33 below SMA50 7439.02 on 2026-12-18, rule 1 blocks entries.",
  "reported_ok_once": true
 }
