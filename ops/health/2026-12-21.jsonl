@@ -1,1 +1,2 @@
 {"at": "2026-12-21T18:46:24Z", "task": "cloud-card", "pass": "21", "mode": "stale", "ok": false, "detail": "check_fresh فشل: آخر بيانات 2026-12-20؛ مهمة المشغّل 15:20 فشلت لبلوغ حد الاستخدام؛ لا بطاقة لابتوب؛ لم تُبنَ بطاقة"}
+{"at": "2026-12-21T18:46:49Z", "task": "health-report", "ok": false, "detail": "telegram error HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)"}
