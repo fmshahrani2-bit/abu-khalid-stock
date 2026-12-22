@@ -1,0 +1,39 @@
+{
+ "sent": {
+  "XERS|badlevel": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-19",
+   "fresh": false,
+   "last_session": "2026-12-21"
+  },
+  "suppressed_entries": {
+   "NET": {
+    "at": "17:30",
+    "price": 398,
+    "trigger": 390.56,
+    "stop": 303.63,
+    "reason": "حُجب تنبيه الدخول: بطاقة المستويات 2026-12-19 ليست محدثة (آخر جلسة مكتملة 2026-12-21)"
+   }
+  }
+ },
+ "issue": 25,
+ "delivery": [
+  {
+   "at": "2026-12-22T14:33:08Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 7954852870"
+  },
+  {
+   "at": "2026-12-22T14:33:08Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 116"
+  }
+ ]
+}
