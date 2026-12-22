@@ -5,3 +5,4 @@
 {"at": "2026-12-22T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors run 51055993791 success; daily_data run 51055997805 success"}
 {"at": "2026-12-22T12:24:30Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after_dispatch", "ok": true, "detail": "fresh after 1 daily_data dispatch (commit d0ebbdf)"}
 {"at": "2026-12-22T13:21:12Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch intraday_us_loop", "ok": true, "detail": "no in-progress run today; dispatched; run 51067962339 in_progress"}
+{"at": "2026-12-22T13:51:00Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "fresh data ok; laptop task disabled (device_absent), did not fire today; cloud card built: 7 مرشح + 1 مستبعد + 4 احتياط, no ready stock; dashboard datasets/card v38; sa/card.json written (cloud over 2026-12-17)"}
