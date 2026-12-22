@@ -4,3 +4,4 @@
 {"at": "2026-12-22T12:20:45Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_initial", "ok": false, "detail": "stale: data from 2026-12-21 (run, symbols, bars, TASI, filter)"}
 {"at": "2026-12-22T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors run 51055993791 success; daily_data run 51055997805 success"}
 {"at": "2026-12-22T12:24:30Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after_dispatch", "ok": true, "detail": "fresh after 1 daily_data dispatch (commit d0ebbdf)"}
+{"at": "2026-12-22T13:21:12Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch intraday_us_loop", "ok": true, "detail": "no in-progress run today; dispatched; run 51067962339 in_progress"}
