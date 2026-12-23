@@ -1,45 +1,45 @@
 {
- "when": "2026-12-23T12:22:53",
+ "when": "2026-12-23T19:16:56",
  "tasi": {
-  "close": 9802.55,
-  "PerfW": -0.8720986086265519,
-  "Perf1M": -1.6863426703668576,
-  "Perf3M": -8.322266282593247,
-  "PerfY": -7.029316084486484,
-  "SMA20": 10032.0435,
-  "SMA50": 10026.975400000001,
-  "SMA200": 10712.178049999999,
-  "SMA10W": 10012.507000000001,
-  "SMA30W": 10536.059000000001
+  "close": 9838.7,
+  "PerfW": -0.5065331552191941,
+  "Perf1M": -1.3237799991775872,
+  "Perf3M": -7.984175676181202,
+  "PerfY": -6.68645731574305,
+  "SMA20": 10033.850999999999,
+  "SMA50": 10027.6984,
+  "SMA200": 10712.358799999998,
+  "SMA10W": 10016.122,
+  "SMA30W": 10537.264
  },
  "steps": {
   "main": 271,
   "F2_yr20": 19,
   "F3_w30": 11,
   "F4_sma50": 8,
-  "F5_sma20": 4,
-  "F6_rs": 4
+  "F5_sma20": 5,
+  "F6_rs": 5
  },
  "topSectors": [
   [
    "Communications",
-   2.4390243902439126
-  ],
-  [
-   "Health Technology",
-   1.4154870940882622
+   2.787456445993034
   ],
   [
    "Utilities",
-   1.1545862732520829
+   1.3470173187941044
   ],
   [
    "Energy Minerals",
-   0.8448540706605315
+   0.9984639016897142
+  ],
+  [
+   "Health Technology",
+   0.8326394671107411
   ],
   [
    "Consumer Non-Durables",
-   0.6960556844547553
+   -0.23201856148491384
   ]
  ],
  "watchlist": [
@@ -47,14 +47,30 @@
    "sym": "2083",
    "name": "Power and Water Utility Co",
    "sector": "Utilities",
-   "sectorRank": 3,
-   "close": 48,
-   "yr": 29.4,
-   "m1_vs_tasi": 11.6,
-   "m3_vs_tasi": 20.2,
+   "sectorRank": 2,
+   "close": 48.24,
+   "yr": 30.0,
+   "m1_vs_tasi": 11.8,
+   "m3_vs_tasi": 20.4,
    "above200": true,
-   "from52H": -3.6,
-   "ext10W": 5.4,
+   "from52H": -3.1,
+   "ext10W": 5.8,
+   "salesOK": false,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
+   "sym": "4300",
+   "name": "Dar Al Arkan Real Estate D",
+   "sector": "Finance",
+   "sectorRank": 6,
+   "close": 19.8,
+   "yr": 23.8,
+   "m1_vs_tasi": 7.3,
+   "m3_vs_tasi": 12.5,
+   "above200": true,
+   "from52H": -7.5,
+   "ext10W": 4.1,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -63,14 +79,14 @@
    "sym": "8280",
    "name": "LIVA Insurance Company",
    "sector": "Finance",
-   "sectorRank": 7,
-   "close": 14.05,
-   "yr": 27.7,
-   "m1_vs_tasi": 14.8,
-   "m3_vs_tasi": 9.5,
+   "sectorRank": 6,
+   "close": 14.06,
+   "yr": 27.8,
+   "m1_vs_tasi": 14.5,
+   "m3_vs_tasi": 9.3,
    "above200": true,
    "from52H": -14.3,
-   "ext10W": 7.1,
+   "ext10W": 7.2,
    "salesOK": true,
    "epsOK": true,
    "gmOK": null
@@ -79,14 +95,14 @@
    "sym": "8313",
    "name": "Rasan Information Technolo",
    "sector": "Technology Services",
-   "sectorRank": 15,
-   "close": 147.2,
-   "yr": 23.5,
-   "m1_vs_tasi": 12.4,
-   "m3_vs_tasi": 11.3,
+   "sectorRank": 14,
+   "close": 147.6,
+   "yr": 23.8,
+   "m1_vs_tasi": 12.3,
+   "m3_vs_tasi": 11.2,
    "above200": true,
-   "from52H": -7.8,
-   "ext10W": 6.3,
+   "from52H": -7.5,
+   "ext10W": 6.5,
    "salesOK": true,
    "epsOK": true,
    "gmOK": true
@@ -95,14 +111,14 @@
    "sym": "7200",
    "name": "Al Moammar Information Sys",
    "sector": "Technology Services",
-   "sectorRank": 15,
-   "close": 280.4,
-   "yr": 83.7,
-   "m1_vs_tasi": 13.8,
-   "m3_vs_tasi": 5.1,
+   "sectorRank": 14,
+   "close": 285,
+   "yr": 86.8,
+   "m1_vs_tasi": 15.3,
+   "m3_vs_tasi": 6.3,
    "above200": true,
-   "from52H": -17.0,
-   "ext10W": 4.3,
+   "from52H": -15.7,
+   "ext10W": 5.8,
    "salesOK": true,
    "epsOK": false,
    "gmOK": true
@@ -110,55 +126,23 @@
  ],
  "pullbacks_above50_below20": [
   {
-   "sym": "4300",
-   "name": "Dar Al Arkan Real Estate D",
-   "sector": "Finance",
-   "sectorRank": 7,
-   "close": 19.68,
-   "yr": 23,
-   "m1_vs_tasi": 7.0,
-   "m3_vs_tasi": 12.2,
-   "above200": true,
-   "from52H": -8.0,
-   "ext10W": 3.5,
-   "salesOK": false,
-   "epsOK": false,
-   "gmOK": true
-  },
-  {
    "sym": "2110",
    "name": "Saudi Cable Co.",
    "sector": "Producer Manufacturing",
-   "sectorRank": 13,
-   "close": 193.7,
-   "yr": 44.2,
-   "m1_vs_tasi": 3.1,
-   "m3_vs_tasi": 13.8,
+   "sectorRank": 11,
+   "close": 192.5,
+   "yr": 43.3,
+   "m1_vs_tasi": 2.1,
+   "m3_vs_tasi": 12.8,
    "above200": true,
-   "from52H": -12.8,
-   "ext10W": 5.7,
+   "from52H": -13.4,
+   "ext10W": 5.1,
    "salesOK": false,
    "epsOK": false,
    "gmOK": false
-  },
-  {
-   "sym": "1325",
-   "name": "Watani Iron Steel Co",
-   "sector": "Non-Energy Minerals",
-   "sectorRank": 14,
-   "close": 2.93,
-   "yr": 73.4,
-   "m1_vs_tasi": 12.3,
-   "m3_vs_tasi": 64.2,
-   "above200": true,
-   "from52H": -24.5,
-   "ext10W": 1.6,
-   "salesOK": true,
-   "epsOK": null,
-   "gmOK": true
   }
  ],
- "breadth_above50": 60,
- "breadth_above200": 30,
+ "breadth_above50": 63,
+ "breadth_above200": 31,
  "universe": 271
 }
