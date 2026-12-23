@@ -5,3 +5,4 @@
 {"at": "2026-12-23T12:20:58Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors run 51330840068, daily_data run 51330843882"}
 {"at": "2026-12-23T12:23:39Z", "task": "dispatcher", "branch": "B", "step": "B2 runs", "ok": true, "detail": "51330840068 completed/success; 51330843882 completed/success"}
 {"at": "2026-12-23T12:24:00Z", "task": "dispatcher", "branch": "B", "step": "B2 check_fresh", "ok": true, "detail": "fresh after dispatch: all 8 checks ok, session 2026-12-23"}
+{"at": "2026-12-23T13:22:08Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch-intraday_us_loop", "ok": true, "detail": "no run in progress today; dispatched at 13:20:56Z; run 51342443394 in_progress"}
