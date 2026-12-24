@@ -1,92 +1,126 @@
 {
- "when": "2026-12-24T12:22:28",
+ "when": "2026-12-24T12:33:36",
  "tasi": {
-  "close": 9830.99,
-  "PerfW": 0.7410845945195371,
-  "Perf1M": -1.6350156087408936,
-  "Perf3M": -8.056282967341287,
-  "PerfY": -7.264259867862521,
-  "SMA20": 10029.218,
-  "SMA50": 10022.1874,
-  "SMA200": 10708.0503,
-  "SMA10W": 10015.350999999999,
-  "SMA30W": 10537.007000000001
+  "close": 9829.78,
+  "PerfW": 0.7286853638866831,
+  "Perf1M": -1.647122388537571,
+  "Perf3M": -8.067599416407907,
+  "PerfY": -7.2756737992732745,
+  "SMA20": 10029.1575,
+  "SMA50": 10022.1632,
+  "SMA200": 10708.04425,
+  "SMA10W": 10015.23,
+  "SMA30W": 10536.966666666667
  },
  "steps": {
   "main": 271,
   "F2_yr20": 17,
   "F3_w30": 10,
   "F4_sma50": 8,
-  "F5_sma20": 4,
-  "F6_rs": 4
+  "F5_sma20": 2,
+  "F6_rs": 2
  },
  "topSectors": [
   [
-   "Consumer Non-Durables",
-   2.3622047244094304
-  ],
-  [
    "Communications",
    1.9541206457094282
+  ],
+  [
+   "Energy Minerals",
+   1.5455950540958352
+  ],
+  [
+   "Consumer Non-Durables",
+   1.5142337976983644
   ],
   [
    "Distribution Services",
    1.4492753623188352
   ],
   [
-   "Energy Minerals",
-   1.3137557959814523
-  ],
-  [
-   "Technology Services",
-   0.9489051094890594
+   "Finance",
+   0.7042253521126861
   ]
  ],
  "watchlist": [
   {
-   "sym": "8313",
-   "name": "Rasan Information Technolo",
-   "sector": "Technology Services",
-   "sectorRank": 5,
-   "close": 146.9,
-   "yr": 21.7,
-   "m1_vs_tasi": 14.6,
-   "m3_vs_tasi": 10.8,
-   "above200": true,
-   "from52H": -8.0,
-   "ext10W": 6.1,
-   "salesOK": true,
-   "epsOK": true,
-   "gmOK": true
-  },
-  {
    "sym": "8280",
    "name": "LIVA Insurance Company",
    "sector": "Finance",
-   "sectorRank": 6,
-   "close": 14.12,
-   "yr": 28.4,
-   "m1_vs_tasi": 11.4,
-   "m3_vs_tasi": 9.8,
+   "sectorRank": 5,
+   "close": 14.2,
+   "yr": 29.1,
+   "m1_vs_tasi": 12.1,
+   "m3_vs_tasi": 10.4,
    "above200": true,
-   "from52H": -13.9,
-   "ext10W": 7.6,
+   "from52H": -13.4,
+   "ext10W": 8.2,
    "salesOK": true,
    "epsOK": true,
    "gmOK": null
   },
   {
+   "sym": "8313",
+   "name": "Rasan Information Technolo",
+   "sector": "Technology Services",
+   "sectorRank": 7,
+   "close": 147.2,
+   "yr": 22.0,
+   "m1_vs_tasi": 14.9,
+   "m3_vs_tasi": 11.0,
+   "above200": true,
+   "from52H": -7.8,
+   "ext10W": 6.3,
+   "salesOK": true,
+   "epsOK": true,
+   "gmOK": true
+  }
+ ],
+ "pullbacks_above50_below20": [
+  {
+   "sym": "4300",
+   "name": "Dar Al Arkan Real Estate D",
+   "sector": "Finance",
+   "sectorRank": 5,
+   "close": 19.62,
+   "yr": 22.2,
+   "m1_vs_tasi": 6.6,
+   "m3_vs_tasi": 11.6,
+   "above200": true,
+   "from52H": -8.3,
+   "ext10W": 3.2,
+   "salesOK": false,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
+   "sym": "7200",
+   "name": "Al Moammar Information Sys",
+   "sector": "Technology Services",
+   "sectorRank": 7,
+   "close": 275,
+   "yr": 66.2,
+   "m1_vs_tasi": 6.6,
+   "m3_vs_tasi": 3.0,
+   "above200": true,
+   "from52H": -18.6,
+   "ext10W": 2.5,
+   "salesOK": true,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
    "sym": "2083",
    "name": "Power and Water Utility Co",
    "sector": "Utilities",
-   "sectorRank": 7,
-   "close": 48.24,
-   "yr": 28.7,
-   "m1_vs_tasi": 10.4,
-   "m3_vs_tasi": 20.5,
+   "sectorRank": 8,
+   "close": 48.08,
+   "yr": 28.3,
+   "m1_vs_tasi": 10.0,
+   "m3_vs_tasi": 20.1,
    "above200": true,
-   "from52H": -3.1,
-   "ext10W": 5.8,
+   "from52H": -3.5,
+   "ext10W": 5.5,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -95,70 +129,36 @@
    "sym": "1325",
    "name": "Watani Iron Steel Co",
    "sector": "Non-Energy Minerals",
-   "sectorRank": 12,
-   "close": 2.97,
-   "yr": 75.7,
-   "m1_vs_tasi": 5.8,
-   "m3_vs_tasi": 66.0,
+   "sectorRank": 11,
+   "close": 2.96,
+   "yr": 75.1,
+   "m1_vs_tasi": 5.5,
+   "m3_vs_tasi": 65.5,
    "above200": true,
-   "from52H": -23.5,
-   "ext10W": 2.9,
+   "from52H": -23.7,
+   "ext10W": 2.6,
    "salesOK": true,
    "epsOK": null,
-   "gmOK": true
-  }
- ],
- "pullbacks_above50_below20": [
-  {
-   "sym": "7200",
-   "name": "Al Moammar Information Sys",
-   "sector": "Technology Services",
-   "sectorRank": 5,
-   "close": 276.6,
-   "yr": 67.1,
-   "m1_vs_tasi": 7.2,
-   "m3_vs_tasi": 3.5,
-   "above200": true,
-   "from52H": -18.2,
-   "ext10W": 3.0,
-   "salesOK": true,
-   "epsOK": false,
-   "gmOK": true
-  },
-  {
-   "sym": "4300",
-   "name": "Dar Al Arkan Real Estate D",
-   "sector": "Finance",
-   "sectorRank": 6,
-   "close": 19.76,
-   "yr": 23.1,
-   "m1_vs_tasi": 7.3,
-   "m3_vs_tasi": 12.3,
-   "above200": true,
-   "from52H": -7.7,
-   "ext10W": 3.9,
-   "salesOK": false,
-   "epsOK": false,
    "gmOK": true
   },
   {
    "sym": "6015",
    "name": "Americana Restaurants Inte",
    "sector": "Consumer Services",
-   "sectorRank": 15,
-   "close": 2.64,
-   "yr": 56.2,
-   "m1_vs_tasi": 0.5,
-   "m3_vs_tasi": 16.7,
+   "sectorRank": 16,
+   "close": 2.65,
+   "yr": 56.8,
+   "m1_vs_tasi": 0.9,
+   "m3_vs_tasi": 17.1,
    "above200": true,
-   "from52H": -4.0,
-   "ext10W": 1.1,
+   "from52H": -3.6,
+   "ext10W": 1.5,
    "salesOK": false,
    "epsOK": true,
    "gmOK": true
   }
  ],
- "breadth_above50": 65,
- "breadth_above200": 34,
+ "breadth_above50": 64,
+ "breadth_above200": 36,
  "universe": 271
 }
