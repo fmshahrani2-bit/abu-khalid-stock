@@ -1,3 +1,9 @@
 {"at": "2026-12-24T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A1 sync laptop card", "ok": true, "detail": "skipped: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-23 (cloud)"}
 {"at": "2026-12-24T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run today before dispatch; run 51525719489 in_progress (workflow_dispatch)"}
 {"at": "2026-12-24T07:01:55Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": {"rows": 128, "needs_eye": 44, "eye_changes": 6, "eye_shape_changes": 5, "laptop_card_present": false, "suppressed_entries": 0, "duplicate_alert_keys": 0, "note": "intraday_us_loop manual run cancelled after ~6h; scan gap 22:00-22:45 Riyadh"}}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_1", "ok": false, "detail": "stale: TASI and all symbols at 2026-12-23, run/filter before close"}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "dispatch_sa_sectors", "ok": true, "detail": "run 51583823820 completed success"}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "dispatch_daily_data_1", "ok": true, "detail": "run 51583827340 completed success"}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_2", "ok": false, "detail": "bars vs summary: TASI close 9829.78≠9830.99"}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "dispatch_daily_data_2", "ok": true, "detail": "run 51585774776 completed success"}
+{"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_3", "ok": true, "detail": "fresh after 2nd daily_data run"}
