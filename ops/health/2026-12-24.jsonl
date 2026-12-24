@@ -9,3 +9,4 @@
 {"at": "2026-12-24T12:34:23Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_3", "ok": true, "detail": "fresh after 2nd daily_data run"}
 {"at": "2026-12-24T13:20:55Z", "task": "dispatcher", "branch": "C", "step": "check_existing", "ok": true, "detail": "no intraday_us_loop run in progress today"}
 {"at": "2026-12-24T13:21:27Z", "task": "dispatcher", "branch": "C", "step": "dispatch_intraday_us_loop", "ok": true, "detail": "run 51593599787 in_progress"}
+{"at": "2026-12-24T13:52:00Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "فحص الحداثة ناجح؛ مهمة اللابتوب معلّقة (غياب الجهاز) ولم تعمل اليوم؛ بطاقة سحابية 11 صفاً (2 مرشح، 9 احتياط)؛ اللوحة datasets/card نسخة 41؛ sa/card.json كُتب (cloud)؛ لا سهم جاهز"}
