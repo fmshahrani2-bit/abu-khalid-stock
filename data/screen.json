@@ -1,57 +1,89 @@
 {
- "when": "2026-12-23T19:16:56",
+ "when": "2026-12-24T12:22:28",
  "tasi": {
-  "close": 9838.7,
-  "PerfW": -0.5065331552191941,
-  "Perf1M": -1.3237799991775872,
-  "Perf3M": -7.984175676181202,
-  "PerfY": -6.68645731574305,
-  "SMA20": 10033.850999999999,
-  "SMA50": 10027.6984,
-  "SMA200": 10712.358799999998,
-  "SMA10W": 10016.122,
-  "SMA30W": 10537.264
+  "close": 9830.99,
+  "PerfW": 0.7410845945195371,
+  "Perf1M": -1.6350156087408936,
+  "Perf3M": -8.056282967341287,
+  "PerfY": -7.264259867862521,
+  "SMA20": 10029.218,
+  "SMA50": 10022.1874,
+  "SMA200": 10708.0503,
+  "SMA10W": 10015.350999999999,
+  "SMA30W": 10537.007000000001
  },
  "steps": {
   "main": 271,
-  "F2_yr20": 19,
-  "F3_w30": 11,
+  "F2_yr20": 17,
+  "F3_w30": 10,
   "F4_sma50": 8,
-  "F5_sma20": 5,
-  "F6_rs": 5
+  "F5_sma20": 4,
+  "F6_rs": 4
  },
  "topSectors": [
   [
-   "Communications",
-   2.787456445993034
+   "Consumer Non-Durables",
+   2.3622047244094304
   ],
   [
-   "Utilities",
-   1.3470173187941044
+   "Communications",
+   1.9541206457094282
+  ],
+  [
+   "Distribution Services",
+   1.4492753623188352
   ],
   [
    "Energy Minerals",
-   0.9984639016897142
+   1.3137557959814523
   ],
   [
-   "Health Technology",
-   0.8326394671107411
-  ],
-  [
-   "Consumer Non-Durables",
-   -0.23201856148491384
+   "Technology Services",
+   0.9489051094890594
   ]
  ],
  "watchlist": [
   {
+   "sym": "8313",
+   "name": "Rasan Information Technolo",
+   "sector": "Technology Services",
+   "sectorRank": 5,
+   "close": 146.9,
+   "yr": 21.7,
+   "m1_vs_tasi": 14.6,
+   "m3_vs_tasi": 10.8,
+   "above200": true,
+   "from52H": -8.0,
+   "ext10W": 6.1,
+   "salesOK": true,
+   "epsOK": true,
+   "gmOK": true
+  },
+  {
+   "sym": "8280",
+   "name": "LIVA Insurance Company",
+   "sector": "Finance",
+   "sectorRank": 6,
+   "close": 14.12,
+   "yr": 28.4,
+   "m1_vs_tasi": 11.4,
+   "m3_vs_tasi": 9.8,
+   "above200": true,
+   "from52H": -13.9,
+   "ext10W": 7.6,
+   "salesOK": true,
+   "epsOK": true,
+   "gmOK": null
+  },
+  {
    "sym": "2083",
    "name": "Power and Water Utility Co",
    "sector": "Utilities",
-   "sectorRank": 2,
+   "sectorRank": 7,
    "close": 48.24,
-   "yr": 30.0,
-   "m1_vs_tasi": 11.8,
-   "m3_vs_tasi": 20.4,
+   "yr": 28.7,
+   "m1_vs_tasi": 10.4,
+   "m3_vs_tasi": 20.5,
    "above200": true,
    "from52H": -3.1,
    "ext10W": 5.8,
@@ -60,89 +92,73 @@
    "gmOK": true
   },
   {
-   "sym": "4300",
-   "name": "Dar Al Arkan Real Estate D",
-   "sector": "Finance",
-   "sectorRank": 6,
-   "close": 19.8,
-   "yr": 23.8,
-   "m1_vs_tasi": 7.3,
-   "m3_vs_tasi": 12.5,
+   "sym": "1325",
+   "name": "Watani Iron Steel Co",
+   "sector": "Non-Energy Minerals",
+   "sectorRank": 12,
+   "close": 2.97,
+   "yr": 75.7,
+   "m1_vs_tasi": 5.8,
+   "m3_vs_tasi": 66.0,
    "above200": true,
-   "from52H": -7.5,
-   "ext10W": 4.1,
-   "salesOK": false,
-   "epsOK": false,
-   "gmOK": true
-  },
-  {
-   "sym": "8280",
-   "name": "LIVA Insurance Company",
-   "sector": "Finance",
-   "sectorRank": 6,
-   "close": 14.06,
-   "yr": 27.8,
-   "m1_vs_tasi": 14.5,
-   "m3_vs_tasi": 9.3,
-   "above200": true,
-   "from52H": -14.3,
-   "ext10W": 7.2,
+   "from52H": -23.5,
+   "ext10W": 2.9,
    "salesOK": true,
-   "epsOK": true,
-   "gmOK": null
-  },
-  {
-   "sym": "8313",
-   "name": "Rasan Information Technolo",
-   "sector": "Technology Services",
-   "sectorRank": 14,
-   "close": 147.6,
-   "yr": 23.8,
-   "m1_vs_tasi": 12.3,
-   "m3_vs_tasi": 11.2,
-   "above200": true,
-   "from52H": -7.5,
-   "ext10W": 6.5,
-   "salesOK": true,
-   "epsOK": true,
-   "gmOK": true
-  },
-  {
-   "sym": "7200",
-   "name": "Al Moammar Information Sys",
-   "sector": "Technology Services",
-   "sectorRank": 14,
-   "close": 285,
-   "yr": 86.8,
-   "m1_vs_tasi": 15.3,
-   "m3_vs_tasi": 6.3,
-   "above200": true,
-   "from52H": -15.7,
-   "ext10W": 5.8,
-   "salesOK": true,
-   "epsOK": false,
+   "epsOK": null,
    "gmOK": true
   }
  ],
  "pullbacks_above50_below20": [
   {
-   "sym": "2110",
-   "name": "Saudi Cable Co.",
-   "sector": "Producer Manufacturing",
-   "sectorRank": 11,
-   "close": 192.5,
-   "yr": 43.3,
-   "m1_vs_tasi": 2.1,
-   "m3_vs_tasi": 12.8,
+   "sym": "7200",
+   "name": "Al Moammar Information Sys",
+   "sector": "Technology Services",
+   "sectorRank": 5,
+   "close": 276.6,
+   "yr": 67.1,
+   "m1_vs_tasi": 7.2,
+   "m3_vs_tasi": 3.5,
    "above200": true,
-   "from52H": -13.4,
-   "ext10W": 5.1,
+   "from52H": -18.2,
+   "ext10W": 3.0,
+   "salesOK": true,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
+   "sym": "4300",
+   "name": "Dar Al Arkan Real Estate D",
+   "sector": "Finance",
+   "sectorRank": 6,
+   "close": 19.76,
+   "yr": 23.1,
+   "m1_vs_tasi": 7.3,
+   "m3_vs_tasi": 12.3,
+   "above200": true,
+   "from52H": -7.7,
+   "ext10W": 3.9,
    "salesOK": false,
    "epsOK": false,
-   "gmOK": false
+   "gmOK": true
+  },
+  {
+   "sym": "6015",
+   "name": "Americana Restaurants Inte",
+   "sector": "Consumer Services",
+   "sectorRank": 15,
+   "close": 2.64,
+   "yr": 56.2,
+   "m1_vs_tasi": 0.5,
+   "m3_vs_tasi": 16.7,
+   "above200": true,
+   "from52H": -4.0,
+   "ext10W": 1.1,
+   "salesOK": false,
+   "epsOK": true,
+   "gmOK": true
   }
  ],
- "breadth_above50": 63,
- "breadth_above200": 31,
+ "breadth_above50": 65,
+ "breadth_above200": 34,
  "universe": 271
 }
