@@ -1,0 +1,31 @@
+{
+ "sent": {
+  "SPX|above50": "17:30",
+  "XERS|badlevel": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-24",
+   "fresh": false,
+   "last_session": "2026-12-24"
+  }
+ },
+ "issue": 29,
+ "delivery": [
+  {
+   "at": "2026-12-25T14:32:13Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8068783347"
+  },
+  {
+   "at": "2026-12-25T14:32:13Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 131"
+  }
+ ]
+}
