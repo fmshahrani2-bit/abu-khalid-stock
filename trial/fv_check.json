@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-24",
- "card_date": "2026-12-23",
- "card_session": "2026-12-22",
- "latest_us_session": "2026-12-23",
- "filled": 129,
- "total": 131,
- "spx_fv_best_sector": "Communication Services +8.86%",
- "spx_fv_best_industry": "Computer Hardware +15.33%",
- "ok": false,
- "reason": "Stale: no project card for the Wed 2026-12-23 US session (newest is us_card_2026-12-23 = Tue 12-22 close); the device task did not write today's card. FINVIZ fields in the stale card: 129 of 131. us/card.json already at 2026-12-23, sync skipped. No open trial items; SPX 7378.44 below SMA50 7411.45 on 2026-12-23, rule 1 blocks new items. Cloud test card cards_us/2026-12-24.json exists but is not the governing card.",
+ "last_check": "2026-12-25",
+ "card_date": "2026-12-24",
+ "card_session": "2026-12-24",
+ "latest_us_session": "2026-12-24",
+ "filled": 123,
+ "total": 125,
+ "spx_fv_best_sector": "Energy +5.87%",
+ "spx_fv_best_industry": "Coking Coal +11.35%",
+ "ok": true,
+ "reason": "Card us_card_2026-12-24 covers the Thu 2026-12-24 session (latest; 12-25 holiday). FINVIZ fields 123 of 125 (IBB, VAL null). us/card.json synced to 2026-12-24. No row with status 'تحقق شرط الدخول'; no open trial items.",
  "reported_ok_once": true
 }
