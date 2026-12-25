@@ -1,1 +1,2 @@
 {"at": "2026-12-25T07:02:01Z", "task": "us-cloud-card-test", "mode": "compare", "ok": true, "detail": {"rows": 125, "needs_eye": 43, "eye_changes": 7, "laptop_card_present": true, "laptop_card_doc": "claude/out/us_card_2026-12-24.json (session 2026-12-24)", "suppressed_entries": 1, "duplicate_alert_keys": 0, "verdict": "فرق جوهري", "entry_diff": ["WAT"]}}
+{"at": "2026-12-25T13:21:17Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch intraday_us_loop", "ok": true, "detail": "no run today before; dispatched; run 51791487433 in_progress"}
