@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-25",
+ "last_check": "2026-12-26",
  "card_date": "2026-12-24",
  "card_session": "2026-12-24",
  "latest_us_session": "2026-12-24",
@@ -8,6 +8,6 @@
  "spx_fv_best_sector": "Energy +5.87%",
  "spx_fv_best_industry": "Coking Coal +11.35%",
  "ok": true,
- "reason": "Card us_card_2026-12-24 covers the Thu 2026-12-24 session (latest; 12-25 holiday). FINVIZ fields 123 of 125 (IBB, VAL null). us/card.json synced to 2026-12-24. No row with status 'تحقق شرط الدخول'; no open trial items.",
+ "reason": "Sat 2026-12-26: card us_card_2026-12-24 still covers the latest US session (Thu 2026-12-24; Fri 12-25 holiday). FINVIZ fields 123 of 125 (IBB, VAL null); SPX best sector/industry filled. us/card.json already at 2026-12-24 (laptop), sync not needed. No row 'تحقق شرط الدخول'; no open trial items.",
  "reported_ok_once": true
 }
