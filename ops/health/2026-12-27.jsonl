@@ -1,2 +1,6 @@
 {"at": "2026-12-27T06:21:18Z", "task": "dispatcher", "branch": "A", "step": "A1_sync_card", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-24 (cloud)"}
 {"at": "2026-12-27T06:21:18Z", "task": "dispatcher", "branch": "A", "step": "A2_dispatch_intraday_loop", "ok": true, "detail": "dispatched; run 52068161579 in_progress"}
+{"at": "2026-12-27T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "not fresh: data dated 2026-12-24 (symbols, TASI bars, filter, run before close)"}
+{"at": "2026-12-27T12:20:53Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "dispatched sa_sectors.yml and daily_data.yml"}
+{"at": "2026-12-27T12:23:08Z", "task": "dispatcher", "branch": "B", "step": "B2 runs", "ok": true, "detail": "sa_sectors 52107674447 completed success; daily_data 52107682908 completed success"}
+{"at": "2026-12-27T12:23:30Z", "task": "dispatcher", "branch": "B", "step": "B2 check_fresh", "ok": true, "detail": "fresh after dispatch (all checks pass)"}
