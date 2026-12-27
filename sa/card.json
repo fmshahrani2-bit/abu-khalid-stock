@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "source": "cards/2026-12-24.json",
+ "date": "2026-12-27",
+ "source": "cards/2026-12-27.json",
  "source_kind": "cloud",
  "rows": [
   {
@@ -9,6 +9,14 @@
    "group": "مرشح",
    "trigger": 150.2,
    "stop": 138.5,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "8250",
+   "name": "جي آي جي",
+   "group": "مرشح",
+   "trigger": 32.28,
+   "stop": 27.78,
    "status": "تحت المراقبة"
   },
   {

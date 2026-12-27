@@ -4,3 +4,4 @@
 {"at": "2026-12-27T12:20:53Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "dispatched sa_sectors.yml and daily_data.yml"}
 {"at": "2026-12-27T12:23:08Z", "task": "dispatcher", "branch": "B", "step": "B2 runs", "ok": true, "detail": "sa_sectors 52107674447 completed success; daily_data 52107682908 completed success"}
 {"at": "2026-12-27T12:23:30Z", "task": "dispatcher", "branch": "B", "step": "B2 check_fresh", "ok": true, "detail": "fresh after dispatch (all checks pass)"}
+{"at": "2026-12-27T13:50:12Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "fresh 8/8; laptop task device_absent (last 2026-12-24); card 11 stocks (3 مرشح, 8 احتياط), added 8250; dashboard datasets/card v43; sa/card.json written (cloud); no ready stock"}
