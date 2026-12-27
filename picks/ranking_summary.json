@@ -1,1 +1,56 @@
-{"date": "2026-12-24", "note": "مهمة مجدولة؛ FINVIZ: صفحات المجموعات لم تُفتح من هنا (الإذن لم يُجب)، فالقطاع والصناعة من بطاقة الجهاز 12-23 (us/card.json)؛ الأمريكي إغلاق 12-23؛ السعودي إغلاق 12-23", "data": {"us_close": "2026-12-23", "sa_close": "2026-12-23", "computed": "2026-12-24 02:03 UTC"}, "sa": {"passing": [], "partial": ["6015"]}, "us": {"passing": ["ANET", "LSCC", "NET", "RBRK", "PANW", "NTSK", "CRWD", "FRO", "BTSG", "FROG", "NAVN", "LIFE", "RCEL", "XMTR", "FIGS", "SHOP", "PLTR", "U"], "partial": ["CDNA", "CBLL", "ETON", "KNSA", "KRYS", "LFST", "MIRM", "MRNA", "PAYS", "RYTM", "CVLT", "FTNT", "GTLB", "IBM", "MMED", "OKTA", "SAIL", "TENB", "TLN", "ZS"]}}
+{
+ "date": "2026-12-27",
+ "note": "مهمة مجدولة؛ FINVIZ: صفحات المجموعات لم تُفتح من هنا (الإذن لم يُجب)، فالقطاع والصناعة من بطاقة الجهاز 12-24 (us/card.json)؛ الأمريكي إغلاق 12-24؛ السعودي إغلاق 12-24 (جلسة 12-27 ليست في ملف الترتيب)",
+ "data": {
+  "us_close": "2026-12-24",
+  "sa_close": "2026-12-24",
+  "computed": "2026-12-26 01:49 UTC"
+ },
+ "sa": {
+  "passing": [],
+  "partial": [
+   "6015"
+  ]
+ },
+ "us": {
+  "passing": [
+   "FROG",
+   "NAVN",
+   "FRO",
+   "RBRK",
+   "NET",
+   "PANW",
+   "NTSK",
+   "CRWD",
+   "LIFE",
+   "RCEL",
+   "BTSG",
+   "XMTR",
+   "ANET",
+   "FIGS",
+   "LSCC",
+   "PLTR",
+   "SHOP",
+   "META",
+   "U"
+  ],
+  "partial": [
+   "CBLL",
+   "CDNA",
+   "CVLT",
+   "FTNT",
+   "GTLB",
+   "IBM",
+   "LFST",
+   "MMED",
+   "MRNA",
+   "OKTA",
+   "PAYS",
+   "RYTM",
+   "SAIL",
+   "TENB",
+   "TLN",
+   "ZS"
+  ]
+ }
+}
