@@ -7,3 +7,4 @@
 {"at": "2026-12-28T13:21:17Z", "task": "dispatcher", "branch": "C", "step": "dispatch_intraday_us_loop", "ok": true, "detail": "run 52303647193 in_progress"}
 {"at": "2026-12-28T13:49:45Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "laptop task on hold (device_absent), last ran 2026-12-24; check_fresh ok; card 8 stocks 0 مرشح 8 احتياط; dashboard datasets/card v44; sa/card.json not written: sync_card refused card with no candidate rows (intraday falls back to cards/2026-12-28.json); removed 8250 2110 7211; 8313 8280 to احتياط"}
 {"at": "2026-12-28T18:46:17Z", "task": "cloud-card", "pass": "21", "mode": "none", "ok": true, "detail": "cards/2026-12-28.json exists (backup at 16 pass); laptop card claude/out/daily_card_2026-12-28.json still absent (laptop task on hold); no card work; health workflow dispatched next"}
+{"at": "2026-12-28T18:46:40Z", "task": "health-report", "ok": true, "detail": "telegram HTTP 200 message_id 140"}
