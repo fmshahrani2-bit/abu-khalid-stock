@@ -1,29 +1,29 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "note": "ترشيح للمتابعة على نمط اختيارات أبو خالد [استنتاج غير مؤكد]؛ ليس توصية ولا نقطة دخول",
  "markets": {
   "sa": {
    "index": {
-    "close": 9829.78,
+    "close": 9765,
     "above50": false
    },
    "sectors_week": {
-    "Commercial Services": 11.27,
-    "Distribution Services": 9.55,
-    "Process Industries": 4.71,
-    "Producer Manufacturing": 2.74,
-    "Utilities": 2.6,
-    "Finance": 2.22
+    "Distribution Services": 21.36,
+    "Commercial Services": 12.75,
+    "Process Industries": 4.27,
+    "Finance": 2.62,
+    "Consumer Durables": 2.26,
+    "Energy Minerals": 2.11
    },
-   "passed": 8,
+   "passed": 9,
    "top": [
     {
      "sym": "1325",
      "name": "Watani Iron Steel Co",
      "sector": "Non-Energy Minerals",
      "close": 2.96,
-     "rs1m": 5.5,
-     "rs3m": 65.5,
+     "rs1m": 12.0,
+     "rs3m": 65.1,
      "from52h": -23.7,
      "kiss": true,
      "salesG": 5.6,
@@ -32,7 +32,7 @@
      "fin": "مالية متوسطة",
      "next_results": null,
      "fwd": {
-      "mcap": 530417996,
+      "mcap": 537683989,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -43,7 +43,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 50، أقوى من المؤشر (+6 شهر، +66 ثلاثة أشهر)",
+     "why": "قبلة متوسط 50، أقوى من المؤشر (+12 شهر، +65 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -53,7 +53,7 @@
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
       "gap_9_50": 1.8,
-      "ext_9": -0.3,
+      "ext_9": -0.1,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -69,10 +69,10 @@
      "sym": "8280",
      "name": "LIVA Insurance Company",
      "sector": "Finance",
-     "close": 14.2,
-     "rs1m": 12.1,
-     "rs3m": 10.4,
-     "from52h": -13.4,
+     "close": 14.1,
+     "rs1m": 14.2,
+     "rs3m": 13.2,
+     "from52h": -14.0,
      "kiss": true,
      "salesG": 60.8,
      "epsG": 56.5,
@@ -80,7 +80,7 @@
      "fin": "مالية تدعمه",
      "next_results": null,
      "fwd": {
-      "mcap": 562400017,
+      "mcap": 567999992,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -91,7 +91,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+12 شهر، +10 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+14 شهر، +13 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 2,
@@ -100,8 +100,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 9.2,
-      "ext_9": -0.1,
+      "gap_9_50": 8.1,
+      "ext_9": 0.0,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -117,10 +117,10 @@
      "sym": "7200",
      "name": "Al Moammar Information Systems Company",
      "sector": "Technology Services",
-     "close": 275,
-     "rs1m": 6.6,
+     "close": 274,
+     "rs1m": 7.4,
      "rs3m": 3.0,
-     "from52h": -18.6,
+     "from52h": -18.9,
      "kiss": true,
      "salesG": 72.1,
      "epsG": -13.6,
@@ -128,7 +128,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-03-30",
      "fwd": {
-      "mcap": 8550000000,
+      "mcap": 8250000000,
       "eps_fy_next": 3.1,
       "rev_fy_next": 1974000000,
       "rev_fwd_growth": -7.9,
@@ -148,56 +148,8 @@
        "ترتيب 9>21>50>200": true,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 4.9,
-      "ext_9": -2.8,
-      "by_eye": [
-       "زاوية المتوسطات",
-       "قيعان صاعدة والمؤشر يهبط",
-       "قاعه قبل قاع المؤشر",
-       "حجم الصعود > حجم النزول",
-       "هدوء التذبذب"
-      ],
-      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
-     },
-     "state": "قريب من متوسطاته"
-    },
-    {
-     "sym": "4300",
-     "name": "Dar Al Arkan Real Estate Development Co.",
-     "sector": "Finance",
-     "close": 19.62,
-     "rs1m": 6.6,
-     "rs3m": 11.6,
-     "from52h": -8.3,
-     "kiss": false,
-     "salesG": 19.7,
-     "epsG": 17.4,
-     "gm": 43.9,
-     "fin": "مالية تدعمه",
-     "next_results": "2027-03-24",
-     "fwd": {
-      "mcap": 21383999176,
-      "eps_fy_next": 1.0,
-      "rev_fy_next": 4687208720,
-      "rev_fwd_growth": 2.6,
-      "ni_ntm": null,
-      "fcf_ntm": null,
-      "pe_fwd": null,
-      "ev_ebitda_fwd": null,
-      "ps_fwd": null,
-      "debt_fy": null
-     },
-     "why": "أقوى من المؤشر (+7 شهر، +12 ثلاثة أشهر)",
-     "sector_strong": false,
-     "eye": {
-      "score": 2,
-      "of": 2,
-      "checks": {
-       "ترتيب 9>21>50>200": true,
-       "غير ممتد عن متوسط 9 (< 7%)": true
-      },
-      "gap_9_50": 4.5,
-      "ext_9": -1.0,
+      "gap_9_50": 4.6,
+      "ext_9": -2.6,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -213,10 +165,10 @@
      "sym": "6015",
      "name": "Americana Restaurants International PLC",
      "sector": "Consumer Services",
-     "close": 2.65,
-     "rs1m": 0.9,
-     "rs3m": 17.1,
-     "from52h": -3.6,
+     "close": 2.66,
+     "rs1m": 2.0,
+     "rs3m": 21.2,
+     "from52h": -3.3,
      "kiss": true,
      "salesG": 13.1,
      "epsG": 70.3,
@@ -224,18 +176,18 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-17",
      "fwd": {
-      "mcap": 22154155261,
+      "mcap": 22322627756,
       "eps_fy_next": 0.1,
-      "rev_fy_next": 10574949513.578485,
-      "rev_fwd_growth": 2.6,
-      "ni_ntm": 1201871457.0108552,
+      "rev_fy_next": 10582104149.59594,
+      "rev_fwd_growth": 2.7,
+      "ni_ntm": 1202684600.6389775,
       "fcf_ntm": null,
-      "pe_fwd": 18.7,
-      "ev_ebitda_fwd": 8.3,
-      "ps_fwd": 1.9,
-      "debt_fy": 2627427412.387785
+      "pe_fwd": 18.8,
+      "ev_ebitda_fwd": 8.4,
+      "ps_fwd": 2.0,
+      "debt_fy": 2629205036.6472464
      },
-     "why": "قبلة متوسط 50، أقوى من المؤشر (+1 شهر، +17 ثلاثة أشهر)",
+     "why": "قبلة متوسط 50، أقوى من المؤشر (+2 شهر، +21 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -244,8 +196,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 2.5,
-      "ext_9": -0.6,
+      "gap_9_50": 2.0,
+      "ext_9": 0.0,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -261,10 +213,10 @@
      "sym": "8313",
      "name": "Rasan Information Technology Co.",
      "sector": "Technology Services",
-     "close": 147.2,
-     "rs1m": 14.9,
-     "rs3m": 11.0,
-     "from52h": -7.8,
+     "close": 144,
+     "rs1m": 13.6,
+     "rs3m": 12.6,
+     "from52h": -9.8,
      "kiss": true,
      "salesG": 85.2,
      "epsG": 88.6,
@@ -272,7 +224,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-03",
      "fwd": {
-      "mcap": 11440034232,
+      "mcap": 11409030720,
       "eps_fy_next": 5.1,
       "rev_fy_next": 1090250120,
       "rev_fwd_growth": 5.6,
@@ -283,7 +235,7 @@
       "ps_fwd": null,
       "debt_fy": 21600
      },
-     "why": "قبلة متوسط 20، أقوى من المؤشر (+15 شهر، +11 ثلاثة أشهر)",
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+14 شهر، +13 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -292,8 +244,56 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 5.9,
-      "ext_9": 0.5,
+      "gap_9_50": 5.7,
+      "ext_9": -1.5,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "8250",
+     "name": "Gulf Insurance Group - GIG",
+     "sector": "Finance",
+     "close": 31.04,
+     "rs1m": 14.3,
+     "rs3m": 7.1,
+     "from52h": -10.7,
+     "kiss": true,
+     "salesG": 26.1,
+     "epsG": -5.4,
+     "gm": null,
+     "fin": "مالية ضعيفة: الاختيار بالسعر",
+     "next_results": "2027-03-02",
+     "fwd": {
+      "mcap": 1601250000,
+      "eps_fy_next": 2.0,
+      "rev_fy_next": 1678000000,
+      "rev_fwd_growth": -15.9,
+      "ni_ntm": null,
+      "fcf_ntm": null,
+      "pe_fwd": null,
+      "ev_ebitda_fwd": null,
+      "ps_fwd": null,
+      "debt_fy": null
+     },
+     "why": "قبلة متوسط 20، أقوى من المؤشر (+14 شهر، +7 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 1,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": false,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 3.7,
+      "ext_9": 4.5,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -309,10 +309,10 @@
      "sym": "2083",
      "name": "Power and Water Utility Company for Jubail and Yanbu (Marafiq)",
      "sector": "Utilities",
-     "close": 48.08,
-     "rs1m": 10.0,
-     "rs3m": 20.1,
-     "from52h": -3.5,
+     "close": 47.16,
+     "rs1m": 5.7,
+     "rs3m": 20.8,
+     "from52h": -5.3,
      "kiss": false,
      "salesG": 7.8,
      "epsG": 136.2,
@@ -320,7 +320,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-03",
      "fwd": {
-      "mcap": 12060000420,
+      "mcap": 12020000458,
       "eps_fy_next": 2.5,
       "rev_fy_next": 7588000000,
       "rev_fwd_growth": 3.2,
@@ -331,7 +331,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+10 شهر، +20 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+6 شهر، +21 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -340,8 +340,56 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": 5.9,
-      "ext_9": 0.2,
+      "gap_9_50": 5.6,
+      "ext_9": -1.6,
+      "by_eye": [
+       "زاوية المتوسطات",
+       "قيعان صاعدة والمؤشر يهبط",
+       "قاعه قبل قاع المؤشر",
+       "حجم الصعود > حجم النزول",
+       "هدوء التذبذب"
+      ],
+      "note": "نظرتان آليتان فقط (الترتيب، والامتداد عن متوسط 9 برقم المحاضر)؛ بقية نظرات العين (S80) بالنظر"
+     },
+     "state": "قريب من متوسطاته"
+    },
+    {
+     "sym": "4300",
+     "name": "Dar Al Arkan Real Estate Development Co.",
+     "sector": "Finance",
+     "close": 19.5,
+     "rs1m": 4.8,
+     "rs3m": 11.1,
+     "from52h": -8.9,
+     "kiss": false,
+     "salesG": 19.7,
+     "epsG": 17.4,
+     "gm": 43.9,
+     "fin": "مالية تدعمه",
+     "next_results": "2027-03-24",
+     "fwd": {
+      "mcap": 21189600906,
+      "eps_fy_next": 1.0,
+      "rev_fy_next": 4687208720,
+      "rev_fwd_growth": 2.6,
+      "ni_ntm": null,
+      "fcf_ntm": null,
+      "pe_fwd": null,
+      "ev_ebitda_fwd": null,
+      "ps_fwd": null,
+      "debt_fy": null
+     },
+     "why": "أقوى من المؤشر (+5 شهر، +11 ثلاثة أشهر)",
+     "sector_strong": false,
+     "eye": {
+      "score": 1,
+      "of": 2,
+      "checks": {
+       "ترتيب 9>21>50>200": false,
+       "غير ممتد عن متوسط 9 (< 7%)": true
+      },
+      "gap_9_50": 4.2,
+      "ext_9": -1.3,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -357,10 +405,10 @@
      "sym": "4310",
      "name": "Knowledge Economic City",
      "sector": "Finance",
-     "close": 19.58,
-     "rs1m": 2.6,
-     "rs3m": 6.5,
-     "from52h": -15.7,
+     "close": 19.32,
+     "rs1m": 2.5,
+     "rs3m": 5.0,
+     "from52h": -16.8,
      "kiss": false,
      "salesG": 20.3,
      "epsG": null,
@@ -368,7 +416,7 @@
      "fin": "مالية متوسطة",
      "next_results": null,
      "fwd": {
-      "mcap": 6619742840,
+      "mcap": 6643493735,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -379,7 +427,7 @@
       "ps_fwd": null,
       "debt_fy": null
      },
-     "why": "أقوى من المؤشر (+3 شهر، +6 ثلاثة أشهر)",
+     "why": "أقوى من المؤشر (+2 شهر، +5 ثلاثة أشهر)",
      "sector_strong": false,
      "eye": {
       "score": 1,
@@ -388,8 +436,8 @@
        "ترتيب 9>21>50>200": false,
        "غير ممتد عن متوسط 9 (< 7%)": true
       },
-      "gap_9_50": -0.9,
-      "ext_9": 0.8,
+      "gap_9_50": -0.6,
+      "ext_9": -0.5,
       "by_eye": [
        "زاوية المتوسطات",
        "قيعان صاعدة والمؤشر يهبط",
@@ -433,10 +481,10 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-03",
      "fwd": {
-      "mcap": 77708816000.6116,
+      "mcap": 77948838469.4652,
       "eps_fy_next": 8.9,
-      "rev_fy_next": 48488482638.1644,
-      "rev_fwd_growth": 9.8,
+      "rev_fy_next": 48558190060.013405,
+      "rev_fwd_growth": 9.9,
       "ni_ntm": 8364465731.999999,
       "fcf_ntm": 11397767118,
       "pe_fwd": 8.3,
@@ -481,7 +529,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-02",
      "fwd": {
-      "mcap": 98204622183,
+      "mcap": 98614199381,
       "eps_fy_next": 33.9,
       "rev_fy_next": 184145210702,
       "rev_fwd_growth": 8.1,
@@ -529,7 +577,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-01-28",
      "fwd": {
-      "mcap": 102431453444,
+      "mcap": 101937822610,
       "eps_fy_next": 57.4,
       "rev_fy_next": 165267825482,
       "rev_fwd_growth": 7.3,
@@ -577,7 +625,7 @@
      "fin": "مالية متوسطة",
      "next_results": null,
      "fwd": {
-      "mcap": 359586777,
+      "mcap": 364067605,
       "eps_fy_next": null,
       "rev_fy_next": null,
       "rev_fwd_growth": null,
@@ -625,14 +673,14 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-25",
      "fwd": {
-      "mcap": 1756650649,
+      "mcap": 1797170896,
       "eps_fy_next": 4.2,
       "rev_fy_next": 4721093681,
       "rev_fwd_growth": -0.1,
       "ni_ntm": 247628917,
       "fcf_ntm": 240000000,
       "pe_fwd": 6.9,
-      "ev_ebitda_fwd": 6.2,
+      "ev_ebitda_fwd": 6.3,
       "ps_fwd": 0.4,
       "debt_fy": 1362500000
      },
@@ -673,15 +721,15 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-11",
      "fwd": {
-      "mcap": 169339108,
+      "mcap": 172510252,
       "eps_fy_next": 1.0,
       "rev_fy_next": 43708000,
       "rev_fwd_growth": 2.3,
       "ni_ntm": 5787667,
       "fcf_ntm": 14269000,
       "pe_fwd": 11.0,
-      "ev_ebitda_fwd": 10.8,
-      "ps_fwd": 3.6,
+      "ev_ebitda_fwd": 11.0,
+      "ps_fwd": 3.7,
       "debt_fy": 11979000
      },
      "why": "قبلة متوسط 20، أقوى من المؤشر (+3 شهر، +94 ثلاثة أشهر)",
@@ -721,15 +769,15 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-04",
      "fwd": {
-      "mcap": 3777935653,
+      "mcap": 3821035999,
       "eps_fy_next": 0.4,
       "rev_fy_next": 780475898,
       "rev_fwd_growth": 4.2,
       "ni_ntm": 80780857,
       "fcf_ntm": 22750000,
       "pe_fwd": 55.1,
-      "ev_ebitda_fwd": 26.6,
-      "ps_fwd": 4.5,
+      "ev_ebitda_fwd": 27.0,
+      "ps_fwd": 4.6,
       "debt_fy": 0
      },
      "why": "قبلة متوسط 20، أقوى من المؤشر (+9 شهر، +87 ثلاثة أشهر)",
@@ -769,7 +817,7 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-25",
      "fwd": {
-      "mcap": 3216406334,
+      "mcap": 3224571090,
       "eps_fy_next": 0.8,
       "rev_fy_next": 345329387,
       "rev_fwd_growth": 6.5,
@@ -817,14 +865,14 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-18",
      "fwd": {
-      "mcap": 4066037933,
+      "mcap": 4050333617,
       "eps_fy_next": 1.2,
       "rev_fy_next": 875650507,
       "rev_fwd_growth": 3.9,
       "ni_ntm": 109162230,
       "fcf_ntm": 148915499.99999997,
       "pe_fwd": 38.1,
-      "ev_ebitda_fwd": 29.7,
+      "ev_ebitda_fwd": 29.6,
       "ps_fwd": 4.2,
       "debt_fy": 253000000
      },
@@ -865,14 +913,14 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-03-01",
      "fwd": {
-      "mcap": 2787551664,
+      "mcap": 2823638983,
       "eps_fy_next": 1.3,
       "rev_fy_next": 1376980580,
       "rev_fwd_growth": 2.9,
       "ni_ntm": 125532664,
       "fcf_ntm": 180477383,
       "pe_fwd": 24.6,
-      "ev_ebitda_fwd": 10.0,
+      "ev_ebitda_fwd": 10.2,
       "ps_fwd": 1.9,
       "debt_fy": 0
      },
@@ -913,15 +961,15 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-04",
      "fwd": {
-      "mcap": 4424280186,
+      "mcap": 4487049408,
       "eps_fy_next": 2.4,
       "rev_fy_next": 594166724,
       "rev_fwd_growth": -9.8,
       "ni_ntm": 121667641,
       "fcf_ntm": null,
       "pe_fwd": 36.6,
-      "ev_ebitda_fwd": 21.3,
-      "ps_fwd": 7.0,
+      "ev_ebitda_fwd": 21.7,
+      "ps_fwd": 7.1,
       "debt_fy": 81139000
      },
      "why": "قبلة متوسط 20، قرب قمة السنة، أقوى من المؤشر (+1 شهر، +51 ثلاثة أشهر)",
@@ -961,15 +1009,15 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-02-10",
      "fwd": {
-      "mcap": 1188828310,
+      "mcap": 1202578600,
       "eps_fy_next": 1.7,
       "rev_fy_next": 1563645743,
       "rev_fwd_growth": 9.8,
       "ni_ntm": 73970167,
       "fcf_ntm": 124024999.00000001,
       "pe_fwd": 12.2,
-      "ev_ebitda_fwd": 6.9,
-      "ps_fwd": 0.7,
+      "ev_ebitda_fwd": 7.0,
+      "ps_fwd": 0.8,
       "debt_fy": 70000000
      },
      "why": "قبلة متوسط 20، أقوى من المؤشر (+12 شهر، +49 ثلاثة أشهر)",
@@ -1009,7 +1057,7 @@
      "fin": "مالية ضعيفة: الاختيار بالسعر",
      "next_results": "2027-02-11",
      "fwd": {
-      "mcap": 4908434052,
+      "mcap": 4905134188,
       "eps_fy_next": 0.2,
       "rev_fy_next": 6957362077,
       "rev_fwd_growth": 6.4,
@@ -1057,14 +1105,14 @@
      "fin": "مالية تدعمه",
      "next_results": "2027-03-04",
      "fwd": {
-      "mcap": 2650092598,
+      "mcap": 2650749101,
       "eps_fy_next": 0.2,
       "rev_fy_next": 877811534,
       "rev_fwd_growth": 2.1,
       "ni_ntm": 27381999.999999996,
       "fcf_ntm": 117793500.00000001,
       "pe_fwd": 98.9,
-      "ev_ebitda_fwd": 18.7,
+      "ev_ebitda_fwd": 18.8,
       "ps_fwd": 2.8,
       "debt_fy": null
      },
@@ -1105,7 +1153,7 @@
      "fin": "مالية متوسطة",
      "next_results": "2027-02-10",
      "fwd": {
-      "mcap": 4184989518.9999995,
+      "mcap": 4181195606,
       "eps_fy_next": 0.0,
       "rev_fy_next": 5044246021,
       "rev_fwd_growth": 4.3,
