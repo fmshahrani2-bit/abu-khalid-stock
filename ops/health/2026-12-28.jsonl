@@ -3,3 +3,5 @@
 {"at": "2026-12-28T12:20:45Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "stale: session bars/symbols dated 2026-12-27, fetch and filter before close"}
 {"at": "2026-12-28T12:20:51Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors 52293772416 success; daily_data 52293775350 success"}
 {"at": "2026-12-28T12:23:18Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after pull (5ba3bc2)"}
+{"at": "2026-12-28T13:21:17Z", "task": "dispatcher", "branch": "C", "step": "check_existing", "ok": true, "detail": "no intraday_us_loop run in_progress today"}
+{"at": "2026-12-28T13:21:17Z", "task": "dispatcher", "branch": "C", "step": "dispatch_intraday_us_loop", "ok": true, "detail": "run 52303647193 in_progress"}
