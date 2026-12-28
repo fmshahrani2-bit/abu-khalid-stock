@@ -1,16 +1,16 @@
 {
- "when": "2026-12-28T12:22:42",
+ "when": "2026-12-28T22:56:47",
  "tasi": {
-  "close": 9725.67,
-  "PerfW": -2.3865227406169613,
-  "Perf1M": -1.9940444699729352,
-  "Perf3M": -8.121760275247293,
-  "PerfY": -7.612052448040701,
-  "SMA20": 9997.1345,
-  "SMA50": 10005.7088,
-  "SMA200": 10696.580049999999,
-  "SMA10W": 10018.211,
-  "SMA30W": 10494.807333333332
+  "close": 9749.17,
+  "PerfW": -2.150660664729593,
+  "Perf1M": -1.7572340543454632,
+  "Perf3M": -7.8997561733672494,
+  "PerfY": -7.3888167462873975,
+  "SMA20": 9998.3095,
+  "SMA50": 10006.1788,
+  "SMA200": 10696.697549999999,
+  "SMA10W": 10020.561,
+  "SMA30W": 10495.590666666665
  },
  "steps": {
   "main": 271,
@@ -23,11 +23,11 @@
  "topSectors": [
   [
    "Communications",
-   -0.2933985330073287
+   -0.22701475595915266
   ],
   [
    "Miscellaneous",
-   -0.4043126684636152
+   -0.539083557951483
   ],
   [
    "Transportation",
@@ -35,27 +35,43 @@
   ],
   [
    "Consumer Non-Durables",
-   -1.5817223198594155
+   -1.4059753954305811
   ],
   [
-   "Retail Trade",
-   -1.766004415011039
+   "Utilities",
+   -1.8987341772151942
   ]
  ],
  "watchlist": [],
  "pullbacks_above50_below20": [
   {
+   "sym": "2083",
+   "name": "Power and Water Utility Co",
+   "sector": "Utilities",
+   "sectorRank": 5,
+   "close": 47.72,
+   "yr": 28.7,
+   "m1_vs_tasi": 7.1,
+   "m3_vs_tasi": 23.4,
+   "above200": true,
+   "from52H": -4.2,
+   "ext10W": 3.0,
+   "salesOK": false,
+   "epsOK": false,
+   "gmOK": true
+  },
+  {
    "sym": "8280",
    "name": "LIVA Insurance Company",
    "sector": "Finance",
-   "sectorRank": 9,
-   "close": 13.66,
-   "yr": 28.1,
-   "m1_vs_tasi": 11.1,
-   "m3_vs_tasi": 11.2,
+   "sectorRank": 8,
+   "close": 13.63,
+   "yr": 27.9,
+   "m1_vs_tasi": 10.6,
+   "m3_vs_tasi": 10.8,
    "above200": true,
-   "from52H": -16.7,
-   "ext10W": 2.0,
+   "from52H": -16.9,
+   "ext10W": 1.8,
    "salesOK": true,
    "epsOK": true,
    "gmOK": null
@@ -64,30 +80,14 @@
    "sym": "4300",
    "name": "Dar Al Arkan Real Estate D",
    "sector": "Finance",
-   "sectorRank": 9,
-   "close": 19.51,
-   "yr": 23.4,
-   "m1_vs_tasi": 5.2,
-   "m3_vs_tasi": 10.3,
+   "sectorRank": 8,
+   "close": 19.58,
+   "yr": 23.8,
+   "m1_vs_tasi": 5.4,
+   "m3_vs_tasi": 10.4,
    "above200": true,
-   "from52H": -8.8,
-   "ext10W": 1.5,
-   "salesOK": false,
-   "epsOK": false,
-   "gmOK": true
-  },
-  {
-   "sym": "2083",
-   "name": "Power and Water Utility Co",
-   "sector": "Utilities",
-   "sectorRank": 10,
-   "close": 47.34,
-   "yr": 27.7,
-   "m1_vs_tasi": 6.5,
-   "m3_vs_tasi": 22.7,
-   "above200": true,
-   "from52H": -4.9,
-   "ext10W": 2.3,
+   "from52H": -8.5,
+   "ext10W": 1.8,
    "salesOK": false,
    "epsOK": false,
    "gmOK": true
@@ -99,8 +99,8 @@
    "sectorRank": 12,
    "close": 2.92,
    "yr": 74.9,
-   "m1_vs_tasi": 10.9,
-   "m3_vs_tasi": 66.0,
+   "m1_vs_tasi": 10.7,
+   "m3_vs_tasi": 65.7,
    "above200": true,
    "from52H": -24.7,
    "ext10W": -0.2,
@@ -109,33 +109,17 @@
    "gmOK": true
   },
   {
-   "sym": "6015",
-   "name": "Americana Restaurants Inte",
-   "sector": "Consumer Services",
-   "sectorRank": 16,
-   "close": 2.65,
-   "yr": 60.6,
-   "m1_vs_tasi": 2.0,
-   "m3_vs_tasi": 18.5,
-   "above200": true,
-   "from52H": -3.6,
-   "ext10W": 0.3,
-   "salesOK": false,
-   "epsOK": true,
-   "gmOK": true
-  },
-  {
    "sym": "8313",
    "name": "Rasan Information Technolo",
    "sector": "Technology Services",
-   "sectorRank": 18,
-   "close": 142.5,
-   "yr": 21.8,
-   "m1_vs_tasi": 12.8,
-   "m3_vs_tasi": 15.7,
+   "sectorRank": 16,
+   "close": 143.6,
+   "yr": 22.7,
+   "m1_vs_tasi": 13.4,
+   "m3_vs_tasi": 16.3,
    "above200": true,
-   "from52H": -10.7,
-   "ext10W": 1.5,
+   "from52H": -10.0,
+   "ext10W": 2.2,
    "salesOK": true,
    "epsOK": true,
    "gmOK": true
@@ -144,20 +128,36 @@
    "sym": "7200",
    "name": "Al Moammar Information Sys",
    "sector": "Technology Services",
-   "sectorRank": 18,
-   "close": 277,
-   "yr": 63.3,
-   "m1_vs_tasi": 8.9,
-   "m3_vs_tasi": 1.6,
+   "sectorRank": 16,
+   "close": 279,
+   "yr": 64.5,
+   "m1_vs_tasi": 9.5,
+   "m3_vs_tasi": 2.1,
    "above200": true,
-   "from52H": -18.0,
-   "ext10W": 2.5,
+   "from52H": -17.5,
+   "ext10W": 3.1,
    "salesOK": true,
    "epsOK": false,
    "gmOK": true
+  },
+  {
+   "sym": "6015",
+   "name": "Americana Restaurants Inte",
+   "sector": "Consumer Services",
+   "sectorRank": 17,
+   "close": 2.65,
+   "yr": 60.6,
+   "m1_vs_tasi": 1.8,
+   "m3_vs_tasi": 18.3,
+   "above200": true,
+   "from52H": -3.6,
+   "ext10W": 0.3,
+   "salesOK": false,
+   "epsOK": true,
+   "gmOK": true
   }
  ],
- "breadth_above50": 48,
- "breadth_above200": 29,
+ "breadth_above50": 51,
+ "breadth_above200": 30,
  "universe": 271
 }
