@@ -1,11 +1,11 @@
 {
- "computed": "2026-12-27 13:46 UTC",
+ "computed": "2026-12-28 13:47 UTC",
  "bars_last_date": {
-  "TVC:UKOIL": "2026-12-24",
-  "TVC:GOLD": "2026-12-23",
+  "TVC:UKOIL": "2026-12-27",
+  "TVC:GOLD": "2026-12-27",
   "SP:SPX": "2026-12-24",
-  "TADAWUL:TASI": "2026-12-27",
-  "TVC:VIX": "2026-12-24"
+  "TADAWUL:TASI": "2026-12-28",
+  "TVC:VIX": "2026-12-28"
  },
  "fund": {}
 }
