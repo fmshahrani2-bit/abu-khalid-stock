@@ -2,14 +2,16 @@
  "sent": {
   "SPX|above50": "17:30",
   "XERS|badlevel": "17:30",
-  "RRC|stop": "17:30"
+  "RRC|stop": "17:30",
+  "MIRM|stop": "18:45"
  },
  "runs": [
   "17:30",
   "17:45",
   "18:00",
   "18:15",
-  "18:30"
+  "18:30",
+  "18:45"
  ],
  "guard": {
   "card": {
@@ -40,6 +42,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 144"
+  },
+  {
+   "at": "2026-12-29T15:45:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8190986050"
+  },
+  {
+   "at": "2026-12-29T15:45:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 145"
   }
  ]
 }
