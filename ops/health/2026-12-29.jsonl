@@ -1,3 +1,7 @@
 {"at": "2026-12-29T06:21:16Z", "task": "dispatcher", "branch": "A", "step": "A1 late laptop levels", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-27 (cloud)"}
 {"at": "2026-12-29T06:21:16Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run today before; dispatched; run 52463572415 in_progress"}
 {"at": "2026-12-29T07:15:00Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 112+SPX; needs_eye 36+SPX; eye changes 4 shapes (WAT, ZETA, CPA = VCP; CASY = شيك أوت), WAT levels restored -> اقتراب; laptop card present: no (device task not fired, device_absent); suppressed entries 0; duplicate alert keys 0"}
+{"at": "2026-12-29T12:20:40Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_initial", "ok": false, "detail": "stale: symbols, TASI bars and filter still dated 2026-12-28"}
+{"at": "2026-12-29T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors.yml and daily_data.yml dispatched"}
+{"at": "2026-12-29T12:22:48Z", "task": "dispatcher", "branch": "B", "step": "runs_completed", "ok": true, "detail": "sa_sectors 52519364903 success; daily_data 52519367992 success"}
+{"at": "2026-12-29T12:22:48Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch of daily_data.yml"}
