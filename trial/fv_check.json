@@ -1,13 +1,13 @@
 {
- "last_check": "2026-12-26",
+ "last_check": "2026-12-29",
  "card_date": "2026-12-24",
  "card_session": "2026-12-24",
- "latest_us_session": "2026-12-24",
+ "latest_us_session": "2026-12-28",
  "filled": 123,
  "total": 125,
  "spx_fv_best_sector": "Energy +5.87%",
  "spx_fv_best_industry": "Coking Coal +11.35%",
- "ok": true,
- "reason": "Sat 2026-12-26: card us_card_2026-12-24 still covers the latest US session (Thu 2026-12-24; Fri 12-25 holiday). FINVIZ fields 123 of 125 (IBB, VAL null); SPX best sector/industry filled. us/card.json already at 2026-12-24 (laptop), sync not needed. No row 'تحقق شرط الدخول'; no open trial items.",
+ "ok": false,
+ "reason": "Tue 2026-12-29: no project card for the 2026-12-28 US session; newest claude/out/us_card_2026-12-24.json. Device task 'الأمريكي اليومي' suspended (device_absent) per compare_us/2026-12-29.md. FINVIZ fields in the 12-24 card 123 of 125. us/card.json already at 2026-12-24 (sync skipped). No open trial items; no new item possible without a card.",
  "reported_ok_once": true
 }
