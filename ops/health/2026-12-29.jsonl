@@ -8,3 +8,4 @@
 {"at": "2026-12-29T13:21:18Z", "task": "dispatcher", "branch": "C", "step": "C2 dispatch intraday_us_loop.yml", "ok": true, "detail": "no run in progress today; dispatched once; run 52529484240 in_progress"}
 {"at": "2026-12-29T13:52:00Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "laptop task on hold (device_absent), not fired today; fresh 8/8; card 1+10 rows (مرشح 3007, 4061 both البيانات غير كافية; no ready); dashboard datasets/card v46; sa/card.json written 2026-12-29 cloud; oil 87.91 هابط"}
 {"at": "2026-12-29T18:46:04Z", "task": "cloud-card", "pass": "21", "mode": "none", "ok": true, "detail": "cards/2026-12-29.json exists from 16 pass (backup); laptop card claude/out/daily_card_2026-12-29.json still missing; no card work; health workflow dispatched next"}
+{"at": "2026-12-29T18:46:27Z", "task": "health-report", "ok": true, "detail": "telegram HTTP 200 message_id 147"}
