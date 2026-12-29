@@ -1,2 +1,3 @@
 {"at": "2026-12-29T06:21:16Z", "task": "dispatcher", "branch": "A", "step": "A1 late laptop levels", "ok": true, "detail": "no sync: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-27 (cloud)"}
 {"at": "2026-12-29T06:21:16Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run today before; dispatched; run 52463572415 in_progress"}
+{"at": "2026-12-29T07:15:00Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 112+SPX; needs_eye 36+SPX; eye changes 4 shapes (WAT, ZETA, CPA = VCP; CASY = شيك أوت), WAT levels restored -> اقتراب; laptop card present: no (device task not fired, device_absent); suppressed entries 0; duplicate alert keys 0"}
