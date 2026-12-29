@@ -5,3 +5,4 @@
 {"at": "2026-12-29T12:20:50Z", "task": "dispatcher", "branch": "B", "step": "dispatch", "ok": true, "detail": "sa_sectors.yml and daily_data.yml dispatched"}
 {"at": "2026-12-29T12:22:48Z", "task": "dispatcher", "branch": "B", "step": "runs_completed", "ok": true, "detail": "sa_sectors 52519364903 success; daily_data 52519367992 success"}
 {"at": "2026-12-29T12:22:48Z", "task": "dispatcher", "branch": "B", "step": "check_fresh_after", "ok": true, "detail": "fresh after 1 dispatch of daily_data.yml"}
+{"at": "2026-12-29T13:21:18Z", "task": "dispatcher", "branch": "C", "step": "C2 dispatch intraday_us_loop.yml", "ok": true, "detail": "no run in progress today; dispatched once; run 52529484240 in_progress"}
