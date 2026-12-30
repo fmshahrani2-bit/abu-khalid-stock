@@ -7,3 +7,4 @@
 {"at": "2026-12-30T12:32:57Z", "task": "dispatcher", "branch": "B", "step": "B3 redispatch daily_data", "ok": true, "detail": "daily_data 52750739483 success (2nd and last dispatch)"}
 {"at": "2026-12-30T12:39:15Z", "task": "dispatcher", "branch": "B", "step": "B3 recheck", "ok": true, "detail": "check_fresh 2026-12-30 ok (commit fd7d194)"}
 {"at": "2026-12-30T13:21:20Z", "task": "dispatcher", "branch": "C", "step": "C-us-loop-dispatch", "ok": true, "detail": "no run today in progress; dispatched intraday_us_loop.yml; run 52758610619 in_progress"}
+{"at": "2026-12-30T13:50:03Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "check_fresh ok; laptop task did not fire today (device_absent); cloud card 13 stocks (4 مرشح، 9 احتياط)، لا جاهز؛ dashboard datasets/card v48; sa/card.json written (cloud)"}

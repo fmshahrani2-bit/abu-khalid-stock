@@ -1,8 +1,24 @@
 {
- "date": "2026-12-29",
- "source": "cards/2026-12-29.json",
+ "date": "2026-12-30",
+ "source": "cards/2026-12-30.json",
  "source_kind": "cloud",
  "rows": [
+  {
+   "sym": "8250",
+   "name": "جي آي جي",
+   "group": "مرشح",
+   "trigger": 32.28,
+   "stop": 29.5,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "4030",
+   "name": "البحري",
+   "group": "مرشح",
+   "trigger": 37.16,
+   "stop": 34.78,
+   "status": "تحت المراقبة"
+  },
   {
    "sym": "3007",
    "name": "الواحة",
