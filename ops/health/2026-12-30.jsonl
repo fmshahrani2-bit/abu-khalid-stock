@@ -1,0 +1,2 @@
+{"at": "2026-12-30T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A1 sync", "ok": true, "detail": "skipped: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-29 (cloud)"}
+{"at": "2026-12-30T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run in progress today; dispatched once; run 52693886777 in_progress"}
