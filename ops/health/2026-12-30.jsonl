@@ -1,3 +1,8 @@
 {"at": "2026-12-30T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A1 sync", "ok": true, "detail": "skipped: newest doc daily_card_2026-12-15 older than sa/card.json 2026-12-29 (cloud)"}
 {"at": "2026-12-30T06:21:26Z", "task": "dispatcher", "branch": "A", "step": "A2 dispatch intraday_loop", "ok": true, "detail": "no run in progress today; dispatched once; run 52693886777 in_progress"}
 {"at": "2026-12-30T07:00:10Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 119+SPX; needs_eye 41; eye changes 5 (WAT,ZETA,CPA,CASY,EVC; levels WAT); laptop card present: no (latest us_card_2026-12-29 = session 12-28, late); suppressed entries 1 (EVC); duplicate alert keys 0"}
+{"at": "2026-12-30T12:21:30Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "stale: symbols/bars/TASI/filter dated 2026-12-29; run before close"}
+{"at": "2026-12-30T12:20:53Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors 52748798610 success; daily_data 52748801697 success"}
+{"at": "2026-12-30T12:28:30Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": false, "detail": "only failure: TASI bars close 9765.54 != summary 9750.03"}
+{"at": "2026-12-30T12:32:57Z", "task": "dispatcher", "branch": "B", "step": "B3 redispatch daily_data", "ok": true, "detail": "daily_data 52750739483 success (2nd and last dispatch)"}
+{"at": "2026-12-30T12:39:15Z", "task": "dispatcher", "branch": "B", "step": "B3 recheck", "ok": true, "detail": "check_fresh 2026-12-30 ok (commit fd7d194)"}
