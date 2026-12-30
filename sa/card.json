@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "source": "cards/2026-12-30.json",
- "source_kind": "cloud",
+ "source": "claude/out/daily_card_2026-12-30.json",
+ "source_kind": "laptop",
  "rows": [
   {
    "sym": "8250",
