@@ -1,204 +1,204 @@
 {
- "computed": "2026-12-29 19:59 UTC",
+ "computed": "2026-12-30 12:21 UTC",
  "source": "مؤشرات قطاعات تداول الرسمية عبر TradingView",
  "definition": "perfW = تغيّر آخر 5 جلسات؛ rank 1 = أفضل قطاع هذا الأسبوع",
  "sectors": [
   {
-   "sym": "THPI",
-   "description": "Household & Personal Products Index",
-   "date": "2026-12-29",
-   "close": 4592.54,
-   "perfW": 1.92,
-   "perf1M": 8.84,
+   "sym": "TCPI",
+   "description": "Tadawul Commercial & Professional Services Index",
+   "date": "2026-12-30",
+   "close": 2684.44,
+   "perfW": 0.85,
+   "perf1M": -6.43,
    "rank": 1
   },
   {
-   "sym": "TTSI",
-   "description": "Tadawul Telecommunication Services Index",
-   "date": "2026-12-29",
-   "close": 8173.74,
-   "perfW": 0.15,
-   "perf1M": 0.7,
+   "sym": "TISI",
+   "description": "Tadawul Insurance Index",
+   "date": "2026-12-30",
+   "close": 8266.63,
+   "perfW": -0.03,
+   "perf1M": -2.24,
    "rank": 2
   },
   {
-   "sym": "TMDI",
-   "description": "Tadawul Media & Entertainment Index",
-   "date": "2026-12-29",
-   "close": 5608.12,
-   "perfW": -0.33,
-   "perf1M": -9.62,
+   "sym": "THPI",
+   "description": "Household & Personal Products Index",
+   "date": "2026-12-30",
+   "close": 4551.11,
+   "perfW": -0.15,
+   "perf1M": 5.27,
    "rank": 3
   },
   {
    "sym": "TENI",
    "description": "Tadawul Energy Index",
-   "date": "2026-12-29",
-   "close": 5018.29,
-   "perfW": -0.53,
-   "perf1M": -1.68,
+   "date": "2026-12-30",
+   "close": 5020.71,
+   "perfW": -0.22,
+   "perf1M": -2.84,
    "rank": 4
-  },
-  {
-   "sym": "TRMI",
-   "description": "Tadawul Real Estate Management & Development Index",
-   "date": "2026-12-29",
-   "close": 2624.34,
-   "perfW": -0.83,
-   "perf1M": -5.73,
-   "rank": 5
-  },
-  {
-   "sym": "TCPI",
-   "description": "Tadawul Commercial & Professional Services Index",
-   "date": "2026-12-29",
-   "close": 2669.45,
-   "perfW": -0.85,
-   "perf1M": -5.7,
-   "rank": 6
-  },
-  {
-   "sym": "TBNI",
-   "description": "Tadawul Banks Index",
-   "date": "2026-12-29",
-   "close": 11423.54,
-   "perfW": -1.16,
-   "perf1M": -4.6,
-   "rank": 7
   },
   {
    "sym": "TDFI",
    "description": "Tadawul Financial Services Index",
-   "date": "2026-12-29",
-   "close": 4153.94,
-   "perfW": -1.2,
-   "perf1M": -3.5,
+   "date": "2026-12-30",
+   "close": 4147.11,
+   "perfW": -0.22,
+   "perf1M": -4.59,
+   "rank": 5
+  },
+  {
+   "sym": "TMDI",
+   "description": "Tadawul Media & Entertainment Index",
+   "date": "2026-12-30",
+   "close": 5601.09,
+   "perfW": -0.38,
+   "perf1M": -11.86,
+   "rank": 6
+  },
+  {
+   "sym": "TTSI",
+   "description": "Tadawul Telecommunication Services Index",
+   "date": "2026-12-30",
+   "close": 8132.21,
+   "perfW": -0.42,
+   "perf1M": -0.19,
+   "rank": 7
+  },
+  {
+   "sym": "TCSI",
+   "description": "Tadawul Consumer Services Index",
+   "date": "2026-12-30",
+   "close": 3005.05,
+   "perfW": -0.42,
+   "perf1M": -2.79,
    "rank": 8
+  },
+  {
+   "sym": "TBNI",
+   "description": "Tadawul Banks Index",
+   "date": "2026-12-30",
+   "close": 11427.38,
+   "perfW": -0.75,
+   "perf1M": -4.21,
+   "rank": 9
   },
   {
    "sym": "TPBI",
    "description": "Tadawul Pharma, Biotech & Life Science Index",
-   "date": "2026-12-29",
-   "close": 3687.06,
-   "perfW": -1.41,
-   "perf1M": -4.32,
-   "rank": 9
-  },
-  {
-   "sym": "TISI",
-   "description": "Tadawul Insurance Index",
-   "date": "2026-12-29",
-   "close": 8161.39,
-   "perfW": -1.57,
-   "perf1M": -0.84,
+   "date": "2026-12-30",
+   "close": 3693.15,
+   "perfW": -0.75,
+   "perf1M": -4.8,
    "rank": 10
-  },
-  {
-   "sym": "TFSI",
-   "description": "Tadawul Consumer Staples Distribution & Retail Index",
-   "date": "2026-12-29",
-   "close": 4582.66,
-   "perfW": -1.71,
-   "perf1M": -3.43,
-   "rank": 11
-  },
-  {
-   "sym": "TUTI",
-   "description": "Tadawul Utilities Index",
-   "date": "2026-12-29",
-   "close": 6833.21,
-   "perfW": -1.76,
-   "perf1M": 0.33,
-   "rank": 12
   },
   {
    "sym": "TDAI",
    "description": "Tadawul Consumer Durables & Apparel Index",
-   "date": "2026-12-29",
-   "close": 2712.64,
-   "perfW": -1.76,
-   "perf1M": -5.68,
+   "date": "2026-12-30",
+   "close": 2719.87,
+   "perfW": -1.0,
+   "perf1M": -6.52,
+   "rank": 11
+  },
+  {
+   "sym": "TRMI",
+   "description": "Tadawul Real Estate Management & Development Index",
+   "date": "2026-12-30",
+   "close": 2619.78,
+   "perfW": -1.06,
+   "perf1M": -4.44,
+   "rank": 12
+  },
+  {
+   "sym": "TRLI",
+   "description": "Tadawul Consumer Discretionary Distribution & Retail Index",
+   "date": "2026-12-30",
+   "close": 6655.55,
+   "perfW": -1.23,
+   "perf1M": -4.97,
    "rank": 13
   },
   {
    "sym": "TMTI",
    "description": "Tadawul Materials Index",
-   "date": "2026-12-29",
-   "close": 4350.43,
-   "perfW": -1.9,
-   "perf1M": -5.05,
+   "date": "2026-12-30",
+   "close": 4350.96,
+   "perfW": -1.45,
+   "perf1M": -5.17,
    "rank": 14
-  },
-  {
-   "sym": "TCSI",
-   "description": "Tadawul Consumer Services Index",
-   "date": "2026-12-29",
-   "close": 3001.05,
-   "perfW": -2.01,
-   "perf1M": -2.38,
-   "rank": 15
-  },
-  {
-   "sym": "TFBI",
-   "description": "Tadawul Food & Beverages Index",
-   "date": "2026-12-29",
-   "close": 3852.14,
-   "perfW": -2.16,
-   "perf1M": -5.06,
-   "rank": 16
-  },
-  {
-   "sym": "TTNI",
-   "description": "Tadawul Transportation Index",
-   "date": "2026-12-29",
-   "close": 3390.05,
-   "perfW": -2.25,
-   "perf1M": -5.85,
-   "rank": 17
-  },
-  {
-   "sym": "TRTI",
-   "description": "Tadawul REITs Index",
-   "date": "2026-12-29",
-   "close": 2325.78,
-   "perfW": -2.48,
-   "perf1M": -8.6,
-   "rank": 18
   },
   {
    "sym": "TCGI",
    "description": "Tadawul Capital Goods Index",
-   "date": "2026-12-29",
-   "close": 11038.24,
-   "perfW": -2.99,
-   "perf1M": -11.4,
+   "date": "2026-12-30",
+   "close": 11078.99,
+   "perfW": -1.73,
+   "perf1M": -11.39,
+   "rank": 15
+  },
+  {
+   "sym": "TFSI",
+   "description": "Tadawul Consumer Staples Distribution & Retail Index",
+   "date": "2026-12-30",
+   "close": 4553.22,
+   "perfW": -1.74,
+   "perf1M": -3.88,
+   "rank": 16
+  },
+  {
+   "sym": "TUTI",
+   "description": "Tadawul Utilities Index",
+   "date": "2026-12-30",
+   "close": 6825.68,
+   "perfW": -1.8,
+   "perf1M": 0.37,
+   "rank": 17
+  },
+  {
+   "sym": "TFBI",
+   "description": "Tadawul Food & Beverages Index",
+   "date": "2026-12-30",
+   "close": 3846.89,
+   "perfW": -1.82,
+   "perf1M": -4.94,
+   "rank": 18
+  },
+  {
+   "sym": "TRTI",
+   "description": "Tadawul REITs Index",
+   "date": "2026-12-30",
+   "close": 2335.89,
+   "perfW": -1.9,
+   "perf1M": -8.31,
    "rank": 19
-  },
-  {
-   "sym": "TSSI",
-   "description": "Tadawul Software & Services Index",
-   "date": "2026-12-29",
-   "close": 51304.84,
-   "perfW": -3.09,
-   "perf1M": 1.73,
-   "rank": 20
-  },
-  {
-   "sym": "TRLI",
-   "description": "Tadawul Consumer Discretionary Distribution & Retail Index",
-   "date": "2026-12-29",
-   "close": 6602.13,
-   "perfW": -3.51,
-   "perf1M": -4.91,
-   "rank": 21
   },
   {
    "sym": "THEI",
    "description": "Tadawul Health Care Equipment & Service Index",
-   "date": "2026-12-29",
-   "close": 7214.74,
-   "perfW": -5.83,
-   "perf1M": -7.89,
+   "date": "2026-12-30",
+   "close": 7223.63,
+   "perfW": -2.17,
+   "perf1M": -9.14,
+   "rank": 20
+  },
+  {
+   "sym": "TTNI",
+   "description": "Tadawul Transportation Index",
+   "date": "2026-12-30",
+   "close": 3382.42,
+   "perfW": -2.33,
+   "perf1M": -7.46,
+   "rank": 21
+  },
+  {
+   "sym": "TSSI",
+   "description": "Tadawul Software & Services Index",
+   "date": "2026-12-30",
+   "close": 50447.7,
+   "perfW": -3.52,
+   "perf1M": -4.76,
    "rank": 22
   }
  ]
