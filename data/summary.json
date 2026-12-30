@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-30T12:33:35",
+ "run_utc": "2026-12-30T19:52:56",
  "items": [
   {
    "sym": "TASI",
@@ -226,7 +226,7 @@
   "^TASI": 0,
   "TASI.SR": 0,
   "^TASISR": 0,
-  "stooq": "<urlopen error [Errno 110] Connection timed out>",
+  "stooq": "HTTP Error 404: Not Found",
   "tvdatafeed": 3000
  },
  "tasi_source": "tvdatafeed"
