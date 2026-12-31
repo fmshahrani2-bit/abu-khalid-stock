@@ -1,0 +1,30 @@
+{
+ "sent": {
+  "XERS|badlevel": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-29",
+   "fresh": false,
+   "last_session": "2026-12-30"
+  }
+ },
+ "issue": 37,
+ "delivery": [
+  {
+   "at": "2026-12-31T14:32:38Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8256816928"
+  },
+  {
+   "at": "2026-12-31T14:32:38Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 164"
+  }
+ ]
+}
