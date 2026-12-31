@@ -1,3 +1,7 @@
 {"at": "2026-12-31T06:21:40Z", "task": "dispatcher", "branch": "A", "step": "A1_level_sync", "ok": true, "detail": "newest doc daily_card_2026-12-30 = sa/card.json date 2026-12-30 (laptop); no sync needed"}
 {"at": "2026-12-31T06:21:40Z", "task": "dispatcher", "branch": "A", "step": "A2_dispatch_intraday_loop", "ok": true, "detail": "no run today before dispatch; run 52915104827 in_progress"}
 {"at": "2026-12-31T07:00:09Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": "rows 124 + SPX; needs_eye 50; eye changes 4 (BAH, WAT, CPA, EVC = VCP; WAT stop 477.93); laptop card present: no (device task not fired, device_absent); suppressed entries 0; duplicate alert keys 0"}
+{"at": "2026-12-31T12:21:00Z", "task": "dispatcher", "branch": "B", "step": "B1 check_fresh", "ok": false, "detail": "not fresh: data from 2026-12-30 (run before close, symbols/TASI bars/filter on 2026-12-30)"}
+{"at": "2026-12-31T12:21:05Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors.yml run 52963631713, daily_data.yml run 52963634691 dispatched"}
+{"at": "2026-12-31T12:23:38Z", "task": "dispatcher", "branch": "B", "step": "B2 wait", "ok": true, "detail": "52963631713 completed success; 52963634691 completed success"}
+{"at": "2026-12-31T12:23:51Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after pull (commit 5da6895 data: 2026-12-31)"}
