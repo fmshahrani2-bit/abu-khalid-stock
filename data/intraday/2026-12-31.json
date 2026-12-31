@@ -1,8 +1,12 @@
 {
- "sent": {},
+ "sent": {
+  "8010|newcand": "10:30",
+  "8280|newcand": "10:30"
+ },
  "runs": [
   "10:00",
-  "10:15"
+  "10:15",
+  "10:30"
  ],
  "guard": {
   "card": {
@@ -11,5 +15,20 @@
    "fresh": true,
    "last_session": "2026-12-30"
   }
- }
+ },
+ "issue": 36,
+ "delivery": [
+  {
+   "at": "2026-12-31T07:30:02Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8247650979"
+  },
+  {
+   "at": "2026-12-31T07:30:02Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 160"
+  }
+ ]
 }
