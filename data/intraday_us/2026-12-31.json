@@ -4,14 +4,16 @@
   "ARXS|stop": "18:00",
   "WAT|stop": "18:00",
   "ALMR|stop": "18:15",
-  "ELMT|stop": "18:15"
+  "ELMT|stop": "18:15",
+  "MOBI|stop": "18:45"
  },
  "runs": [
   "17:30",
   "17:45",
   "18:00",
   "18:15",
-  "18:30"
+  "18:30",
+  "18:45"
  ],
  "guard": {
   "card": {
@@ -57,6 +59,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 166"
+  },
+  {
+   "at": "2026-12-31T15:45:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8258583467"
+  },
+  {
+   "at": "2026-12-31T15:45:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 167"
   }
  ]
 }
