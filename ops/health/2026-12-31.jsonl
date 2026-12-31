@@ -7,3 +7,4 @@
 {"at": "2026-12-31T12:23:51Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after pull (commit 5da6895 data: 2026-12-31)"}
 {"at": "2026-12-31T13:21:13Z", "task": "dispatcher", "branch": "C", "step": "check_existing", "ok": true, "detail": "no in_progress intraday_us_loop run created today"}
 {"at": "2026-12-31T13:21:13Z", "task": "dispatcher", "branch": "C", "step": "dispatch_us_loop", "ok": true, "detail": "run 52972043911 in_progress"}
+{"at": "2026-12-31T13:51:30Z", "task": "cloud-card", "pass": "16", "mode": "backup", "ok": true, "detail": "laptop task on hold (device absent), no laptop card; fresh data 8/8; card 15 rows (6 مرشح, 8 احتياط); dashboard datasets/card v51; sa/card.json written (cloud); no ready stock; oil 89.05 هابط"}

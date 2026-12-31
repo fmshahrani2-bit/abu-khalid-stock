@@ -1,16 +1,8 @@
 {
- "date": "2026-12-30",
- "source": "claude/out/daily_card_2026-12-30.json",
- "source_kind": "laptop",
+ "date": "2026-12-31",
+ "source": "cards/2026-12-31.json",
+ "source_kind": "cloud",
  "rows": [
-  {
-   "sym": "8250",
-   "name": "جي آي جي",
-   "group": "مرشح",
-   "trigger": 32.28,
-   "stop": 29.5,
-   "status": "تحت المراقبة"
-  },
   {
    "sym": "4030",
    "name": "البحري",
@@ -20,12 +12,36 @@
    "status": "تحت المراقبة"
   },
   {
+   "sym": "8280",
+   "name": "ليفا",
+   "group": "مرشح",
+   "trigger": 16.21,
+   "stop": 13.37,
+   "status": "البيانات غير كافية"
+  },
+  {
+   "sym": "8010",
+   "name": "التعاونية",
+   "group": "مرشح",
+   "trigger": 96.0,
+   "stop": 89.4,
+   "status": "تحت المراقبة"
+  },
+  {
    "sym": "3007",
    "name": "الواحة",
    "group": "مرشح",
    "trigger": 2.7,
    "stop": 2.34,
    "status": "البيانات غير كافية"
+  },
+  {
+   "sym": "7200",
+   "name": "ام آي اس",
+   "group": "مرشح",
+   "trigger": 295.2,
+   "stop": 271.2,
+   "status": "تحت المراقبة"
   },
   {
    "sym": "4061",
