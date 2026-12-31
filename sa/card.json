@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "source": "cards/2026-12-31.json",
- "source_kind": "cloud",
+ "source": "claude/out/daily_card_2026-12-31.json",
+ "source_kind": "laptop",
  "rows": [
   {
    "sym": "4030",
@@ -9,6 +9,30 @@
    "group": "مرشح",
    "trigger": 37.16,
    "stop": 34.78,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "8010",
+   "name": "التعاونية",
+   "group": "مرشح",
+   "trigger": 96.0,
+   "stop": 89.4,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "6015",
+   "name": "أمريكانا",
+   "group": "مرشح",
+   "trigger": 2.76,
+   "stop": 2.58,
+   "status": "تحت المراقبة"
+  },
+  {
+   "sym": "7200",
+   "name": "ام آي اس",
+   "group": "مرشح",
+   "trigger": 295.2,
+   "stop": 271.2,
    "status": "تحت المراقبة"
   },
   {
@@ -20,28 +44,12 @@
    "status": "البيانات غير كافية"
   },
   {
-   "sym": "8010",
-   "name": "التعاونية",
-   "group": "مرشح",
-   "trigger": 96.0,
-   "stop": 89.4,
-   "status": "تحت المراقبة"
-  },
-  {
    "sym": "3007",
    "name": "الواحة",
    "group": "مرشح",
    "trigger": 2.7,
    "stop": 2.34,
    "status": "البيانات غير كافية"
-  },
-  {
-   "sym": "7200",
-   "name": "ام آي اس",
-   "group": "مرشح",
-   "trigger": 295.2,
-   "stop": 271.2,
-   "status": "تحت المراقبة"
   },
   {
    "sym": "4061",
