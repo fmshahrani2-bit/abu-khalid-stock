@@ -5,3 +5,5 @@
 {"at": "2026-12-31T12:21:05Z", "task": "dispatcher", "branch": "B", "step": "B2 dispatch", "ok": true, "detail": "sa_sectors.yml run 52963631713, daily_data.yml run 52963634691 dispatched"}
 {"at": "2026-12-31T12:23:38Z", "task": "dispatcher", "branch": "B", "step": "B2 wait", "ok": true, "detail": "52963631713 completed success; 52963634691 completed success"}
 {"at": "2026-12-31T12:23:51Z", "task": "dispatcher", "branch": "B", "step": "B2 recheck", "ok": true, "detail": "check_fresh ok after pull (commit 5da6895 data: 2026-12-31)"}
+{"at": "2026-12-31T13:21:13Z", "task": "dispatcher", "branch": "C", "step": "check_existing", "ok": true, "detail": "no in_progress intraday_us_loop run created today"}
+{"at": "2026-12-31T13:21:13Z", "task": "dispatcher", "branch": "C", "step": "dispatch_us_loop", "ok": true, "detail": "run 52972043911 in_progress"}
