@@ -6,7 +6,8 @@
   "ALMR|stop": "18:15",
   "ELMT|stop": "18:15",
   "MOBI|stop": "18:45",
-  "TXN|stop": "19:30"
+  "TXN|stop": "19:30",
+  "KNSA|stop": "20:30"
  },
  "runs": [
   "17:30",
@@ -20,7 +21,8 @@
   "19:30",
   "19:45",
   "20:00",
-  "20:15"
+  "20:15",
+  "20:30"
  ],
  "guard": {
   "card": {
@@ -90,6 +92,18 @@
    "channel": "telegram",
    "ok": true,
    "detail": "HTTP 200 message_id 168"
+  },
+  {
+   "at": "2026-12-31T17:30:01Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8260987027"
+  },
+  {
+   "at": "2026-12-31T17:30:01Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 169"
   }
  ]
 }
