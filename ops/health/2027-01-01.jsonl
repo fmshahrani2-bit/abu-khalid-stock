@@ -1,1 +1,3 @@
 {"at": "2027-01-01T06:59:35Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": {"rows": 107, "needs_eye": 40, "eye_changes": 2, "eye_changes_syms": ["BAH", "CPA"], "laptop_card_present": false, "suppressed_entries": 0, "duplicate_alert_keys": 0}}
+{"at": "2027-01-01T13:21:22Z", "task": "dispatcher", "branch": "C", "step": "C-check-running", "ok": true, "detail": "no intraday_us_loop run in_progress today; last run 53048235663 completed success"}
+{"at": "2027-01-01T13:21:22Z", "task": "dispatcher", "branch": "C", "step": "C-dispatch", "ok": true, "detail": "dispatched intraday_us_loop.yml; run 53144281068 in_progress"}
