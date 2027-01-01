@@ -1,0 +1,34 @@
+{
+ "sent": {
+  "ALMR|stop": "17:30",
+  "ARXS|stop": "17:30",
+  "TXN|stop": "17:30",
+  "XERS|badlevel": "17:30",
+  "WAT|stop": "17:30"
+ },
+ "runs": [
+  "17:30"
+ ],
+ "guard": {
+  "card": {
+   "card_date": "2026-12-29",
+   "fresh": false,
+   "last_session": "2026-12-31"
+  }
+ },
+ "issue": 38,
+ "delivery": [
+  {
+   "at": "2027-01-01T14:32:38Z",
+   "channel": "github",
+   "ok": true,
+   "detail": "HTTP 201 comment 8283266601"
+  },
+  {
+   "at": "2027-01-01T14:32:38Z",
+   "channel": "telegram",
+   "ok": true,
+   "detail": "HTTP 200 message_id 172"
+  }
+ ]
+}
