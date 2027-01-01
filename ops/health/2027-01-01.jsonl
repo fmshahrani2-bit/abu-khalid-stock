@@ -1,0 +1,1 @@
+{"at": "2027-01-01T06:59:35Z", "task": "us-cloud-card-test", "mode": "no-laptop", "ok": true, "detail": {"rows": 107, "needs_eye": 40, "eye_changes": 2, "eye_changes_syms": ["BAH", "CPA"], "laptop_card_present": false, "suppressed_entries": 0, "duplicate_alert_keys": 0}}
