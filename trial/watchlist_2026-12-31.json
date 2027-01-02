@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-31",
+ "sa": [
+  {
+   "sym": "4030",
+   "close": 35.84
+  },
+  {
+   "sym": "8010",
+   "close": 93.4
+  },
+  {
+   "sym": "6015",
+   "close": 2.68
+  },
+  {
+   "sym": "7200",
+   "close": 285.2
+  },
+  {
+   "sym": "8280",
+   "close": 15.03
+  },
+  {
+   "sym": "3007",
+   "close": 2.64
+  },
+  {
+   "sym": "4061",
+   "close": 15.7
+  }
+ ],
+ "us": [
+  {
+   "sym": "XERS",
+   "close": 20.95,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SGHT",
+   "close": 15.5,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "FENC",
+   "close": 17.72,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "AXGN",
+   "close": 67.34,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RCEL",
+   "close": 20.02,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "GKOS",
+   "close": 273.18,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "APPN",
+   "close": 58.13,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NAVN",
+   "close": 32.23,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PRG",
+   "close": 45.96,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RBRK",
+   "close": 167.97,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PLMR",
+   "close": 176.75,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LIFE",
+   "close": 45.31,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "MOD",
+   "close": 253.42,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RXO",
+   "close": 30.04,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RYTM",
+   "close": 128,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "RSKD",
+   "close": 10.77,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HNGE",
+   "close": 130.89,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LSCC",
+   "close": 175.84,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CBLL",
+   "close": 30.82,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PANW",
+   "close": 514.17,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "AHR",
+   "close": 63.63,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CASY",
+   "close": 766.6,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "OOMA",
+   "close": 25.23,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NET",
+   "close": 410.41,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "WBI",
+   "close": 32.47,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HUM",
+   "close": 439.6,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CPA",
+   "close": 156.44,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ZIM",
+   "close": 34.23,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "KNTK",
+   "close": 58.72,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NUE",
+   "close": 273.97,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ECO",
+   "close": 96.16,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "WELL",
+   "close": 257.01,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TRGP",
+   "close": 311.31,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ZETA",
+   "close": 36.48,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "COP",
+   "close": 139.42,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CMBT",
+   "close": 21.86,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ATI",
+   "close": 215.17,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "IOT",
+   "close": 44.67,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SLDE",
+   "close": 25.92,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ANET",
+   "close": 228.02,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "DHT",
+   "close": 25.51,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SNDA",
+   "close": 41.38,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "FEIM",
+   "close": 94.56,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "OKE",
+   "close": 92.98,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "EXPD",
+   "close": 203.53,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CVX",
+   "close": 215.87,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "INSW",
+   "close": 117.76,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "NGL",
+   "close": 16.15,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PAA",
+   "close": 24.38,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ATRO",
+   "close": 71.925,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TEN",
+   "close": 49.76,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TRMD",
+   "close": 40.23,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "BWIN",
+   "close": 32.47,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "LB",
+   "close": 81.93,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "ARX",
+   "close": 20.1,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "XOM",
+   "close": 163.73,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "P",
+   "close": 136.02,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SU",
+   "close": 68.85,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "GH",
+   "close": 174.37,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "CRWD",
+   "close": 269.57,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PSX",
+   "close": 260.28,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TNK",
+   "close": 98.85,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "PWR",
+   "close": 659.3,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HSHP",
+   "close": 17.68,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SBLK",
+   "close": 29.46,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "TK",
+   "close": 14.21,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "SEI",
+   "close": 70.34,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  },
+  {
+   "sym": "HALO",
+   "close": 103.01,
+   "fv_industry": null,
+   "fv_industry_rank": null
+  }
+ ],
+ "source_cards": [
+  "claude/out/daily_card_2026-12-31.json (device, Saudi close 2026-12-31)",
+  "cards_us/2027-01-02.json (cloud auto, US close 2026-12-31; no device card for that session, FINVIZ fields not available)"
+ ]
+}
